@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/12/2026, 15:00:42",
+  "atualizado_em": "01/12/2026, 15:12:56",
   "semana_referencia": "2026-11-21",
   "distribuicao_ultima_data": "2026-12-01",
   "volumes": {
@@ -1054,37 +1054,37 @@
       }
     },
     "MT": {
-      "n_cotacoes": 17,
-      "n_distribuidoras": 17,
+      "n_cotacoes": 18,
+      "n_distribuidoras": 18,
       "data_ref": "2026-12-01T00:00:00.000Z",
-      "gasolina": 5.165,
-      "etanol": 3.398,
-      "s10": 6.148,
-      "s500": 6.141,
+      "gasolina": 5.152,
+      "etanol": 3.389,
+      "s10": 6.101,
+      "s500": 6.103,
       "margem": {
         "gasolina": {
           "revenda": 6.714,
-          "distribuicao": 5.165,
-          "margem_rs": 1.549,
-          "margem_pct": 29.99
+          "distribuicao": 5.152,
+          "margem_rs": 1.562,
+          "margem_pct": 30.32
         },
         "etanol": {
           "revenda": 4.12,
-          "distribuicao": 3.398,
-          "margem_rs": 0.722,
-          "margem_pct": 21.25
+          "distribuicao": 3.389,
+          "margem_rs": 0.731,
+          "margem_pct": 21.57
         },
         "s10": {
           "revenda": 7.468,
-          "distribuicao": 6.148,
-          "margem_rs": 1.32,
-          "margem_pct": 21.47
+          "distribuicao": 6.101,
+          "margem_rs": 1.367,
+          "margem_pct": 22.41
         },
         "s500": {
           "revenda": 7.228,
-          "distribuicao": 6.141,
-          "margem_rs": 1.087,
-          "margem_pct": 17.7
+          "distribuicao": 6.103,
+          "margem_rs": 1.125,
+          "margem_pct": 18.43
         }
       }
     },
@@ -1302,6 +1302,18 @@
     },
     {
       "estado": "MT",
+      "distribuidora": "Alfa",
+      "cidade": "Cuiaba",
+      "gasolina": null,
+      "etanol": 3.37,
+      "s10": null,
+      "s500": null,
+      "modalidade": "Retira",
+      "observacoes": null,
+      "data_coleta": "2026-12-01"
+    },
+    {
+      "estado": "MT",
       "distribuidora": "Centro Oeste",
       "cidade": "Varzea Grande",
       "gasolina": 5.08,
@@ -1328,10 +1340,10 @@
       "estado": "MT",
       "distribuidora": "Eco diesel",
       "cidade": "Cuiaba",
-      "gasolina": 5.27,
-      "etanol": 3.43,
-      "s10": 6.2,
-      "s500": 6.25,
+      "gasolina": 5.15,
+      "etanol": 3.34,
+      "s10": 6,
+      "s500": 6,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
@@ -1378,8 +1390,8 @@
       "cidade": "Cuiaba",
       "gasolina": null,
       "etanol": null,
-      "s10": 6.33,
-      "s500": null,
+      "s10": 6.29,
+      "s500": 6.39,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
@@ -1412,10 +1424,10 @@
       "estado": "MT",
       "distribuidora": "On Petro",
       "cidade": "Cuiaba",
-      "gasolina": 5.18,
+      "gasolina": 5.15,
       "etanol": 3.4,
-      "s10": 6.2,
-      "s500": 6.2,
+      "s10": 6.15,
+      "s500": 6.15,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
@@ -1438,8 +1450,8 @@
       "cidade": "Cuiaba",
       "gasolina": 5.15,
       "etanol": 3.38,
-      "s10": 6,
-      "s500": 6.03,
+      "s10": 5.95,
+      "s500": 5.9,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
@@ -1449,9 +1461,9 @@
       "distribuidora": "Setta",
       "cidade": "Cuiaba",
       "gasolina": 5.15,
-      "etanol": 3.39,
-      "s10": 6.1,
-      "s500": 6.08,
+      "etanol": 3.41,
+      "s10": 5.9,
+      "s500": 5.85,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
@@ -1484,10 +1496,10 @@
       "estado": "MT",
       "distribuidora": "Watt",
       "cidade": "Cuiaba",
-      "gasolina": 5.18,
-      "etanol": 3.44,
-      "s10": 6.18,
-      "s500": 6.18,
+      "gasolina": 5.14,
+      "etanol": 3.42,
+      "s10": 6.01,
+      "s500": 5.99,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-01"
