@@ -32,7 +32,10 @@ const anterior = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) :
 function ocr(img) {
   const bin = path.join(DIR, 'tools/ocr');
   if (!fs.existsSync(bin)) execFileSync('swiftc', ['-O', path.join(DIR, 'tools/ocr.swift'), '-o', bin]);
-  return execFileSync(bin, [img]).toString().trim().split('\n').map((l) => {
+  // Vision sometimes dies with an e5rt (Neural Engine) error; on 30/11 that cost the whole ABICOM day. One retry.
+  let out;
+  try { out = execFileSync(bin, [img]); } catch { execFileSync('sleep', ['5']); out = execFileSync(bin, [img]); }
+  return out.toString().trim().split('\n').map((l) => {
     const [x, y, w, h, ...t] = l.split('\t');
     return { cx: +x + +w / 2, cy: +y + +h / 2, t: t.join('\t') };
   });
