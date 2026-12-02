@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-01T02:37:20.259Z",
+ "atualizado_em": "2026-12-02T11:00:03.892Z",
  "fonte": "https://precos.petrobras.com.br/web/precos-dos-combustiveis",
  "produtos": {
   "gasolina_a": {
-   "vigencia": "2026-11-01",
+   "vigencia": "2026-12-01",
    "pontos": [
     {
      "local": "Araucária",
@@ -347,26 +347,26 @@
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "EXA",
-     "rs_l": 3.0808,
-     "tabela": 3.0808,
+     "rs_l": 3.1008,
+     "tabela": 3.1008,
      "subvencao": 0,
-     "desde": "2026-09-10",
+     "desde": "2026-12-01",
      "anterior": {
-      "vigencia": "2026-09-01",
-      "rs_l": 2.6408
+      "vigencia": "2026-11-01",
+      "rs_l": 3.0808
      }
     },
     {
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "LCT",
-     "rs_l": 3.0808,
-     "tabela": 3.0808,
+     "rs_l": 3.1008,
+     "tabela": 3.1008,
      "subvencao": 0,
-     "desde": "2026-09-10",
+     "desde": "2026-12-01",
      "anterior": {
-      "vigencia": "2026-09-01",
-      "rs_l": 2.6408
+      "vigencia": "2026-11-01",
+      "rs_l": 3.0808
      }
     },
     {
@@ -874,10 +874,10 @@
      }
     }
    ],
-   "fonte": "Tabelas de Precos - Gasolina - 01.11.2026"
+   "fonte": "Tabelas de Precos - Gasolina - 01.12.2026"
   },
   "diesel_s500": {
-   "vigencia": "2026-10-01",
+   "vigencia": "2026-12-01",
    "pontos": [
     {
      "local": "Araucária",
@@ -1083,26 +1083,26 @@
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "EXA",
-     "rs_l": 3.2904,
-     "tabela": 5.4104,
+     "rs_l": 3.3104,
+     "tabela": 5.4304,
      "subvencao": 2.12,
-     "desde": "2026-08-01",
+     "desde": "2026-12-01",
      "anterior": {
-      "vigencia": "2026-07-01",
-      "rs_l": 3.2854
+      "vigencia": "2026-10-01",
+      "rs_l": 3.2904
      }
     },
     {
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "LCT",
-     "rs_l": 3.2904,
-     "tabela": 5.4104,
+     "rs_l": 3.3104,
+     "tabela": 5.4304,
      "subvencao": 2.12,
-     "desde": "2026-08-01",
+     "desde": "2026-12-01",
      "anterior": {
-      "vigencia": "2026-07-01",
-      "rs_l": 3.2854
+      "vigencia": "2026-10-01",
+      "rs_l": 3.2904
      }
     },
     {
@@ -1462,10 +1462,10 @@
      "anterior": null
     }
    ],
-   "fonte": "Tabela de Preços - Diesel S500 e S10 - 01.10.2026"
+   "fonte": "Tabela de Preços - Diesel S500 e S10 - 01.12.2026"
   },
   "diesel_s10": {
-   "vigencia": "2026-10-01",
+   "vigencia": "2026-12-01",
    "pontos": [
     {
      "local": "Araucária",
@@ -1474,7 +1474,7 @@
      "rs_l": 3.3023,
      "tabela": 5.4223,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1484,7 +1484,7 @@
      "rs_l": 3.305,
      "tabela": 5.425,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1494,7 +1494,7 @@
      "rs_l": 3.3108,
      "tabela": 5.4308,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1504,7 +1504,7 @@
      "rs_l": 3.3128,
      "tabela": 5.4328,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1514,7 +1514,7 @@
      "rs_l": 3.2084,
      "tabela": 5.3284,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1524,7 +1524,7 @@
      "rs_l": 3.2614,
      "tabela": 5.3814,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1534,7 +1534,7 @@
      "rs_l": 3.41,
      "tabela": 5.53,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1544,7 +1544,7 @@
      "rs_l": 3.4127,
      "tabela": 5.5327,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1554,7 +1554,7 @@
      "rs_l": 3.3671,
      "tabela": 5.4871,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1564,7 +1564,7 @@
      "rs_l": 3.3927,
      "tabela": 5.5127,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1574,7 +1574,7 @@
      "rs_l": 3.4203,
      "tabela": 5.5403,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1584,7 +1584,7 @@
      "rs_l": 3.4232,
      "tabela": 5.5432,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1594,7 +1594,7 @@
      "rs_l": 3.2834,
      "tabela": 5.4034,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1604,7 +1604,7 @@
      "rs_l": 3.2861,
      "tabela": 5.4061,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1614,7 +1614,7 @@
      "rs_l": 3.2752,
      "tabela": 5.3952,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1624,7 +1624,7 @@
      "rs_l": 3.2779,
      "tabela": 5.3979,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1634,7 +1634,7 @@
      "rs_l": 3.3545,
      "tabela": 5.4745,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1644,7 +1644,7 @@
      "rs_l": 3.3572,
      "tabela": 5.4772,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1654,7 +1654,7 @@
      "rs_l": 3.2031,
      "tabela": 5.3231,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1664,7 +1664,7 @@
      "rs_l": 3.3515,
      "tabela": 5.4715,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1674,7 +1674,7 @@
      "rs_l": 3.3771,
      "tabela": 5.4971,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1684,7 +1684,7 @@
      "rs_l": 3.3195,
      "tabela": 5.4395,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1694,7 +1694,7 @@
      "rs_l": 3.3421,
      "tabela": 5.4621,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1704,7 +1704,7 @@
      "rs_l": 3.3211,
      "tabela": 5.4411,
      "subvencao": 2.12,
-     "desde": "2026-08-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1714,7 +1714,7 @@
      "rs_l": 3.1674,
      "tabela": 5.2874,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1724,34 +1724,28 @@
      "rs_l": 3.1693,
      "tabela": 5.2893,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "EXA",
-     "rs_l": 3.3582,
-     "tabela": 5.4782,
+     "rs_l": 3.3782,
+     "tabela": 5.4982,
      "subvencao": 2.12,
-     "desde": "2026-08-01",
-     "anterior": {
-      "vigencia": "2026-07-01",
-      "rs_l": 3.3532
-     }
+     "desde": "2026-12-01",
+     "anterior": null
     },
     {
      "local": "Itacoatiara",
      "uf": "AM",
      "modalidade": "LCT",
-     "rs_l": 3.3582,
-     "tabela": 5.4782,
+     "rs_l": 3.3782,
+     "tabela": 5.4982,
      "subvencao": 2.12,
-     "desde": "2026-08-01",
-     "anterior": {
-      "vigencia": "2026-07-01",
-      "rs_l": 3.3532
-     }
+     "desde": "2026-12-01",
+     "anterior": null
     },
     {
      "local": "Itacoatiara",
@@ -1760,7 +1754,7 @@
      "rs_l": 3.2182,
      "tabela": 5.3382,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1770,7 +1764,7 @@
      "rs_l": 3.3671,
      "tabela": 5.4871,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1780,7 +1774,7 @@
      "rs_l": 3.3927,
      "tabela": 5.5127,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1790,7 +1784,7 @@
      "rs_l": 3.2115,
      "tabela": 5.3315,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1800,11 +1794,8 @@
      "rs_l": 3.2363,
      "tabela": 5.3563,
      "subvencao": 2.12,
-     "desde": "2026-09-01",
-     "anterior": {
-      "vigencia": "2026-08-01",
-      "rs_l": 3.1863
-     }
+     "desde": "2026-12-01",
+     "anterior": null
     },
     {
      "local": "Paranaguá",
@@ -1813,7 +1804,7 @@
      "rs_l": 3.4363,
      "tabela": 5.5563,
      "subvencao": 2.12,
-     "desde": "2026-10-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1823,7 +1814,7 @@
      "rs_l": 3.3311,
      "tabela": 5.4511,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1833,7 +1824,7 @@
      "rs_l": 3.3338,
      "tabela": 5.4538,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1843,7 +1834,7 @@
      "rs_l": 3.3617,
      "tabela": 5.4817,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1853,7 +1844,7 @@
      "rs_l": 3.2736,
      "tabela": 5.3936,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1863,7 +1854,7 @@
      "rs_l": 3.5088,
      "tabela": 5.6288,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1873,11 +1864,8 @@
      "rs_l": 3.5163,
      "tabela": 5.6363,
      "subvencao": 2.12,
-     "desde": "2026-10-01",
-     "anterior": {
-      "vigencia": "2026-09-17",
-      "rs_l": 3.5138
-     }
+     "desde": "2026-12-01",
+     "anterior": null
     },
     {
      "local": "Rio Verde",
@@ -1886,11 +1874,8 @@
      "rs_l": 3.5447,
      "tabela": 5.6647,
      "subvencao": 2.12,
-     "desde": "2026-10-01",
-     "anterior": {
-      "vigencia": "2026-09-17",
-      "rs_l": 3.5405
-     }
+     "desde": "2026-12-01",
+     "anterior": null
     },
     {
      "local": "Rondonópolis",
@@ -1899,7 +1884,7 @@
      "rs_l": 3.5681,
      "tabela": 5.6881,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1909,7 +1894,7 @@
      "rs_l": 3.6121,
      "tabela": 5.7321,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1919,7 +1904,7 @@
      "rs_l": 3.5681,
      "tabela": 5.6881,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1929,7 +1914,7 @@
      "rs_l": 3.2198,
      "tabela": 5.3398,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1939,7 +1924,7 @@
      "rs_l": 3.3665,
      "tabela": 5.4865,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1949,7 +1934,7 @@
      "rs_l": 3.3002,
      "tabela": 5.4202,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1959,7 +1944,7 @@
      "rs_l": 3.3069,
      "tabela": 5.4269,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1969,7 +1954,7 @@
      "rs_l": 3.3219,
      "tabela": 5.4419,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1979,7 +1964,7 @@
      "rs_l": 3.3246,
      "tabela": 5.4446,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1989,7 +1974,7 @@
      "rs_l": 3.153,
      "tabela": 5.273,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -1999,7 +1984,7 @@
      "rs_l": 3.1963,
      "tabela": 5.3163,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2009,7 +1994,7 @@
      "rs_l": 3.1981,
      "tabela": 5.3181,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2019,7 +2004,7 @@
      "rs_l": 3.1681,
      "tabela": 5.2881,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2029,7 +2014,7 @@
      "rs_l": 3.4117,
      "tabela": 5.5317,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2039,7 +2024,7 @@
      "rs_l": 3.4274,
      "tabela": 5.5474,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2049,7 +2034,7 @@
      "rs_l": 3.6425,
      "tabela": 5.7625,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2059,7 +2044,7 @@
      "rs_l": 3.6425,
      "tabela": 5.7625,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2069,7 +2054,7 @@
      "rs_l": 3.6725,
      "tabela": 5.7925,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2079,7 +2064,7 @@
      "rs_l": 3.3958,
      "tabela": 5.5158,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2089,7 +2074,7 @@
      "rs_l": 3.4167,
      "tabela": 5.5367,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2099,7 +2084,7 @@
      "rs_l": 3.4041,
      "tabela": 5.5241,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2109,7 +2094,7 @@
      "rs_l": 3.425,
      "tabela": 5.545,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2119,7 +2104,7 @@
      "rs_l": 3.1974,
      "tabela": 5.3174,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2129,7 +2114,7 @@
      "rs_l": 3.3346,
      "tabela": 5.4546,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     },
     {
@@ -2139,11 +2124,11 @@
      "rs_l": 3.3346,
      "tabela": 5.4546,
      "subvencao": 2.12,
-     "desde": "2026-06-01",
+     "desde": "2026-12-01",
      "anterior": null
     }
    ],
-   "fonte": "Tabela de Preços - Diesel S500 e S10 - 01.10.2026"
+   "fonte": "Tabela de Preços - Diesel S500 e S10 - 01.12.2026"
   }
  },
  "por_uf": {
