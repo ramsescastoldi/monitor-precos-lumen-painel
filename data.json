@@ -1,63 +1,59 @@
 {
-  "atualizado_em": "03/12/2026, 13:39:37",
+  "atualizado_em": "03/12/2026, 14:05:13",
   "semana_referencia": "2026-11-21",
   "distribuicao_ultima_data": "2026-12-01",
   "volumes": {
-    "mes_referencia": "set/2026",
-    "periodo_iso": "2026-09",
-    "total_mil_m3": 10837,
+    "mes_referencia": "out/2026",
+    "periodo_iso": "2026-10",
+    "total_mil_m3": 11207,
     "share_distribuidora": [
       {
         "distribuidora": "VIBRA ENERGIA S.A",
-        "volume": 2334.8,
-        "pct": 21.5
+        "volume": 2340.8,
+        "pct": 20.9
       },
       {
         "distribuidora": "RAIZEN S.A.",
-        "volume": 2103.2,
-        "pct": 19.4
+        "volume": 2047.8,
+        "pct": 18.3
       },
       {
         "distribuidora": "IPIRANGA PRODUTOS DE PETRÓLEO S.A",
-        "volume": 1742.4,
-        "pct": 16.1
-      },
-      {
-        "distribuidora": "ALE COMBUSTIVEIS S.A.",
-        "volume": 242.3,
-        "pct": 2.2
+        "volume": 1912,
+        "pct": 17.1
       },
       {
         "distribuidora": "ATEM' S DISTRIBUIDORA DE PETRÓLEO S.A.",
-        "volume": 238.5,
-        "pct": 2.2
+        "volume": 322.6,
+        "pct": 2.9
       },
       {
-        "distribuidora": "PETRÓLEO SABBÁ S.A.",
-        "volume": 215.7,
-        "pct": 2
+        "distribuidora": "ALE COMBUSTIVEIS S.A.",
+        "volume": 317.7,
+        "pct": 2.8
       },
       {
         "distribuidora": "ROYAL FIC DISTRIBUIDORA DE DERIVADOS DE PETRÓLEO S/A",
-        "volume": 197.2,
-        "pct": 1.8
+        "volume": 215.1,
+        "pct": 1.9
       },
       {
         "distribuidora": "LARCO COMERCIAL DE PRODUTOS DE PETRÓLEO LTDA.",
-        "volume": 195.7,
+        "volume": 205.7,
         "pct": 1.8
       },
       {
+        "distribuidora": "PETROBAHIA S/A",
+        "volume": 178.3,
+        "pct": 1.6
+      },
+      {
         "distribuidora": "Outras",
-        "volume": 3567,
-        "pct": 32.9
+        "volume": 3666.9,
+        "pct": 32.7
       }
     ],
     "evolucao_mensal": [
-      {
-        "label": "set/25",
-        "volume": 10366
-      },
       {
         "label": "out/25",
         "volume": 10630
@@ -96,126 +92,130 @@
       },
       {
         "label": "jul/26",
-        "volume": 11122
+        "volume": 11123
       },
       {
         "label": "ago/26",
-        "volume": 10660
+        "volume": 10661
       },
       {
         "label": "set/26",
-        "volume": 10837
+        "volume": 10866
+      },
+      {
+        "label": "out/26",
+        "volume": 11207
       }
     ],
     "por_regiao": [
       {
         "regiao": "SE",
         "nome": "Sudeste",
-        "volume": 4461.8,
-        "pct": 41.2
+        "volume": 4670,
+        "pct": 41.7
       },
       {
         "regiao": "NE",
         "nome": "Nordeste",
-        "volume": 2049.9,
-        "pct": 18.9
-      },
-      {
-        "regiao": "S",
-        "nome": "Sul",
-        "volume": 1915.3,
-        "pct": 17.7
+        "volume": 2104.2,
+        "pct": 18.8
       },
       {
         "regiao": "CO",
         "nome": "Centro-Oeste",
-        "volume": 1865.3,
+        "volume": 1923,
         "pct": 17.2
+      },
+      {
+        "regiao": "S",
+        "nome": "Sul",
+        "volume": 1920.3,
+        "pct": 17.1
       },
       {
         "regiao": "N",
         "nome": "Norte",
-        "volume": 544.4,
-        "pct": 5
+        "volume": 589.3,
+        "pct": 5.3
       }
     ],
     "comparativo_anual": {
-      "periodo": "jan–set",
-      "meses": 9,
+      "periodo": "jan–out",
+      "meses": 10,
       "ano_atual": 2026,
       "ano_anterior": 2025,
       "brasil": {
-        "atual": 92069,
-        "anterior": 88005,
-        "var_pct": 4.6
+        "atual": 103307,
+        "anterior": 98635,
+        "var_pct": 4.7
       },
       "por_regiao": [
         {
           "regiao": "SE",
           "nome": "Sudeste",
-          "atual": 39797,
-          "anterior": 39553,
-          "var_pct": 0.6
+          "atual": 44479,
+          "anterior": 44280,
+          "var_pct": 0.4
         },
         {
           "regiao": "S",
           "nome": "Sul",
-          "atual": 16821,
-          "anterior": 15086,
-          "var_pct": 11.5
+          "atual": 18741,
+          "anterior": 17023,
+          "var_pct": 10.1
         },
         {
           "regiao": "NE",
           "nome": "Nordeste",
-          "atual": 16374,
-          "anterior": 15339,
-          "var_pct": 6.7
+          "atual": 18484,
+          "anterior": 17234,
+          "var_pct": 7.3
         },
         {
           "regiao": "CO",
           "nome": "Centro-Oeste",
-          "atual": 14814,
-          "anterior": 14207,
-          "var_pct": 4.3
+          "atual": 16749,
+          "anterior": 15863,
+          "var_pct": 5.6
         },
         {
           "regiao": "N",
           "nome": "Norte",
-          "atual": 4263,
-          "anterior": 3820,
-          "var_pct": 11.6
+          "atual": 4854,
+          "anterior": 4235,
+          "var_pct": 14.6
         }
       ],
       "por_produto": [
         {
           "produto": "Diesel",
-          "atual": 43394,
-          "anterior": 41066,
-          "var_pct": 5.7
+          "atual": 48837,
+          "anterior": 46148,
+          "var_pct": 5.8
         },
         {
           "produto": "Gasolina",
-          "atual": 23674,
-          "anterior": 23462,
-          "var_pct": 0.9
+          "atual": 26249,
+          "anterior": 26084,
+          "var_pct": 0.6
         },
         {
           "produto": "Etanol Hidratado",
-          "atual": 14938,
-          "anterior": 14264,
-          "var_pct": 4.7
+          "atual": 16950,
+          "anterior": 16018,
+          "var_pct": 5.8
         },
         {
           "produto": "Etanol Anidro",
-          "atual": 9453,
-          "anterior": 8562,
-          "var_pct": 10.4
+          "atual": 10587,
+          "anterior": 9647,
+          "var_pct": 9.7
         },
         {
           "produto": "Outros",
-          "atual": 610,
-          "anterior": 651,
-          "var_pct": -6.2
+          "atual": 684,
+          "anterior": 737,
+          "var_pct": -7.1
         }
       ]
     }
