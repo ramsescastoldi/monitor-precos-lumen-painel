@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "03/12/2026, 15:15:18",
+  "atualizado_em": "03/12/2026, 17:52:43",
   "semana_referencia": "2026-11-21",
   "distribuicao_ultima_data": "2026-12-03",
   "volumes": {
@@ -1123,6 +1123,41 @@
         }
       }
     },
+    "RO": {
+      "n_cotacoes": 1,
+      "n_distribuidoras": 1,
+      "data_ref": "2026-12-03T00:00:00.000Z",
+      "gasolina": 5.85,
+      "etanol": 3.9,
+      "s10": 6.02,
+      "s500": 5.91,
+      "margem": {
+        "gasolina": {
+          "revenda": 7.408,
+          "distribuicao": 5.85,
+          "margem_rs": 1.558,
+          "margem_pct": 26.63
+        },
+        "etanol": {
+          "revenda": 5.178,
+          "distribuicao": 3.9,
+          "margem_rs": 1.278,
+          "margem_pct": 32.77
+        },
+        "s10": {
+          "revenda": 7.494,
+          "distribuicao": 6.02,
+          "margem_rs": 1.474,
+          "margem_pct": 24.49
+        },
+        "s500": {
+          "revenda": 7.306,
+          "distribuicao": 5.91,
+          "margem_rs": 1.396,
+          "margem_pct": 23.62
+        }
+      }
+    },
     "RS": {
       "n_cotacoes": 1,
       "n_distribuidoras": 1,
@@ -1563,6 +1598,18 @@
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-11-25"
+    },
+    {
+      "estado": "RO",
+      "distribuidora": "Equador",
+      "cidade": "Porto Velho",
+      "gasolina": 5.85,
+      "etanol": 3.9,
+      "s10": 6.02,
+      "s500": 5.91,
+      "modalidade": "Retira",
+      "observacoes": null,
+      "data_coleta": "2026-12-03"
     },
     {
       "estado": "RS",
