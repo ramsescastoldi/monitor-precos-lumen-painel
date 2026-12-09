@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T22:30:04.224Z",
+ "atualizado_em": "2026-12-09T13:30:04.537Z",
  "abicom": {
   "data": "2026-12-01",
   "fonte": "https://abicom.com.br/ppi/ppi-01-12-2026/",
@@ -125,7 +125,7 @@
   }
  },
  "ppi_anp": {
-  "semana": "16/11/2026 a 20/11/2026",
+  "semana": "30/11/2026 a 04/12/2026",
   "fonte": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-de-paridade-de-importacao",
   "pontos": [
    {
@@ -133,16 +133,16 @@
     "uf": "AM",
     "local_petrobras": "Itacoatiara",
     "gasolina": {
-     "ppi": 3.6237,
-     "ppi_ant": 3.6228,
+     "ppi": 3.4726,
+     "ppi_ant": 3.5279,
      "petrobras": 2.9408,
-     "arbitragem": -0.6829
+     "arbitragem": -0.5318
     },
     "diesel_s10": {
-     "ppi": 6.4052,
-     "ppi_ant": 6.6069,
+     "ppi": 5.7289,
+     "ppi_ant": 6.0605,
      "petrobras": 3.2182,
-     "arbitragem": -3.187
+     "arbitragem": -2.5107
     }
    },
    {
@@ -150,16 +150,16 @@
     "uf": "MA",
     "local_petrobras": "São Luís",
     "gasolina": {
-     "ppi": 3.6235,
-     "ppi_ant": 3.6139,
+     "ppi": 3.4444,
+     "ppi_ant": 3.5043,
      "petrobras": 2.9303,
-     "arbitragem": -0.6932
+     "arbitragem": -0.5141
     },
     "diesel_s10": {
-     "ppi": 6.3429,
-     "ppi_ant": 6.5371,
+     "ppi": 5.6395,
+     "ppi_ant": 5.9739,
      "petrobras": 3.153,
-     "arbitragem": -3.1899
+     "arbitragem": -2.4865
     }
    },
    {
@@ -167,16 +167,16 @@
     "uf": "PE",
     "local_petrobras": "Ipojuca",
     "gasolina": {
-     "ppi": 3.6009,
-     "ppi_ant": 3.5903,
+     "ppi": 3.4211,
+     "ppi_ant": 3.4814,
      "petrobras": 2.9476,
-     "arbitragem": -0.6533
+     "arbitragem": -0.4735
     },
     "diesel_s10": {
-     "ppi": 6.2823,
-     "ppi_ant": 6.461,
+     "ppi": 5.5682,
+     "ppi_ant": 5.908,
      "petrobras": 3.1674,
-     "arbitragem": -3.1149
+     "arbitragem": -2.4008
     }
    },
    {
@@ -184,14 +184,14 @@
     "uf": "BA",
     "local_petrobras": null,
     "gasolina": {
-     "ppi": 3.6135,
-     "ppi_ant": 3.6039,
+     "ppi": 3.4344,
+     "ppi_ant": 3.4943,
      "petrobras": null,
      "arbitragem": null
     },
     "diesel_s10": {
-     "ppi": 6.3329,
-     "ppi_ant": 6.5271,
+     "ppi": 5.6295,
+     "ppi_ant": 5.9639,
      "petrobras": null,
      "arbitragem": null
     }
@@ -201,16 +201,16 @@
     "uf": "SP",
     "local_petrobras": "Santos",
     "gasolina": {
-     "ppi": 3.6187,
-     "ppi_ant": 3.6092,
+     "ppi": 3.4396,
+     "ppi_ant": 3.4996,
      "petrobras": 2.9419,
-     "arbitragem": -0.6768
+     "arbitragem": -0.4977
     },
     "diesel_s10": {
-     "ppi": 6.341,
-     "ppi_ant": 6.5363,
+     "ppi": 5.6384,
+     "ppi_ant": 5.9724,
      "petrobras": 3.2198,
-     "arbitragem": -3.1212
+     "arbitragem": -2.4186
     }
    },
    {
@@ -218,16 +218,16 @@
     "uf": "PR",
     "local_petrobras": "Paranaguá",
     "gasolina": {
-     "ppi": 3.6099,
-     "ppi_ant": 3.6008,
+     "ppi": 3.4312,
+     "ppi_ant": 3.4909,
      "petrobras": 2.9549,
-     "arbitragem": -0.655
+     "arbitragem": -0.4763
     },
     "diesel_s10": {
-     "ppi": 6.35,
-     "ppi_ant": 6.5527,
+     "ppi": 5.6525,
+     "ppi_ant": 5.9839,
      "petrobras": 3.2363,
-     "arbitragem": -3.1137
+     "arbitragem": -2.4162
     }
    },
    {
@@ -235,14 +235,14 @@
     "uf": "RS",
     "local_petrobras": null,
     "gasolina": {
-     "ppi": 3.6198,
-     "ppi_ant": 3.6178,
+     "ppi": 3.4504,
+     "ppi_ant": 3.5053,
      "petrobras": null,
      "arbitragem": null
     },
     "diesel_s10": {
-     "ppi": 6.3308,
-     "ppi_ant": 6.5297,
+     "ppi": 5.6359,
+     "ppi_ant": 5.9659,
      "petrobras": null,
      "arbitragem": null
     }
@@ -252,14 +252,14 @@
     "uf": "RN",
     "local_petrobras": null,
     "gasolina": {
-     "ppi": 3.7766,
-     "ppi_ant": 3.758,
+     "ppi": 3.5896,
+     "ppi_ant": 3.6578,
      "petrobras": null,
      "arbitragem": null
     },
     "diesel_s10": {
-     "ppi": 6.4579,
-     "ppi_ant": 6.6286,
+     "ppi": 5.7366,
+     "ppi_ant": 6.0844,
      "petrobras": null,
      "arbitragem": null
     }
@@ -269,16 +269,16 @@
     "uf": "RJ",
     "local_petrobras": "Duque de Caxias",
     "gasolina": {
-     "ppi": 3.8225,
-     "ppi_ant": 3.8038,
+     "ppi": 3.6351,
+     "ppi_ant": 3.7042,
      "petrobras": 3.0889,
-     "arbitragem": -0.7336
+     "arbitragem": -0.5462
     },
     "diesel_s10": {
-     "ppi": 6.5448,
-     "ppi_ant": 6.731,
+     "ppi": 5.8339,
+     "ppi_ant": 6.177,
      "petrobras": 3.3545,
-     "arbitragem": -3.1903
+     "arbitragem": -2.4794
     }
    },
    {
@@ -286,16 +286,16 @@
     "uf": "MG",
     "local_petrobras": "Betim",
     "gasolina": {
-     "ppi": 3.8472,
-     "ppi_ant": 3.8273,
+     "ppi": 3.6587,
+     "ppi_ant": 3.729,
      "petrobras": 3.1006,
-     "arbitragem": -0.7466
+     "arbitragem": -0.5581
     },
     "diesel_s10": {
-     "ppi": 6.5695,
-     "ppi_ant": 6.7545,
+     "ppi": 5.8575,
+     "ppi_ant": 6.2018,
      "petrobras": 3.41,
-     "arbitragem": -3.1595
+     "arbitragem": -2.4475
     }
    },
    {
@@ -303,16 +303,16 @@
     "uf": "SP",
     "local_petrobras": "Cubatão",
     "gasolina": {
-     "ppi": 3.6577,
-     "ppi_ant": 3.6464,
+     "ppi": 3.4771,
+     "ppi_ant": 3.5387,
      "petrobras": 2.9823,
-     "arbitragem": -0.6754
+     "arbitragem": -0.4948
     },
     "diesel_s10": {
-     "ppi": 6.38,
-     "ppi_ant": 6.5736,
+     "ppi": 5.6758,
+     "ppi_ant": 6.0115,
      "petrobras": 3.2752,
-     "arbitragem": -3.1048
+     "arbitragem": -2.4006
     }
    },
    {
@@ -320,14 +320,14 @@
     "uf": "SP",
     "local_petrobras": null,
     "gasolina": {
-     "ppi": 3.6778,
-     "ppi_ant": 3.6656,
+     "ppi": 3.4963,
+     "ppi_ant": 3.5589,
      "petrobras": null,
      "arbitragem": null
     },
     "diesel_s10": {
-     "ppi": 6.4,
-     "ppi_ant": 6.5927,
+     "ppi": 5.695,
+     "ppi_ant": 6.0317,
      "petrobras": null,
      "arbitragem": null
     }
@@ -337,16 +337,16 @@
     "uf": "SP",
     "local_petrobras": "Paulínia",
     "gasolina": {
-     "ppi": 3.7298,
-     "ppi_ant": 3.7153,
+     "ppi": 3.5462,
+     "ppi_ant": 3.6112,
      "petrobras": 3.0608,
-     "arbitragem": -0.669
+     "arbitragem": -0.4854
     },
     "diesel_s10": {
-     "ppi": 6.4521,
-     "ppi_ant": 6.6425,
+     "ppi": 5.745,
+     "ppi_ant": 6.084,
      "petrobras": 3.3311,
-     "arbitragem": -3.121
+     "arbitragem": -2.4139
     }
    },
    {
@@ -354,16 +354,16 @@
     "uf": "SP",
     "local_petrobras": "São José dos Campos",
     "gasolina": {
-     "ppi": 3.7112,
-     "ppi_ant": 3.6975,
+     "ppi": 3.5283,
+     "ppi_ant": 3.5924,
      "petrobras": 3.0181,
-     "arbitragem": -0.6931
+     "arbitragem": -0.5102
     },
     "diesel_s10": {
-     "ppi": 6.4334,
-     "ppi_ant": 6.6246,
+     "ppi": 5.7271,
+     "ppi_ant": 6.0652,
      "petrobras": 3.3219,
-     "arbitragem": -3.1115
+     "arbitragem": -2.4052
     }
    },
    {
@@ -371,16 +371,16 @@
     "uf": "PR",
     "local_petrobras": "Araucária",
     "gasolina": {
-     "ppi": 3.6781,
-     "ppi_ant": 3.6659,
+     "ppi": 3.4966,
+     "ppi_ant": 3.5594,
      "petrobras": 3.0209,
-     "arbitragem": -0.6572
+     "arbitragem": -0.4757
     },
     "diesel_s10": {
-     "ppi": 6.4182,
-     "ppi_ant": 6.6178,
+     "ppi": 5.7179,
+     "ppi_ant": 6.0524,
      "petrobras": 3.3023,
-     "arbitragem": -3.1159
+     "arbitragem": -2.4156
     }
    },
    {
@@ -388,16 +388,16 @@
     "uf": "RS",
     "local_petrobras": "Canoas",
     "gasolina": {
-     "ppi": 3.6891,
-     "ppi_ant": 3.684,
+     "ppi": 3.5169,
+     "ppi_ant": 3.5749,
      "petrobras": 3.0452,
-     "arbitragem": -0.6439
+     "arbitragem": -0.4717
     },
     "diesel_s10": {
-     "ppi": 6.4002,
-     "ppi_ant": 6.5959,
+     "ppi": 5.7024,
+     "ppi_ant": 6.0355,
      "petrobras": 3.2834,
-     "arbitragem": -3.1168
+     "arbitragem": -2.419
     }
    }
   ]
