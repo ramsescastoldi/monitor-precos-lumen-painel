@@ -52,11 +52,19 @@ export function lerAbicom(ws) {
     if (!h) throw new Error('polo não encontrado: ' + nome);
     const cel = (y, re) => {
       const w = ws.find((w) => Math.abs(w.cx - h.cx) < 45 && Math.abs(w.cy - y) < 8 && re.test(w.t));
-      if (!w) throw new Error(`${nome}: célula vazia`);
-      return w.t.match(re)[0];
+      return w ? w.t.match(re)[0] : null;
     };
     const prod = (p, i, d, c) => {
-      const v = { preco: br(cel(p, /-?\d+,\d{4}/)), ppi: br(cel(i, /-?\d+,\d{4}/)), defasagem: br(cel(d, /-?\d+,\d{4}/)), pct: parseInt(cel(c, /-?\d+(?=%)/)) };
+      const n = (y) => { const t = cel(y, /-?\d+,\d{4}/); return t == null ? null : br(t); };
+      const v = { preco: n(p), ppi: n(i), defasagem: n(d), pct: cel(c, /-?\d+(?=%)/) };
+      // the abicom watermark sometimes garbles one digit (09/12: Araucária "-2,299ął"); preço − PPI = defasagem,
+      // so a single unreadable R$ cell is rebuilt from the other two and the % check below still validates it
+      const falta = ['preco', 'ppi', 'defasagem'].filter((k) => v[k] == null);
+      if (falta.length > 1 || v.pct == null) throw new Error(`${nome}: célula vazia`);
+      if (falta[0] === 'preco') v.preco = r4(v.ppi + v.defasagem);
+      if (falta[0] === 'ppi') v.ppi = r4(v.preco - v.defasagem);
+      if (falta[0] === 'defasagem') v.defasagem = r4(v.preco - v.ppi);
+      v.pct = parseInt(v.pct);
       // the table must be internally consistent; one bad OCR digit fails the whole read
       if (Math.abs(v.preco - v.ppi - v.defasagem) > 0.0015) throw new Error(`${nome}: preço − PPI ≠ defasagem (${JSON.stringify(v)})`);
       if (Math.abs((v.defasagem / v.preco) * 100 - v.pct) > 1.5) throw new Error(`${nome}: % não confere (${JSON.stringify(v)})`);
