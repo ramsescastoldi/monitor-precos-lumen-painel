@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "09/12/2026, 10:19:00",
+  "atualizado_em": "09/12/2026, 10:50:48",
   "semana_referencia": "2026-12-04",
   "distribuicao_ultima_data": "2026-12-09",
   "volumes": {
@@ -1027,34 +1027,34 @@
       "n_cotacoes": 19,
       "n_distribuidoras": 19,
       "data_ref": "2026-12-09T00:00:00.000Z",
-      "gasolina": 5.106,
-      "etanol": 3.446,
-      "s10": 5.877,
-      "s500": 5.791,
+      "gasolina": 5.133,
+      "etanol": 3.437,
+      "s10": 5.854,
+      "s500": 5.776,
       "margem": {
         "gasolina": {
           "revenda": 6.733,
-          "distribuicao": 5.106,
-          "margem_rs": 1.627,
-          "margem_pct": 31.86
+          "distribuicao": 5.133,
+          "margem_rs": 1.6,
+          "margem_pct": 31.17
         },
         "etanol": {
           "revenda": 4.197,
-          "distribuicao": 3.446,
-          "margem_rs": 0.751,
-          "margem_pct": 21.79
+          "distribuicao": 3.437,
+          "margem_rs": 0.76,
+          "margem_pct": 22.11
         },
         "s10": {
           "revenda": 7.374,
-          "distribuicao": 5.877,
-          "margem_rs": 1.497,
-          "margem_pct": 25.47
+          "distribuicao": 5.854,
+          "margem_rs": 1.52,
+          "margem_pct": 25.97
         },
         "s500": {
           "revenda": 7.218,
-          "distribuicao": 5.791,
-          "margem_rs": 1.427,
-          "margem_pct": 24.64
+          "distribuicao": 5.776,
+          "margem_rs": 1.442,
+          "margem_pct": 24.97
         }
       }
     },
@@ -1129,32 +1129,37 @@
       }
     },
     "SP": {
-      "n_cotacoes": 2,
-      "n_distribuidoras": 2,
+      "n_cotacoes": 3,
+      "n_distribuidoras": 3,
       "data_ref": "2026-12-09T00:00:00.000Z",
-      "gasolina": 5.055,
-      "etanol": null,
-      "s10": 5.7,
-      "s500": 5.475,
+      "gasolina": 5.097,
+      "etanol": 3.68,
+      "s10": 5.717,
+      "s500": 5.557,
       "margem": {
         "gasolina": {
           "revenda": 6.399,
-          "distribuicao": 5.055,
-          "margem_rs": 1.344,
-          "margem_pct": 26.59
+          "distribuicao": 5.097,
+          "margem_rs": 1.302,
+          "margem_pct": 25.54
         },
-        "etanol": null,
+        "etanol": {
+          "revenda": 4.229,
+          "distribuicao": 3.68,
+          "margem_rs": 0.549,
+          "margem_pct": 14.92
+        },
         "s10": {
           "revenda": 7.269,
-          "distribuicao": 5.7,
-          "margem_rs": 1.569,
-          "margem_pct": 27.53
+          "distribuicao": 5.717,
+          "margem_rs": 1.552,
+          "margem_pct": 27.15
         },
         "s500": {
           "revenda": 6.998,
-          "distribuicao": 5.475,
-          "margem_rs": 1.523,
-          "margem_pct": 27.82
+          "distribuicao": 5.557,
+          "margem_rs": 1.441,
+          "margem_pct": 25.93
         }
       }
     }
@@ -1296,13 +1301,13 @@
       "estado": "MT",
       "distribuidora": "Ipiranga",
       "cidade": "Cuiaba",
-      "gasolina": null,
-      "etanol": null,
-      "s10": 6.29,
-      "s500": 6.39,
+      "gasolina": 5.61,
+      "etanol": 3.29,
+      "s10": 6.01,
+      "s500": 6.17,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-01"
+      "data_coleta": "2026-12-09"
     },
     {
       "estado": "MT",
@@ -1392,10 +1397,10 @@
       "estado": "MT",
       "distribuidora": "Viva",
       "cidade": "Varzea Grande",
-      "gasolina": null,
-      "etanol": 3.39,
-      "s10": 5.85,
-      "s500": 5.85,
+      "gasolina": 5.1,
+      "etanol": 3.4,
+      "s10": 5.74,
+      "s500": 5.8,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-09"
@@ -1480,6 +1485,18 @@
       "etanol": null,
       "s10": 5.7,
       "s500": 5.45,
+      "modalidade": "Retira",
+      "observacoes": null,
+      "data_coleta": "2026-12-09"
+    },
+    {
+      "estado": "SP",
+      "distribuidora": "Ipiranga",
+      "cidade": "Paulinia",
+      "gasolina": 5.18,
+      "etanol": 3.68,
+      "s10": 5.75,
+      "s500": 5.72,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-09"
