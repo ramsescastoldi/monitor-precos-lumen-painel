@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026, 10:42:16",
+  "atualizado_em": "11/12/2026, 10:46:31",
   "semana_referencia": "2026-12-04",
   "distribuicao_ultima_data": "2026-12-11",
   "volumes": {
@@ -953,6 +953,36 @@
     }
   },
   "distribuicao_estado": {
+    "BA": {
+      "n_cotacoes": 1,
+      "n_distribuidoras": 1,
+      "data_ref": "2026-12-11T00:00:00.000Z",
+      "gasolina": 5.3,
+      "etanol": null,
+      "s10": 5.8,
+      "s500": 5.85,
+      "margem": {
+        "gasolina": {
+          "revenda": 6.604,
+          "distribuicao": 5.3,
+          "margem_rs": 1.304,
+          "margem_pct": 24.6
+        },
+        "etanol": null,
+        "s10": {
+          "revenda": 7.342,
+          "distribuicao": 5.8,
+          "margem_rs": 1.542,
+          "margem_pct": 26.59
+        },
+        "s500": {
+          "revenda": 7.225,
+          "distribuicao": 5.85,
+          "margem_rs": 1.375,
+          "margem_pct": 23.5
+        }
+      }
+    },
     "GO": {
       "n_cotacoes": 5,
       "n_distribuidoras": 5,
@@ -1059,19 +1089,19 @@
       }
     },
     "PR": {
-      "n_cotacoes": 3,
-      "n_distribuidoras": 3,
+      "n_cotacoes": 4,
+      "n_distribuidoras": 4,
       "data_ref": "2026-12-11T00:00:00.000Z",
-      "gasolina": 5.183,
+      "gasolina": 5.168,
       "etanol": 3.82,
-      "s10": 5.947,
-      "s500": 5.527,
+      "s10": 5.91,
+      "s500": 5.483,
       "margem": {
         "gasolina": {
           "revenda": 6.577,
-          "distribuicao": 5.183,
-          "margem_rs": 1.394,
-          "margem_pct": 26.9
+          "distribuicao": 5.168,
+          "margem_rs": 1.409,
+          "margem_pct": 27.26
         },
         "etanol": {
           "revenda": 4.458,
@@ -1081,15 +1111,15 @@
         },
         "s10": {
           "revenda": 7.36,
-          "distribuicao": 5.947,
-          "margem_rs": 1.413,
-          "margem_pct": 23.76
+          "distribuicao": 5.91,
+          "margem_rs": 1.45,
+          "margem_pct": 24.53
         },
         "s500": {
           "revenda": 6.862,
-          "distribuicao": 5.527,
-          "margem_rs": 1.335,
-          "margem_pct": 24.15
+          "distribuicao": 5.483,
+          "margem_rs": 1.379,
+          "margem_pct": 25.15
         }
       }
     },
@@ -1132,39 +1162,51 @@
       "n_cotacoes": 4,
       "n_distribuidoras": 4,
       "data_ref": "2026-12-11T00:00:00.000Z",
-      "gasolina": 5.078,
-      "etanol": 3.745,
-      "s10": 5.775,
-      "s500": 5.643,
+      "gasolina": 5.085,
+      "etanol": 3.77,
+      "s10": 5.683,
+      "s500": 5.515,
       "margem": {
         "gasolina": {
           "revenda": 6.399,
-          "distribuicao": 5.078,
-          "margem_rs": 1.321,
-          "margem_pct": 26.01
+          "distribuicao": 5.085,
+          "margem_rs": 1.314,
+          "margem_pct": 25.84
         },
         "etanol": {
           "revenda": 4.229,
-          "distribuicao": 3.745,
-          "margem_rs": 0.484,
-          "margem_pct": 12.92
+          "distribuicao": 3.77,
+          "margem_rs": 0.459,
+          "margem_pct": 12.18
         },
         "s10": {
           "revenda": 7.269,
-          "distribuicao": 5.775,
-          "margem_rs": 1.494,
-          "margem_pct": 25.87
+          "distribuicao": 5.683,
+          "margem_rs": 1.586,
+          "margem_pct": 27.91
         },
         "s500": {
           "revenda": 6.998,
-          "distribuicao": 5.643,
-          "margem_rs": 1.355,
-          "margem_pct": 24.01
+          "distribuicao": 5.515,
+          "margem_rs": 1.483,
+          "margem_pct": 26.89
         }
       }
     }
   },
   "distribuidoras_detalhe": [
+    {
+      "estado": "BA",
+      "distribuidora": "Royal Fic",
+      "cidade": "Luiz Eduardo M.",
+      "gasolina": 5.3,
+      "etanol": null,
+      "s10": 5.8,
+      "s500": 5.85,
+      "modalidade": "retira",
+      "observacoes": null,
+      "data_coleta": "2026-12-11"
+    },
     {
       "estado": "GO",
       "distribuidora": "Equador",
@@ -1526,6 +1568,18 @@
       "data_coleta": "2026-12-09"
     },
     {
+      "estado": "PR",
+      "distribuidora": "Royal Fic",
+      "cidade": "Araucaria",
+      "gasolina": 5.12,
+      "etanol": null,
+      "s10": 5.8,
+      "s500": 5.35,
+      "modalidade": "Retira",
+      "observacoes": null,
+      "data_coleta": "2026-12-11"
+    },
+    {
       "estado": "RO",
       "distribuidora": "Equador",
       "cidade": "Porto Velho",
@@ -1577,10 +1631,10 @@
       "estado": "SP",
       "distribuidora": "Royal Fic",
       "cidade": "Paulinia",
-      "gasolina": 5.02,
-      "etanol": 3.81,
-      "s10": 5.95,
-      "s500": 5.9,
+      "gasolina": 5.05,
+      "etanol": 3.86,
+      "s10": 5.58,
+      "s500": 5.39,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-11"
