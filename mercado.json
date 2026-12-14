@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-11T22:30:03.717Z",
+ "atualizado_em": "2026-12-14T07:24:26.831Z",
  "abicom": {
-  "data": "2026-12-10",
-  "fonte": "https://abicom.com.br/ppi/ppi-10-12-2026/",
+  "data": "2026-12-11",
+  "fonte": "https://abicom.com.br/ppi/ppi-11-12-2026/",
   "polos": [
    {
     "polo": "Itaqui",
@@ -10,14 +10,14 @@
     "empresa": "Petrobras",
     "diesel": {
      "preco": 3.1963,
-     "ppi": 5.1842,
-     "defasagem": -1.9879,
-     "pct": -62
+     "ppi": 5.1998,
+     "defasagem": -2.0035,
+     "pct": -63
     },
     "gasolina": {
      "preco": 2.9303,
-     "ppi": 3.3072,
-     "defasagem": -0.3769,
+     "ppi": 3.3181,
+     "defasagem": -0.3878,
      "pct": -13
     }
    },
@@ -27,15 +27,15 @@
     "empresa": "Petrobras",
     "diesel": {
      "preco": 3.1674,
-     "ppi": 5.1842,
-     "defasagem": -2.0168,
+     "ppi": 5.1998,
+     "defasagem": -2.0324,
      "pct": -64
     },
     "gasolina": {
      "preco": 2.9476,
-     "ppi": 3.3072,
-     "defasagem": -0.3596,
-     "pct": -12
+     "ppi": 3.3181,
+     "defasagem": -0.3705,
+     "pct": -13
     }
    },
    {
@@ -44,14 +44,14 @@
     "empresa": "Petrobras",
     "diesel": {
      "preco": 3.3311,
-     "ppi": 5.5061,
-     "defasagem": -2.175,
-     "pct": -65
+     "ppi": 5.5235,
+     "defasagem": -2.1924,
+     "pct": -66
     },
     "gasolina": {
      "preco": 3.0608,
-     "ppi": 3.6048,
-     "defasagem": -0.544,
+     "ppi": 3.6173,
+     "defasagem": -0.5565,
      "pct": -18
     }
    },
@@ -61,14 +61,14 @@
     "empresa": "Petrobras",
     "diesel": {
      "preco": 3.3023,
-     "ppi": 5.4647,
-     "defasagem": -2.1624,
-     "pct": -65
+     "ppi": 5.4821,
+     "defasagem": -2.1798,
+     "pct": -66
     },
     "gasolina": {
      "preco": 3.0209,
-     "ppi": 3.5634,
-     "defasagem": -0.5425,
+     "ppi": 3.5759,
+     "defasagem": -0.555,
      "pct": -18
     }
    },
@@ -78,14 +78,14 @@
     "empresa": "Petrobras",
     "diesel": {
      "preco": 3.3532,
-     "ppi": 5.2009,
-     "defasagem": -1.8477,
-     "pct": -55
+     "ppi": 5.2165,
+     "defasagem": -1.8633,
+     "pct": -56
     },
     "gasolina": {
      "preco": 3.0808,
-     "ppi": 3.3238,
-     "defasagem": -0.243,
+     "ppi": 3.3347,
+     "defasagem": -0.2539,
      "pct": -8
     }
    },
@@ -95,32 +95,32 @@
     "empresa": "Acelen",
     "diesel": {
      "preco": 3.6603,
-     "ppi": 5.2688,
-     "defasagem": -1.6085,
+     "ppi": 5.2845,
+     "defasagem": -1.6242,
      "pct": -44
     },
     "gasolina": {
      "preco": 3.5284,
-     "ppi": 3.3918,
-     "defasagem": 0.1366,
+     "ppi": 3.4027,
+     "defasagem": 0.1257,
      "pct": 4
     }
    }
   ],
   "media_petrobras": {
    "diesel": {
-    "defasagem": -2.038
+    "defasagem": -2.0543
    },
    "gasolina": {
-    "defasagem": -0.4132
+    "defasagem": -0.4247
    }
   },
   "media_principais": {
    "diesel": {
-    "defasagem": -1.9664
+    "defasagem": -1.9826
    },
    "gasolina": {
-    "defasagem": -0.3216
+    "defasagem": -0.333
    }
   }
  },
