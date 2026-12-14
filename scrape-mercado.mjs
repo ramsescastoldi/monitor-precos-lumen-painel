@@ -18,6 +18,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import XLSX from 'xlsx';
+import { motivoAlarme, idadeEmDias, diaLocal } from './alarme-abicom.mjs';
 
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(DIR, 'mercado.json');
@@ -45,7 +46,7 @@ const POLOS = [['Itaqui', 'MA', 'Petrobras'], ['Suape', 'PE', 'Petrobras'], ['Pa
 
 export function lerAbicom(ws) {
   const linhas = (re) => ws.filter((w) => re.test(w.t)).sort((a, b) => a.cy - b.cy).map((w) => w.cy);
-  const [pd, pg] = linhas(/^Pre[çc]o \(R/), [id, ig] = linhas(/^PPI \(R/), [dd, dg] = linhas(/^Defasagem \(R/), [cd, cg] = linhas(/^% Defasado/);
+  const [pd, pg] = linhas(/^Pre[çc]o \(R/), [id, ig] = linhas(/^PPI \(R/), [dd, dg] = linhas(/^Defasagem \(R/), [cd, cg] = linhas(/^% Defasad/);
   if ([pd, pg, id, ig, dd, dg, cd, cg].some((v) => v == null)) throw new Error('rótulos da tabela não encontrados');
   const polos = POLOS.map(([nome, uf, empresa]) => {
     const h = ws.find((w) => w.t.trim() === nome);
@@ -170,6 +171,46 @@ for (const [k, fn] of Object.entries({ abicom, ppi_anp: ppiAnp, produtor, etanol
 }
 fs.rmSync(TMP, { recursive: true, force: true });
 if (erros.length) console.error('AVISO (mantido o anterior):\n  ' + erros.join('\n  '));
+
+// ALARME DE OCR. Falha de leitura da tabela degradava em silencio: o scraper ficava com a tabela
+// anterior e so reclamava no stderr, que ninguem le. Em 01/12/2026 o painel saiu com defasagem de
+// 24/07, quatro meses velha. Agora toca no Telegram.
+// Nao toca quando o post do dia ainda nao existe ("post PPI nao encontrado"): isso e so rodada cedo.
+const alarme = async (txt) => {
+  const bot = process.env.TELEGRAM_MAESTRO_BOT_TOKEN;
+  const chat = process.env.TELEGRAM_MAESTRO_CHAT || process.env.TELEGRAM_RAMSES_CHAT; // mesma rota do alerta-precos.mjs
+  if (!bot || !chat) return console.error('ALARME SEM ROTA (falta TELEGRAM_MAESTRO_BOT_TOKEN / chat no cofre):\n' + txt);
+  try {
+    const r = await fetch(`https://api.telegram.org/bot${bot}/sendMessage`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text: txt, disable_web_page_preview: true }),
+      signal: AbortSignal.timeout(20000),
+    });
+    console.error(r.ok ? 'ALARME enviado' : 'ALARME recusado pelo Telegram: HTTP ' + r.status);
+  } catch (e) { console.error('ALARME nao saiu: ' + e.message); }
+};
+
+const eAbicom = erros.find((e) => e.startsWith('abicom: '));
+const dataAbicom = out.abicom?.data || null;
+const idadeAbicom = dataAbicom ? idadeEmDias(dataAbicom) : null;
+const motivo = motivoAlarme(eAbicom, dataAbicom, idadeAbicom);
+
+if (!TESTE && motivo) {
+  // um toque por motivo por dia: o scraper roda varias vezes e nao pode virar sino
+  const marca = path.join(DIR, `.alarme-${motivo}-${diaLocal()}`);
+  if (fs.existsSync(marca)) console.error(`ALARME ${motivo} já tocou hoje`);
+  else {
+    const corpo = motivo === 'sem-tabela'
+      ? 'MONITOR: sem tabela ABICOM nenhuma em mercado.json — o painel vai sair SEM defasagem.'
+      : motivo === 'ocr'
+        ? `MONITOR: OCR da ABICOM quebrou. A tabela do post foi achada mas não foi lida, e o mercado.json ficou com a de ${dataAbicom} (${idadeAbicom} dia(s)).`
+        : `MONITOR: defasagem ABICOM parada em ${dataAbicom}, há ${idadeAbicom} dias.`;
+    await alarme(`${corpo}\n\nErro: ${eAbicom || '(nenhum — o post do dia não entrou)'}\n\nConferir: /bin/zsh ~/monitor-precos-lumen-painel/rodar-mercado.sh`);
+    fs.writeFileSync(marca, '');
+  }
+}
+// marcas velhas nao se acumulam
+for (const f of fs.readdirSync(DIR)) if (/^\.alarme-.+-(\d{4}-\d{2}-\d{2})$/.test(f) && f.slice(-10) < diaLocal(Date.now() - 7 * 864e5)) fs.rmSync(path.join(DIR, f), { force: true });
 if (TESTE) console.log(JSON.stringify(out, null, 1));
 else if (JSON.stringify({ ...out, atualizado_em: 0 }) === JSON.stringify({ ...anterior, atualizado_em: 0 })) console.log('mercado.json: sem mudança');
 else if (Object.keys(out).length > 1) {
