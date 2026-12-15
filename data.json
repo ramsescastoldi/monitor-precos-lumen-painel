@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "15/12/2026, 08:31:48",
+  "atualizado_em": "15/12/2026, 10:36:18",
   "semana_referencia": "2026-12-11",
-  "distribuicao_ultima_data": "2026-12-11",
+  "distribuicao_ultima_data": "2026-12-15",
   "volumes": {
     "mes_referencia": "out/2026",
     "periodo_iso": "2026-10",
@@ -1056,11 +1056,11 @@
     "MT": {
       "n_cotacoes": 19,
       "n_distribuidoras": 19,
-      "data_ref": "2026-12-11T00:00:00.000Z",
+      "data_ref": "2026-12-15T00:00:00.000Z",
       "gasolina": 5.121,
-      "etanol": 3.431,
-      "s10": 5.846,
-      "s500": 5.764,
+      "etanol": 3.435,
+      "s10": 5.844,
+      "s500": 5.758,
       "margem": {
         "gasolina": {
           "revenda": 6.7,
@@ -1070,21 +1070,21 @@
         },
         "etanol": {
           "revenda": 4.19,
-          "distribuicao": 3.431,
-          "margem_rs": 0.759,
-          "margem_pct": 22.12
+          "distribuicao": 3.435,
+          "margem_rs": 0.755,
+          "margem_pct": 21.98
         },
         "s10": {
           "revenda": 7.154,
-          "distribuicao": 5.846,
-          "margem_rs": 1.308,
-          "margem_pct": 22.37
+          "distribuicao": 5.844,
+          "margem_rs": 1.31,
+          "margem_pct": 22.42
         },
         "s500": {
           "revenda": 6.98,
-          "distribuicao": 5.764,
-          "margem_rs": 1.216,
-          "margem_pct": 21.1
+          "distribuicao": 5.758,
+          "margem_rs": 1.222,
+          "margem_pct": 21.22
         }
       }
     },
@@ -1337,7 +1337,7 @@
       "s500": 5.55,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-11"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1349,7 +1349,7 @@
       "s500": 5.62,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1361,7 +1361,7 @@
       "s500": 5.85,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1373,7 +1373,7 @@
       "s500": 5.73,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1385,7 +1385,7 @@
       "s500": 6.18,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1397,7 +1397,7 @@
       "s500": 5.6,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1421,7 +1421,7 @@
       "s500": 5.87,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1433,7 +1433,7 @@
       "s500": 5.57,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1445,7 +1445,7 @@
       "s500": 5.81,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1457,19 +1457,19 @@
       "s500": 5.5,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-11"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
       "distribuidora": "Royal Fic",
       "cidade": "Cuiaba",
       "gasolina": 5.15,
-      "etanol": 3.37,
-      "s10": 5.65,
-      "s500": 5.6,
+      "etanol": null,
+      "s10": 5.6,
+      "s500": 5.49,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-11"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1481,7 +1481,7 @@
       "s500": 5.65,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1493,7 +1493,7 @@
       "s500": 5.89,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-11"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1505,7 +1505,7 @@
       "s500": 5.8,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1517,7 +1517,7 @@
       "s500": 5.99,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "MT",
@@ -1529,7 +1529,7 @@
       "s500": 5.67,
       "modalidade": "Retira",
       "observacoes": null,
-      "data_coleta": "2026-12-09"
+      "data_coleta": "2026-12-15"
     },
     {
       "estado": "PR",
