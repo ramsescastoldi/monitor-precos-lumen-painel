@@ -8,6 +8,10 @@ on:
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: lumen-sync-distribuidoras-main
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -15,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: refs/heads/main
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: actions/setup-node@v6
