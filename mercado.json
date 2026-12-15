@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T16:00:03.247Z",
+ "atualizado_em": "2026-12-15T22:30:04.827Z",
  "abicom": {
   "data": "2026-12-15",
   "fonte": "https://abicom.com.br/ppi/ppi-15-12-2026/",
@@ -487,9 +487,9 @@
  },
  "etanol": {
   "hidratado_paulinia_diario": {
-   "periodo": "14/12/2026",
-   "rs_l": 3.1475,
-   "anterior": 3.135
+   "periodo": "15/12/2026",
+   "rs_l": 3.1805,
+   "anterior": 3.1475
   },
   "hidratado_sp": {
    "periodo": "07 - 11/12/2026",
