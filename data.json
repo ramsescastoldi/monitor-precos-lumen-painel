@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026, 10:41:23",
+  "atualizado_em": "15/12/2026, 10:51:24",
   "semana_referencia": "2026-12-11",
   "distribuicao_ultima_data": "2026-12-15",
   "volumes": {
@@ -1054,37 +1054,37 @@
       }
     },
     "MT": {
-      "n_cotacoes": 15,
-      "n_distribuidoras": 15,
+      "n_cotacoes": 14,
+      "n_distribuidoras": 14,
       "data_ref": "2026-12-15T00:00:00.000Z",
-      "gasolina": 5.099,
-      "etanol": 3.492,
-      "s10": 5.679,
-      "s500": 5.632,
+      "gasolina": 5.11,
+      "etanol": 3.453,
+      "s10": 5.659,
+      "s500": 5.605,
       "margem": {
         "gasolina": {
           "revenda": 6.7,
-          "distribuicao": 5.099,
-          "margem_rs": 1.601,
-          "margem_pct": 31.4
+          "distribuicao": 5.11,
+          "margem_rs": 1.59,
+          "margem_pct": 31.12
         },
         "etanol": {
           "revenda": 4.19,
-          "distribuicao": 3.492,
-          "margem_rs": 0.698,
-          "margem_pct": 19.99
+          "distribuicao": 3.453,
+          "margem_rs": 0.737,
+          "margem_pct": 21.34
         },
         "s10": {
           "revenda": 7.154,
-          "distribuicao": 5.679,
-          "margem_rs": 1.475,
-          "margem_pct": 25.97
+          "distribuicao": 5.659,
+          "margem_rs": 1.495,
+          "margem_pct": 26.42
         },
         "s500": {
           "revenda": 6.98,
-          "distribuicao": 5.632,
-          "margem_rs": 1.348,
-          "margem_pct": 23.93
+          "distribuicao": 5.605,
+          "margem_rs": 1.375,
+          "margem_pct": 24.53
         }
       }
     },
@@ -1331,10 +1331,10 @@
       "estado": "MT",
       "distribuidora": "Ciapetro",
       "cidade": "Varzea Grande",
-      "gasolina": 5.12,
-      "etanol": 3.95,
-      "s10": 5.72,
-      "s500": 5.62,
+      "gasolina": 5.15,
+      "etanol": 3.47,
+      "s10": 5.64,
+      "s500": 5.5,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-15"
@@ -1437,22 +1437,10 @@
     },
     {
       "estado": "MT",
-      "distribuidora": "Terra brasil",
-      "cidade": "Varzea Grande",
-      "gasolina": 4.99,
-      "etanol": 3.48,
-      "s10": 5.89,
-      "s500": 5.89,
-      "modalidade": "Retira",
-      "observacoes": null,
-      "data_coleta": "2026-12-15"
-    },
-    {
-      "estado": "MT",
       "distribuidora": "Viva",
       "cidade": "Varzea Grande",
-      "gasolina": 5.1,
-      "etanol": 3.4,
+      "gasolina": null,
+      "etanol": 3.48,
       "s10": 5.74,
       "s500": 5.8,
       "modalidade": "Retira",
