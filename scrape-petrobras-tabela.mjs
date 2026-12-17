@@ -50,35 +50,47 @@ function palavras(arquivo) {
 
 export function lerTabela(ws) {
   const paginas = [...new Set(ws.map((w) => w.pag))];
-  const secoes = {}; // key → last page of that section
+  const secoes = {}; // key → every page of that section (the history spans many pages)
   for (const p of paginas) {
     const titulo = ws.filter((w) => w.pag === p && w.y < 40).map((w) => w.t).join(' ');
     const s = SECAO.find(([re]) => re.test(titulo));
-    if (s && ws.some((w) => w.pag === p && DATA.test(w.t))) secoes[s[1]] = p;
+    if (s && ws.some((w) => w.pag === p && DATA.test(w.t))) (secoes[s[1]] ??= []).push(p);
   }
   const out = {};
-  for (const [key, p] of Object.entries(secoes)) {
-    const pw = ws.filter((w) => w.pag === p);
-    const linhas = pw.filter((w) => /^\([A-Z]{2}\)$/.test(w.t));
-    const topo = Math.min(...linhas.map((w) => w.y));
-    // date columns in the header; a "desconto" label right above/below marks a discounted column
-    const cols = pw.filter((w) => DATA.test(w.t) && w.y < topo).map((w) => ({ data: iso(w.t), cx: w.x + w.w / 2 }))
-      .map((c) => ({ ...c, desconto: pw.some((w) => /desconto/i.test(w.t) && w.y < topo && Math.abs(w.x + w.w / 2 - c.cx) < 14) }))
-      .sort((a, b) => a.cx - b.cx);
+  for (const [key, pags] of Object.entries(secoes)) {
+    // per point (local|UF|modality): every {data, desconto, v} cell across all pages of the section.
+    // Reading only the last page lost the history: on 01/12/2026 the S10 last page held just the
+    // 01.12 column, so the bulletin said "desde 01/12" while the price was unchanged since 01/06.
+    const celulas = new Map();
+    for (const p of pags) {
+      const pw = ws.filter((w) => w.pag === p);
+      const linhas = pw.filter((w) => /^\([A-Z]{2}\)$/.test(w.t));
+      if (!linhas.length) continue;
+      const topo = Math.min(...linhas.map((w) => w.y));
+      // date columns in the header; a "desconto" label right above/below marks a discounted column
+      const cols = pw.filter((w) => DATA.test(w.t) && w.y < topo).map((w) => ({ data: iso(w.t), cx: w.x + w.w / 2 }))
+        .map((c) => ({ ...c, desconto: pw.some((w) => /desconto/i.test(w.t) && w.y < topo && Math.abs(w.x + w.w / 2 - c.cx) < 14) }));
+      for (const uf of linhas) {
+        const linha = pw.filter((w) => Math.abs(w.y - uf.y) < 1.5);
+        const local = linha.filter((w) => w.x < uf.x).map((w) => w.t).join(' ');
+        const mod = linha.find((w) => w.x > uf.x && /^[A-Z]{3}$/.test(w.t))?.t || '';
+        const k = `${local}|${uf.t}|${mod}`;
+        if (!celulas.has(k)) celulas.set(k, { local, uf: uf.t.slice(1, 3), mod, cel: [] });
+        for (const w of linha.filter((w) => VALOR.test(w.t))) {
+          const c = cols.find((c) => Math.abs(w.x + w.w / 2 - c.cx) < 12);
+          if (c) celulas.get(k).cel.push({ data: c.data, desconto: c.desconto, v: num(w.t) });
+        }
+      }
+    }
     // Discount columns = government subsidy (MP 1.358/1.363/1.391): Petrobras charges the
     // discounted price, so per vigência the effective price is discount ?? list.
-    const datas = [...new Set(cols.map((c) => c.data))].sort();
+    const datas = [...new Set([...celulas.values()].flatMap((x) => x.cel.map((c) => c.data)))].sort();
     const ult = datas[datas.length - 1];
     const lr = (v) => (v == null ? null : +(v / 1000).toFixed(4));
     const pontos = [];
-    for (const uf of linhas) {
-      const linha = pw.filter((w) => Math.abs(w.y - uf.y) < 1.5);
-      const local = linha.filter((w) => w.x < uf.x).map((w) => w.t).join(' ');
-      const mod = linha.find((w) => w.x > uf.x && /^[A-Z]{3}$/.test(w.t))?.t || '';
-      const valores = linha.filter((w) => VALOR.test(w.t)).map((w) => ({ v: num(w.t), cx: w.x + w.w / 2 }));
-      const em = (c) => c && valores.find((v) => Math.abs(v.cx - c.cx) < 12)?.v;
-      const lista = (d) => em(cols.find((c) => c.data === d && !c.desconto));
-      const desc = (d) => em(cols.find((c) => c.data === d && c.desconto));
+    for (const { local, uf, mod, cel } of celulas.values()) {
+      const lista = (d) => cel.find((c) => c.data === d && !c.desconto)?.v;
+      const desc = (d) => cel.find((c) => c.data === d && c.desconto)?.v;
       const efetivo = (d) => desc(d) ?? lista(d);
       const v = efetivo(ult);
       if (!v) continue; // point not supplied in the current vigência
@@ -86,10 +98,11 @@ export function lerTabela(ws) {
       for (let i = datas.length - 2; i >= 0; i--) {
         const a = efetivo(datas[i]);
         if (a == null) continue;
-        if (a !== v) { anterior = { vigencia: datas[i], rs_l: lr(a) }; break; }
+        // values are R$/m³: under R$ 10/m³ (1 centavo/L) is a table republish, not a price change
+        if (Math.abs(a - v) >= 10) { anterior = { vigencia: datas[i], rs_l: lr(a) }; break; }
         desde = datas[i];
       }
-      pontos.push({ local, uf: uf.t.slice(1, 3), modalidade: mod, rs_l: lr(v), tabela: lr(lista(ult)), subvencao: desc(ult) ? lr(lista(ult) - v) : 0, desde, anterior });
+      pontos.push({ local, uf, modalidade: mod, rs_l: lr(v), tabela: lr(lista(ult)), subvencao: desc(ult) ? lr(lista(ult) - v) : 0, desde, anterior });
     }
     out[key] = { vigencia: ult, pontos };
   }
