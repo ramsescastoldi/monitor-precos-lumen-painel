@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T10:05:30.184Z",
+ "atualizado_em": "2026-12-18T19:40:43.926Z",
  "abicom": {
   "data": "2026-12-18",
   "fonte": "https://abicom.com.br/ppi/ppi-18-12-2026/",
@@ -404,83 +404,83 @@
  },
  "produtor": {
   "gasolina_a": {
-   "de": "2026-11-30",
-   "ate": "2026-12-06",
+   "de": "2026-12-07",
+   "ate": "2026-12-13",
    "regioes": {
+    "Norte": 3.0591,
+    "Nordeste": 3.722,
+    "Centro-Oeste": 3.1725,
+    "Sul": 3.0452,
+    "Sudeste": 3.0731,
+    "Brasil": 3.2298
+   },
+   "anterior": {
     "Norte": 3.3714,
     "Nordeste": 3.1504,
     "Centro-Oeste": 3.1778,
     "Sul": 3.0427,
     "Sudeste": 3.0798,
     "Brasil": 3.1025
-   },
-   "anterior": {
-    "Norte": 3.343,
-    "Nordeste": 3.2541,
-    "Centro-Oeste": 3.1793,
-    "Sul": 3.0467,
-    "Sudeste": 3.072,
-    "Brasil": 3.1438
    }
   },
   "diesel_s10": {
-   "de": "2026-11-30",
-   "ate": "2026-12-06",
+   "de": "2026-12-07",
+   "ate": "2026-12-13",
    "regioes": {
+    "Norte": 3.7374,
+    "Nordeste": 3.9471,
+    "Centro-Oeste": 3.8223,
+    "Sul": 3.6971,
+    "Sudeste": 3.6969,
+    "Brasil": 3.7768
+   },
+   "anterior": {
     "Norte": 4.1812,
     "Nordeste": 3.8058,
     "Centro-Oeste": 3.8163,
     "Sul": 3.5995,
     "Sudeste": 3.703,
     "Brasil": 3.7273
-   },
-   "anterior": {
-    "Norte": 4.0908,
-    "Nordeste": 4.0968,
-    "Centro-Oeste": 3.7938,
-    "Sul": 3.7516,
-    "Sudeste": 3.702,
-    "Brasil": 3.8291
    }
   },
   "diesel_s500": {
-   "de": "2026-11-30",
-   "ate": "2026-12-06",
+   "de": "2026-12-07",
+   "ate": "2026-12-13",
    "regioes": {
+    "Norte": 3.67,
+    "Nordeste": 3.8101,
+    "Centro-Oeste": 3.7162,
+    "Sul": 3.5841,
+    "Sudeste": 3.637,
+    "Brasil": 3.6772
+   },
+   "anterior": {
     "Norte": 6.6582,
     "Nordeste": 3.9935,
     "Centro-Oeste": 3.7244,
     "Sul": 3.5761,
     "Sudeste": 3.6366,
     "Brasil": 3.786
-   },
-   "anterior": {
-    "Norte": 6.7774,
-    "Nordeste": 4.0804,
-    "Centro-Oeste": 3.7202,
-    "Sul": 3.5855,
-    "Sudeste": 3.6388,
-    "Brasil": 3.9251
    }
   },
   "biodiesel": {
-   "de": "2026-11-30",
-   "ate": "2026-12-06",
+   "de": "2026-12-07",
+   "ate": "2026-12-13",
    "regioes": {
+    "Norte": 5.7775,
+    "Nordeste": 6.1125,
+    "Centro-Oeste": 5.9046,
+    "Sul": 5.7338,
+    "Sudeste": 5.8595,
+    "Brasil": 5.8819
+   },
+   "anterior": {
     "Norte": 5.7909,
     "Nordeste": 6.1172,
     "Centro-Oeste": 5.8226,
     "Sul": 5.848,
     "Sudeste": 5.8206,
     "Brasil": 5.8773
-   },
-   "anterior": {
-    "Norte": 5.6992,
-    "Nordeste": 6.0179,
-    "Centro-Oeste": 5.7531,
-    "Sul": 5.74,
-    "Sudeste": 5.7336,
-    "Brasil": 5.7916
    }
   },
   "fonte": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel"
