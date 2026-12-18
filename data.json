@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "18/12/2026, 16:00:02",
+  "atualizado_em": "18/12/2026, 17:16:28",
   "semana_referencia": "2026-12-11",
   "distribuicao_ultima_data": "2026-12-15",
   "volumes": {
@@ -1057,22 +1057,22 @@
       "n_cotacoes": 14,
       "n_distribuidoras": 14,
       "data_ref": "2026-12-15T00:00:00.000Z",
-      "gasolina": 5.11,
-      "etanol": 3.453,
+      "gasolina": 5.105,
+      "etanol": 3.462,
       "s10": 5.659,
-      "s500": 5.605,
+      "s500": 5.602,
       "margem": {
         "gasolina": {
           "revenda": 6.7,
-          "distribuicao": 5.11,
-          "margem_rs": 1.59,
-          "margem_pct": 31.12
+          "distribuicao": 5.105,
+          "margem_rs": 1.595,
+          "margem_pct": 31.24
         },
         "etanol": {
           "revenda": 4.19,
-          "distribuicao": 3.453,
-          "margem_rs": 0.737,
-          "margem_pct": 21.34
+          "distribuicao": 3.462,
+          "margem_rs": 0.728,
+          "margem_pct": 21.03
         },
         "s10": {
           "revenda": 7.154,
@@ -1082,9 +1082,9 @@
         },
         "s500": {
           "revenda": 6.98,
-          "distribuicao": 5.605,
-          "margem_rs": 1.375,
-          "margem_pct": 24.53
+          "distribuicao": 5.602,
+          "margem_rs": 1.378,
+          "margem_pct": 24.6
         }
       }
     },
@@ -1415,10 +1415,10 @@
       "estado": "MT",
       "distribuidora": "Royal Fic",
       "cidade": "Cuiaba",
-      "gasolina": 5.15,
-      "etanol": null,
+      "gasolina": 5.09,
+      "etanol": 3.55,
       "s10": 5.6,
-      "s500": 5.49,
+      "s500": 5.45,
       "modalidade": "Retira",
       "observacoes": null,
       "data_coleta": "2026-12-15"
