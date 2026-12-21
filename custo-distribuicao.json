@@ -1,20 +1,20 @@
 {
-  "atualizado_em": "20/12/2026, 14:25:02",
+  "atualizado_em": "21/12/2026, 18:10:51",
   "periodo": {
-    "de": "2026-12-06",
-    "ate": "2026-12-12"
+    "de": "2026-12-13",
+    "ate": "2026-12-19"
   },
   "brasil": {
     "gasolina": {
-      "preco_medio": 6.46,
-      "custo_antes_dist": 4.83,
+      "preco_medio": 6.45,
+      "custo_antes_dist": 4.86,
       "dist_revenda": {
-        "rs": 1.63,
-        "pct": 25.2
+        "rs": 1.59,
+        "pct": 24.7
       },
       "etanol_anidro": {
-        "rs": 1.12,
-        "pct": 17.3
+        "rs": 1.15,
+        "pct": 17.8
       },
       "imposto_estadual": {
         "rs": 1.57,
@@ -29,24 +29,24 @@
         "pct": 32.2
       },
       "periodo": {
-        "de": "2026-12-06",
-        "ate": "2026-12-12"
+        "de": "2026-12-13",
+        "ate": "2026-12-19"
       }
     },
     "diesel": {
-      "preco_medio": 7.11,
+      "preco_medio": 7.05,
       "custo_antes_dist": 5.18,
       "dist_revenda": {
-        "rs": 1.93,
-        "pct": 27.1
+        "rs": 1.87,
+        "pct": 26.5
       },
       "biodiesel": {
         "rs": 0.86,
-        "pct": 12.1
+        "pct": 12.2
       },
       "imposto_estadual": {
         "rs": 1.17,
-        "pct": 16.5
+        "pct": 16.6
       },
       "impostos_federais": {
         "rs": 0.32,
@@ -54,26 +54,26 @@
       },
       "parcela_petrobras": {
         "rs": 2.83,
-        "pct": 39.8
+        "pct": 40.1
       },
       "periodo": {
-        "de": "2026-12-06",
-        "ate": "2026-12-12"
+        "de": "2026-12-13",
+        "ate": "2026-12-19"
       }
     }
   },
   "estados": {
     "AL": {
       "gasolina": {
-        "preco_medio": 6.47,
-        "custo_antes_dist": 4.76,
+        "preco_medio": 6.46,
+        "custo_antes_dist": 4.79,
         "dist_revenda": {
-          "rs": 1.71,
-          "pct": 26.4
+          "rs": 1.67,
+          "pct": 25.8
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.3
+          "rs": 1.15,
+          "pct": 17.8
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -88,136 +88,20 @@
           "pct": 31.1
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.27,
+        "preco_medio": 7.19,
         "custo_antes_dist": 5.12,
         "dist_revenda": {
-          "rs": 2.15,
-          "pct": 29.6
-        },
-        "biodiesel": {
-          "rs": 0.9,
-          "pct": 12.3
-        },
-        "imposto_estadual": {
-          "rs": 1.17,
-          "pct": 16.1
-        },
-        "impostos_federais": {
-          "rs": 0.32,
-          "pct": 4.4
-        },
-        "parcela_petrobras": {
-          "rs": 2.73,
-          "pct": 37.5
-        },
-        "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
-        }
-      }
-    },
-    "AM": {
-      "gasolina": {
-        "preco_medio": 6.97,
-        "custo_antes_dist": 4.83,
-        "dist_revenda": {
-          "rs": 2.14,
-          "pct": 30.8
-        },
-        "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 16.1
-        },
-        "imposto_estadual": {
-          "rs": 1.57,
-          "pct": 22.5
-        },
-        "impostos_federais": {
-          "rs": 0.06,
-          "pct": 0.9
-        },
-        "parcela_petrobras": {
           "rs": 2.07,
-          "pct": 29.7
-        },
-        "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
-        }
-      },
-      "diesel": {
-        "preco_medio": 7.07,
-        "custo_antes_dist": 5.16,
-        "dist_revenda": {
-          "rs": 1.91,
-          "pct": 27
+          "pct": 28.9
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 12
-        },
-        "imposto_estadual": {
-          "rs": 1.17,
-          "pct": 16.5
-        },
-        "impostos_federais": {
-          "rs": 0.32,
-          "pct": 4.5
-        },
-        "parcela_petrobras": {
-          "rs": 2.83,
-          "pct": 40
-        },
-        "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
-        }
-      }
-    },
-    "CE": {
-      "gasolina": {
-        "preco_medio": 6.78,
-        "custo_antes_dist": 4.77,
-        "dist_revenda": {
-          "rs": 2.01,
-          "pct": 29.6
-        },
-        "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 16.6
-        },
-        "imposto_estadual": {
-          "rs": 1.57,
-          "pct": 23.2
-        },
-        "impostos_federais": {
-          "rs": 0.06,
-          "pct": 0.9
-        },
-        "parcela_petrobras": {
-          "rs": 2.02,
-          "pct": 29.8
-        },
-        "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
-        }
-      },
-      "diesel": {
-        "preco_medio": 7.17,
-        "custo_antes_dist": 5.11,
-        "dist_revenda": {
-          "rs": 2.06,
-          "pct": 28.7
-        },
-        "biodiesel": {
-          "rs": 0.9,
-          "pct": 12.5
+          "rs": 0.89,
+          "pct": 12.4
         },
         "imposto_estadual": {
           "rs": 1.17,
@@ -228,30 +112,146 @@
           "pct": 4.5
         },
         "parcela_petrobras": {
-          "rs": 2.72,
+          "rs": 2.73,
           "pct": 38
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
+        }
+      }
+    },
+    "AM": {
+      "gasolina": {
+        "preco_medio": 6.45,
+        "custo_antes_dist": 4.85,
+        "dist_revenda": {
+          "rs": 1.6,
+          "pct": 24.8
+        },
+        "etanol_anidro": {
+          "rs": 1.15,
+          "pct": 17.8
+        },
+        "imposto_estadual": {
+          "rs": 1.57,
+          "pct": 24.3
+        },
+        "impostos_federais": {
+          "rs": 0.06,
+          "pct": 1
+        },
+        "parcela_petrobras": {
+          "rs": 2.07,
+          "pct": 32.1
+        },
+        "periodo": {
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
+        }
+      },
+      "diesel": {
+        "preco_medio": 7.03,
+        "custo_antes_dist": 5.16,
+        "dist_revenda": {
+          "rs": 1.87,
+          "pct": 26.6
+        },
+        "biodiesel": {
+          "rs": 0.84,
+          "pct": 12
+        },
+        "imposto_estadual": {
+          "rs": 1.17,
+          "pct": 16.6
+        },
+        "impostos_federais": {
+          "rs": 0.32,
+          "pct": 4.6
+        },
+        "parcela_petrobras": {
+          "rs": 2.83,
+          "pct": 40.2
+        },
+        "periodo": {
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
+        }
+      }
+    },
+    "CE": {
+      "gasolina": {
+        "preco_medio": 6.73,
+        "custo_antes_dist": 4.8,
+        "dist_revenda": {
+          "rs": 1.93,
+          "pct": 28.7
+        },
+        "etanol_anidro": {
+          "rs": 1.15,
+          "pct": 17.1
+        },
+        "imposto_estadual": {
+          "rs": 1.57,
+          "pct": 23.3
+        },
+        "impostos_federais": {
+          "rs": 0.06,
+          "pct": 0.9
+        },
+        "parcela_petrobras": {
+          "rs": 2.02,
+          "pct": 30
+        },
+        "periodo": {
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
+        }
+      },
+      "diesel": {
+        "preco_medio": 7.13,
+        "custo_antes_dist": 5.11,
+        "dist_revenda": {
+          "rs": 2.02,
+          "pct": 28.4
+        },
+        "biodiesel": {
+          "rs": 0.89,
+          "pct": 12.5
+        },
+        "imposto_estadual": {
+          "rs": 1.17,
+          "pct": 16.4
+        },
+        "impostos_federais": {
+          "rs": 0.32,
+          "pct": 4.5
+        },
+        "parcela_petrobras": {
+          "rs": 2.72,
+          "pct": 38.2
+        },
+        "periodo": {
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "DF": {
       "gasolina": {
-        "preco_medio": 6.22,
-        "custo_antes_dist": 4.91,
+        "preco_medio": 6.5,
+        "custo_antes_dist": 4.93,
         "dist_revenda": {
-          "rs": 1.31,
-          "pct": 21.1
+          "rs": 1.57,
+          "pct": 24.1
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 18
+          "rs": 1.15,
+          "pct": 17.7
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 25.2
+          "pct": 24.2
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -259,23 +259,23 @@
         },
         "parcela_petrobras": {
           "rs": 2.15,
-          "pct": 34.6
+          "pct": 33.1
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
         "preco_medio": 7.2,
-        "custo_antes_dist": 5.25,
+        "custo_antes_dist": 5.26,
         "dist_revenda": {
-          "rs": 1.95,
-          "pct": 27.1
+          "rs": 1.94,
+          "pct": 26.9
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 11.8
+          "rs": 0.86,
+          "pct": 12
         },
         "imposto_estadual": {
           "rs": 1.17,
@@ -290,49 +290,49 @@
           "pct": 40.4
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "ES": {
       "gasolina": {
-        "preco_medio": 6.48,
-        "custo_antes_dist": 4.81,
+        "preco_medio": 6.44,
+        "custo_antes_dist": 4.84,
         "dist_revenda": {
-          "rs": 1.67,
-          "pct": 25.8
+          "rs": 1.6,
+          "pct": 24.9
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.3
+          "rs": 1.15,
+          "pct": 17.8
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 24.2
+          "pct": 24.4
         },
         "impostos_federais": {
           "rs": 0.06,
-          "pct": 0.9
+          "pct": 1
         },
         "parcela_petrobras": {
           "rs": 2.06,
-          "pct": 31.7
+          "pct": 31.9
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 6.91,
+        "preco_medio": 6.94,
         "custo_antes_dist": 5.18,
         "dist_revenda": {
-          "rs": 1.73,
-          "pct": 25.1
+          "rs": 1.76,
+          "pct": 25.3
         },
         "biodiesel": {
-          "rs": 0.85,
+          "rs": 0.86,
           "pct": 12.3
         },
         "imposto_estadual": {
@@ -345,25 +345,25 @@
         },
         "parcela_petrobras": {
           "rs": 2.83,
-          "pct": 41
+          "pct": 40.8
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "GO": {
       "gasolina": {
-        "preco_medio": 6.45,
-        "custo_antes_dist": 4.94,
+        "preco_medio": 6.46,
+        "custo_antes_dist": 4.97,
         "dist_revenda": {
-          "rs": 1.51,
-          "pct": 23.4
+          "rs": 1.49,
+          "pct": 23.1
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.4
+          "rs": 1.15,
+          "pct": 17.8
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -378,54 +378,54 @@
           "pct": 33.9
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 6.84,
-        "custo_antes_dist": 5.3,
+        "preco_medio": 6.71,
+        "custo_antes_dist": 5.31,
         "dist_revenda": {
-          "rs": 1.54,
-          "pct": 22.5
+          "rs": 1.4,
+          "pct": 20.8
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 12.4
+          "rs": 0.86,
+          "pct": 12.9
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 17.1
+          "pct": 17.4
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.7
+          "pct": 4.8
         },
         "parcela_petrobras": {
           "rs": 2.96,
-          "pct": 43.3
+          "pct": 44.1
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "MA": {
       "gasolina": {
-        "preco_medio": 6.23,
-        "custo_antes_dist": 4.75,
+        "preco_medio": 6.17,
+        "custo_antes_dist": 4.78,
         "dist_revenda": {
-          "rs": 1.48,
-          "pct": 23.7
+          "rs": 1.39,
+          "pct": 22.6
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 18
+          "rs": 1.15,
+          "pct": 18.6
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 25.2
+          "pct": 25.4
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -433,53 +433,53 @@
         },
         "parcela_petrobras": {
           "rs": 2,
-          "pct": 32.1
+          "pct": 32.4
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.12,
+        "preco_medio": 6.95,
         "custo_antes_dist": 5.09,
         "dist_revenda": {
-          "rs": 2.03,
-          "pct": 28.5
+          "rs": 1.86,
+          "pct": 26.8
         },
         "biodiesel": {
-          "rs": 0.9,
-          "pct": 12.6
+          "rs": 0.89,
+          "pct": 12.9
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.4
+          "pct": 16.8
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.5
+          "pct": 4.6
         },
         "parcela_petrobras": {
           "rs": 2.7,
-          "pct": 37.9
+          "pct": 38.9
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "MT": {
       "gasolina": {
         "preco_medio": 6.7,
-        "custo_antes_dist": 5.03,
+        "custo_antes_dist": 5.06,
         "dist_revenda": {
-          "rs": 1.67,
-          "pct": 24.9
+          "rs": 1.64,
+          "pct": 24.5
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 16.7
+          "rs": 1.15,
+          "pct": 17.1
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -494,54 +494,54 @@
           "pct": 34
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.15,
-        "custo_antes_dist": 5.42,
+        "preco_medio": 7.25,
+        "custo_antes_dist": 5.43,
         "dist_revenda": {
-          "rs": 1.73,
-          "pct": 24.2
+          "rs": 1.82,
+          "pct": 25.1
         },
         "biodiesel": {
-          "rs": 0.85,
+          "rs": 0.86,
           "pct": 11.9
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.4
+          "pct": 16.1
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.5
+          "pct": 4.4
         },
         "parcela_petrobras": {
           "rs": 3.08,
-          "pct": 43
+          "pct": 42.4
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "MG": {
       "gasolina": {
-        "preco_medio": 6.38,
-        "custo_antes_dist": 4.88,
+        "preco_medio": 6.36,
+        "custo_antes_dist": 4.9,
         "dist_revenda": {
-          "rs": 1.5,
-          "pct": 23.5
+          "rs": 1.46,
+          "pct": 22.9
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.6
+          "rs": 1.15,
+          "pct": 18.1
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 24.6
+          "pct": 24.7
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -549,57 +549,57 @@
         },
         "parcela_petrobras": {
           "rs": 2.12,
-          "pct": 33.3
+          "pct": 33.4
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 6.92,
-        "custo_antes_dist": 5.24,
+        "preco_medio": 6.86,
+        "custo_antes_dist": 5.25,
         "dist_revenda": {
-          "rs": 1.68,
-          "pct": 24.3
+          "rs": 1.61,
+          "pct": 23.5
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 12.3
+          "rs": 0.86,
+          "pct": 12.5
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.9
+          "pct": 17.1
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.6
+          "pct": 4.7
         },
         "parcela_petrobras": {
           "rs": 2.9,
-          "pct": 41.9
+          "pct": 42.3
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "PR": {
       "gasolina": {
-        "preco_medio": 6.66,
-        "custo_antes_dist": 4.82,
+        "preco_medio": 6.67,
+        "custo_antes_dist": 4.85,
         "dist_revenda": {
-          "rs": 1.84,
-          "pct": 27.6
+          "rs": 1.82,
+          "pct": 27.3
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 16.8
+          "rs": 1.15,
+          "pct": 17.2
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 23.6
+          "pct": 23.5
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -610,50 +610,50 @@
           "pct": 31
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.23,
-        "custo_antes_dist": 5.17,
+        "preco_medio": 7.18,
+        "custo_antes_dist": 5.15,
         "dist_revenda": {
-          "rs": 2.06,
-          "pct": 28.5
+          "rs": 2.03,
+          "pct": 28.3
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 11.8
+          "rs": 0.84,
+          "pct": 11.7
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.2
+          "pct": 16.3
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.4
+          "pct": 4.5
         },
         "parcela_petrobras": {
           "rs": 2.82,
-          "pct": 39
+          "pct": 39.3
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "PB": {
       "gasolina": {
-        "preco_medio": 6.24,
-        "custo_antes_dist": 4.75,
+        "preco_medio": 6.23,
+        "custo_antes_dist": 4.78,
         "dist_revenda": {
-          "rs": 1.49,
-          "pct": 23.8
+          "rs": 1.45,
+          "pct": 23.3
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 18
+          "rs": 1.15,
+          "pct": 18.4
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -665,29 +665,29 @@
         },
         "parcela_petrobras": {
           "rs": 2,
-          "pct": 32
+          "pct": 32.1
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "PA": {
       "gasolina": {
-        "preco_medio": 6.36,
-        "custo_antes_dist": 4.78,
+        "preco_medio": 6.34,
+        "custo_antes_dist": 4.81,
         "dist_revenda": {
-          "rs": 1.58,
-          "pct": 24.8
+          "rs": 1.53,
+          "pct": 24.2
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.6
+          "rs": 1.15,
+          "pct": 18.1
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 24.7
+          "pct": 24.8
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -695,27 +695,27 @@
         },
         "parcela_petrobras": {
           "rs": 2.03,
-          "pct": 31.9
+          "pct": 32
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.35,
+        "preco_medio": 7.32,
         "custo_antes_dist": 5.11,
         "dist_revenda": {
-          "rs": 2.24,
-          "pct": 30.5
+          "rs": 2.21,
+          "pct": 30.3
         },
         "biodiesel": {
-          "rs": 0.85,
+          "rs": 0.84,
           "pct": 11.5
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 15.9
+          "pct": 16
         },
         "impostos_federais": {
           "rs": 0.32,
@@ -723,29 +723,29 @@
         },
         "parcela_petrobras": {
           "rs": 2.77,
-          "pct": 37.7
+          "pct": 37.8
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "PE": {
       "gasolina": {
-        "preco_medio": 6.59,
-        "custo_antes_dist": 4.76,
+        "preco_medio": 6.64,
+        "custo_antes_dist": 4.79,
         "dist_revenda": {
-          "rs": 1.83,
-          "pct": 27.7
+          "rs": 1.85,
+          "pct": 27.9
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17
+          "rs": 1.15,
+          "pct": 17.3
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 23.8
+          "pct": 23.6
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -753,57 +753,57 @@
         },
         "parcela_petrobras": {
           "rs": 2.01,
-          "pct": 30.5
+          "pct": 30.2
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 6.79,
+        "preco_medio": 6.73,
         "custo_antes_dist": 5.08,
         "dist_revenda": {
-          "rs": 1.71,
-          "pct": 25.2
+          "rs": 1.65,
+          "pct": 24.5
         },
         "biodiesel": {
-          "rs": 0.9,
-          "pct": 13.2
+          "rs": 0.89,
+          "pct": 13.3
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 17.2
+          "pct": 17.4
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.7
+          "pct": 4.8
         },
         "parcela_petrobras": {
           "rs": 2.69,
-          "pct": 39.7
+          "pct": 40
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "RS": {
       "gasolina": {
-        "preco_medio": 6.29,
-        "custo_antes_dist": 4.83,
+        "preco_medio": 6.32,
+        "custo_antes_dist": 4.85,
         "dist_revenda": {
-          "rs": 1.46,
-          "pct": 23.3
+          "rs": 1.47,
+          "pct": 23.2
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.8
+          "rs": 1.15,
+          "pct": 18.2
         },
         "imposto_estadual": {
           "rs": 1.57,
-          "pct": 25
+          "pct": 24.8
         },
         "impostos_federais": {
           "rs": 0.06,
@@ -811,53 +811,53 @@
         },
         "parcela_petrobras": {
           "rs": 2.07,
-          "pct": 32.9
+          "pct": 32.8
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.07,
-        "custo_antes_dist": 5.13,
+        "preco_medio": 7,
+        "custo_antes_dist": 5.12,
         "dist_revenda": {
-          "rs": 1.94,
-          "pct": 27.4
+          "rs": 1.88,
+          "pct": 26.9
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 12.1
+          "rs": 0.84,
+          "pct": 12
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.5
+          "pct": 16.7
         },
         "impostos_federais": {
           "rs": 0.32,
-          "pct": 4.5
+          "pct": 4.6
         },
         "parcela_petrobras": {
           "rs": 2.79,
-          "pct": 39.4
+          "pct": 39.8
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "RJ": {
       "gasolina": {
         "preco_medio": 6.6,
-        "custo_antes_dist": 4.86,
+        "custo_antes_dist": 4.89,
         "dist_revenda": {
-          "rs": 1.74,
-          "pct": 26.3
+          "rs": 1.71,
+          "pct": 25.9
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17
+          "rs": 1.15,
+          "pct": 17.4
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -872,20 +872,20 @@
           "pct": 32
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
         "preco_medio": 7.13,
-        "custo_antes_dist": 5.19,
+        "custo_antes_dist": 5.2,
         "dist_revenda": {
-          "rs": 1.94,
+          "rs": 1.93,
           "pct": 27.1
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 11.9
+          "rs": 0.86,
+          "pct": 12
         },
         "imposto_estadual": {
           "rs": 1.17,
@@ -900,22 +900,22 @@
           "pct": 40
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "SC": {
       "gasolina": {
-        "preco_medio": 6.34,
-        "custo_antes_dist": 4.84,
+        "preco_medio": 6.33,
+        "custo_antes_dist": 4.87,
         "dist_revenda": {
-          "rs": 1.5,
-          "pct": 23.6
+          "rs": 1.46,
+          "pct": 23
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.7
+          "rs": 1.15,
+          "pct": 18.2
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -930,24 +930,24 @@
           "pct": 33
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.17,
-        "custo_antes_dist": 5.21,
+        "preco_medio": 7.12,
+        "custo_antes_dist": 5.2,
         "dist_revenda": {
-          "rs": 1.96,
-          "pct": 27.3
+          "rs": 1.92,
+          "pct": 27
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 11.9
+          "rs": 0.84,
+          "pct": 11.8
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.3
+          "pct": 16.4
         },
         "impostos_federais": {
           "rs": 0.32,
@@ -955,25 +955,25 @@
         },
         "parcela_petrobras": {
           "rs": 2.87,
-          "pct": 40
+          "pct": 40.3
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     },
     "SP": {
       "gasolina": {
         "preco_medio": 6.37,
-        "custo_antes_dist": 4.82,
+        "custo_antes_dist": 4.85,
         "dist_revenda": {
-          "rs": 1.55,
-          "pct": 24.3
+          "rs": 1.52,
+          "pct": 23.9
         },
         "etanol_anidro": {
-          "rs": 1.12,
-          "pct": 17.6
+          "rs": 1.15,
+          "pct": 18
         },
         "imposto_estadual": {
           "rs": 1.57,
@@ -988,24 +988,24 @@
           "pct": 32.4
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       },
       "diesel": {
-        "preco_medio": 7.18,
+        "preco_medio": 7.12,
         "custo_antes_dist": 5.16,
         "dist_revenda": {
-          "rs": 2.02,
-          "pct": 28.2
+          "rs": 1.96,
+          "pct": 27.5
         },
         "biodiesel": {
-          "rs": 0.85,
-          "pct": 11.9
+          "rs": 0.86,
+          "pct": 12
         },
         "imposto_estadual": {
           "rs": 1.17,
-          "pct": 16.3
+          "pct": 16.4
         },
         "impostos_federais": {
           "rs": 0.32,
@@ -1013,11 +1013,11 @@
         },
         "parcela_petrobras": {
           "rs": 2.81,
-          "pct": 39.2
+          "pct": 39.5
         },
         "periodo": {
-          "de": "2026-12-06",
-          "ate": "2026-12-12"
+          "de": "2026-12-13",
+          "ate": "2026-12-19"
         }
       }
     }
