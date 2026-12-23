@@ -23,12 +23,12 @@ const TIPO_LOGRADOURO = /^(avenida|av|rua|r|travessa|tv|estrada|est|rodovia|rod|
 
 const pausa = ms => new Promise(r => setTimeout(r, ms));
 
-const desescapar = s => String(s || '')
-  .replace(/&aacute;/g, 'á').replace(/&eacute;/g, 'é').replace(/&iacute;/g, 'í')
-  .replace(/&oacute;/g, 'ó').replace(/&uacute;/g, 'ú').replace(/&acirc;/g, 'â')
-  .replace(/&ecirc;/g, 'ê').replace(/&ocirc;/g, 'ô').replace(/&atilde;/g, 'ã')
-  .replace(/&otilde;/g, 'õ').replace(/&ccedil;/g, 'ç').replace(/&ntilde;/g, 'ñ')
-  .replace(/&agrave;/g, 'à').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').trim();
+// A NFC-e do AM vem sem acento: numa página real, 0 entidades nos 64 endereços/
+// nomes, nos 24 títulos de produto e nos 62 valores do select. As entidades da
+// página estão só nos RÓTULOS do menu, que não consumimos.
+// ponytail: se um dia entrar acento num nome de posto, sai "OLIVEN&ccedil;A" no
+// campo `n` — feio, nunca errado (preço, data e chave de merge não passam aqui).
+const desescapar = s => String(s || '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
 
 const semAcento = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '');
 const chaveRua = s => semAcento(s).toLowerCase()

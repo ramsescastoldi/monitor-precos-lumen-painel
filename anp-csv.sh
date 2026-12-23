@@ -3,6 +3,7 @@
 # uploads them as assets of the "anp-csv" release, and triggers the scrape workflow,
 # which falls back to those assets. launchd com.ramses.monitor-anp-csv, daily 06:10.
 set -euo pipefail
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"
 cd "$(dirname "$0")"
 D=$(mktemp -d)
 B=https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/qus
