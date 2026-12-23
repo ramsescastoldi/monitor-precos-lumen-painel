@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T19:33:06.835Z",
+ "atualizado_em": "2026-12-23T22:30:03.418Z",
  "abicom": {
   "data": "2026-12-23",
   "fonte": "https://abicom.com.br/ppi/ppi-23-12-2026/",
@@ -487,24 +487,24 @@
  },
  "etanol": {
   "hidratado_paulinia_diario": {
-   "periodo": "22/12/2026",
-   "rs_l": 3.2235,
-   "anterior": 3.2195
+   "periodo": "23/12/2026",
+   "rs_l": 3.244,
+   "anterior": 3.2235
   },
   "hidratado_sp": {
-   "periodo": "14 - 18/12/2026",
-   "rs_l": 3.0622,
-   "anterior": 2.9873
+   "periodo": "21 - 23/12/2026",
+   "rs_l": 3.1175,
+   "anterior": 3.0622
   },
   "anidro_sp": {
-   "periodo": "14 - 18/12/2026",
-   "rs_l": 3.5904,
-   "anterior": 3.5068
+   "periodo": "21 - 23/12/2026",
+   "rs_l": 3.5685,
+   "anterior": 3.5904
   },
   "hidratado_mt": {
-   "periodo": "14 - 18/12/2026",
-   "rs_l": 3.3834,
-   "anterior": 3.3598
+   "periodo": "21 - 23/12/2026",
+   "rs_l": 3.3946,
+   "anterior": 3.3834
   },
   "anidro_mt": {
    "periodo": "26 - 30/10/2026",
