@@ -44,12 +44,14 @@ function ocr(img) {
 
 const POLOS = [['Itaqui', 'MA', 'Petrobras'], ['Suape', 'PE', 'Petrobras'], ['Paulínia', 'SP', 'Petrobras'], ['Araucária', 'PR', 'Petrobras'], ['Itacoatiara', 'AM', 'Petrobras'], ['Aratu', 'BA', 'Acelen']];
 
+const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 export function lerAbicom(ws) {
   const linhas = (re) => ws.filter((w) => re.test(w.t)).sort((a, b) => a.cy - b.cy).map((w) => w.cy);
   const [pd, pg] = linhas(/^Pre[çc]o \(R/), [id, ig] = linhas(/^PPI \(R/), [dd, dg] = linhas(/^Defasagem \(R/), [cd, cg] = linhas(/^% Defasad/);
   if ([pd, pg, id, ig, dd, dg, cd, cg].some((v) => v == null)) throw new Error('rótulos da tabela não encontrados');
   const polos = POLOS.map(([nome, uf, empresa]) => {
-    const h = ws.find((w) => w.t.trim() === nome);
+    // OCR drops accents some days (23/12/2026: "Paulinia"), so names match without diacritics
+    const h = ws.find((w) => semAcento(w.t.trim()) === semAcento(nome));
     if (!h) throw new Error('polo não encontrado: ' + nome);
     const cel = (y, re) => {
       const w = ws.find((w) => Math.abs(w.cx - h.cx) < 45 && Math.abs(w.cy - y) < 8 && re.test(w.t));
@@ -91,7 +93,19 @@ async function abicom() {
     const f = path.join(TMP, path.basename(src));
     curl(src, '-o', f);
     const ws = ocr(f);
-    if (ws.some((w) => /ACOMPANHAMENTO/i.test(w.t))) return { data, fonte: url, ...lerAbicom(ws) };
+    if (!ws.some((w) => /ACOMPANHAMENTO/i.test(w.t))) continue;
+    try { return { data, fonte: url, ...lerAbicom(ws) }; } catch (e) {
+      // 16/12/2026: the light-blue watermark garbled 2 cells in one column (Paulínia gasolina), unrecoverable.
+      // Retry: number cells from a 2x black/white threshold (drops the watermark; coords halved so lerAbicom's
+      // pixel tolerances hold), labels/headers from the original read (the threshold blacks out the green header).
+      // B/W cells come first so they win cel()'s find(); preço − PPI = defasagem and % checks still validate all.
+      const bw = f + '.bw.png';
+      try {
+        execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', f, '-vf', "scale=iw*2:ih*2,format=gray,lutyuv=y='if(lt(val,0.6*255),0,255)'", bw]);
+        const nums = ocr(bw).filter((w) => /^-?\d+(,\d+)?%?$/.test(w.t.trim())).map((w) => ({ ...w, cx: w.cx / 2, cy: w.cy / 2 }));
+        return { data, fonte: url, ...lerAbicom([...nums, ...ws]) };
+      } catch (e2) { console.error('retry OCR P/B:', e2.message); throw e; }
+    }
   }
   throw new Error('tabela "Acompanhamento diário" não encontrada nas imagens do post ' + data);
 }
