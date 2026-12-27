@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026, 15:56:43",
+  "atualizado_em": "27/12/2026, 07:11:34",
   "semana_referencia": "2026-12-18",
   "distribuicao_ultima_data": "2026-12-18",
   "volumes": {
@@ -1528,17 +1528,17 @@
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "DANTAS & DANTAS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "33.746.960...",
+        "revenda": "AUTO POSTO DISTRITO LTDA.",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "04.087.649...",
         "gasolina": 6.99,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO DISTRITO LTDA.",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "04.087.649...",
+        "revenda": "DANTAS & DANTAS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "33.746.960...",
         "gasolina": 6.99,
         "data_coleta": "2026-12-14"
       },
@@ -1584,17 +1584,17 @@
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "JOAFRA - AUTO POSTO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "07.466.381...",
+        "revenda": "AUTO POSTO CASTANHEIRA LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "06.003.183...",
         "gasolina": 7.29,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO CASTANHEIRA LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "06.003.183...",
+        "revenda": "JOAFRA - AUTO POSTO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "07.466.381...",
         "gasolina": 7.29,
         "data_coleta": "2026-12-14"
       }
@@ -1618,17 +1618,17 @@
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "POSTO CAMINHONEIRO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "10.616.401...",
+        "revenda": "SEVERINO S. LOPES & CIA. LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "05.331.412...",
         "gasolina": 6.25,
         "data_coleta": "2026-12-16"
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "SEVERINO S. LOPES & CIA. LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "05.331.412...",
+        "revenda": "POSTO CAMINHONEIRO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "10.616.401...",
         "gasolina": 6.25,
         "data_coleta": "2026-12-16"
       },
@@ -1650,9 +1650,9 @@
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "POSTO SOARES & BAZILIO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "11.994.584...",
+        "revenda": "AMORIM & CORREIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "08.413.304...",
         "gasolina": 6.28,
         "data_coleta": "2026-12-16"
       },
@@ -1665,20 +1665,20 @@
         "data_coleta": "2026-12-15"
       },
       {
-        "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "AMORIM & CORREIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "08.413.304...",
-        "gasolina": 6.28,
-        "data_coleta": "2026-12-16"
-      },
-      {
         "municipio": "ARAPIRACA",
         "revenda": "PETRO POSTO LTDA",
         "bandeira": "LARCO",
         "cnpj_curto": "37.120.587...",
         "gasolina": 6.28,
         "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "PALMEIRA DOS INDIOS",
+        "revenda": "POSTO SOARES & BAZILIO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "11.994.584...",
+        "gasolina": 6.28,
+        "data_coleta": "2026-12-16"
       }
     ],
     "AM": [
@@ -1732,9 +1732,17 @@
       },
       {
         "municipio": "MANAUS",
-        "revenda": "RCA VILLA COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "SABBÁ",
-        "cnpj_curto": "10.907.424...",
+        "revenda": "POSTO SAO JOSE COMERCIO DE DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "27.698.977...",
+        "gasolina": 6.05,
+        "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "AUTO POSTO ALEIXO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "30.190.091...",
         "gasolina": 6.05,
         "data_coleta": "2026-12-16"
       },
@@ -1748,17 +1756,9 @@
       },
       {
         "municipio": "MANAUS",
-        "revenda": "SOUZA COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "13.483.899...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "AUTO POSTO ALEIXO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "30.190.091...",
+        "revenda": "RCA VILLA COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "SABBÁ",
+        "cnpj_curto": "10.907.424...",
         "gasolina": 6.05,
         "data_coleta": "2026-12-16"
       }
@@ -1782,17 +1782,17 @@
       },
       {
         "municipio": "SANTANA",
-        "revenda": "REAL PETROLEO LTDA",
+        "revenda": "POSTO AVENIDA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "09.405.430...",
+        "cnpj_curto": "37.959.776...",
         "gasolina": 6.49,
         "data_coleta": "2026-12-16"
       },
       {
         "municipio": "SANTANA",
-        "revenda": "POSTO AVENIDA LTDA",
+        "revenda": "REAL PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "37.959.776...",
+        "cnpj_curto": "09.405.430...",
         "gasolina": 6.49,
         "data_coleta": "2026-12-16"
       },
@@ -1824,6 +1824,38 @@
       },
       {
         "municipio": "FEIRA DE SANTANA",
+        "revenda": "POSTO KALILANDIA LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "15.151.046...",
+        "gasolina": 5.93,
+        "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
+        "revenda": "AUTO POSTO GASAUTO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "07.234.840...",
+        "gasolina": 5.93,
+        "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
+        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "14.486.153...",
+        "gasolina": 5.93,
+        "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
+        "revenda": "POSTO DE LUBRIFICANTES PIRAI LTDA",
+        "bandeira": "ALE",
+        "cnpj_curto": "14.072.664...",
+        "gasolina": 5.93,
+        "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
         "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "14.486.153...",
@@ -1840,38 +1872,6 @@
       },
       {
         "municipio": "FEIRA DE SANTANA",
-        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.486.153...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.486.153...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "AUTO POSTO GASAUTO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "07.234.840...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO DE LUBRIFICANTES PIRAI LTDA",
-        "bandeira": "ALE",
-        "cnpj_curto": "14.072.664...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
         "revenda": "DK COMERCIO DE DERIVADOS DE PETROLEO LTDA",
         "bandeira": "ALE",
         "cnpj_curto": "30.407.550...",
@@ -1880,17 +1880,17 @@
       },
       {
         "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO KALILANDIA LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "15.151.046...",
+        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "14.486.153...",
         "gasolina": 5.93,
         "data_coleta": "2026-12-17"
       },
       {
         "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO-CIS TOMBA LTDA - EPP",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "20.968.139...",
+        "revenda": "J M C DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "04.681.824...",
         "gasolina": 5.99,
         "data_coleta": "2026-12-17"
       }
@@ -1898,17 +1898,17 @@
     "CE": [
       {
         "municipio": "CRATEUS",
-        "revenda": "WQFRANCISCA JANAINA RODRIGUES",
+        "revenda": "POSTO DE COMBUSTIVEL SAO CRISTOVAO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "20.212.972...",
+        "cnpj_curto": "69.714.822...",
         "gasolina": 5.62,
         "data_coleta": "2026-12-18"
       },
       {
         "municipio": "CRATEUS",
-        "revenda": "POSTO DE COMBUSTIVEL SAO CRISTOVAO LTDA",
+        "revenda": "WQFRANCISCA JANAINA RODRIGUES",
         "bandeira": "BRANCA",
-        "cnpj_curto": "69.714.822...",
+        "cnpj_curto": "20.212.972...",
         "gasolina": 5.62,
         "data_coleta": "2026-12-18"
       },
@@ -1938,17 +1938,17 @@
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "WR PETROLEO E DERIVADOS LTDA",
+        "revenda": "M. T. D. F. PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "00.293.343...",
+        "cnpj_curto": "03.312.532...",
         "gasolina": 6.3,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "ARAUJO PETROLEO LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "00.089.746...",
+        "revenda": "WR PETROLEO E DERIVADOS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.293.343...",
         "gasolina": 6.3,
         "data_coleta": "2026-12-14"
       },
@@ -1962,9 +1962,9 @@
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "M. T. D. F. PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.312.532...",
+        "revenda": "ARAUJO PETROLEO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "00.089.746...",
         "gasolina": 6.3,
         "data_coleta": "2026-12-14"
       },
@@ -1988,17 +1988,17 @@
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO SOF NORTE LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "03.951.672...",
+        "revenda": "AUTO POSTO ESQUINA LIMITADA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "02.551.867...",
         "gasolina": 6.19,
         "data_coleta": "2026-12-15"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO ESQUINA LIMITADA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "02.551.867...",
+        "revenda": "AUTO POSTO SOF NORTE LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "03.951.672...",
         "gasolina": 6.19,
         "data_coleta": "2026-12-15"
       },
@@ -2021,6 +2021,14 @@
       {
         "municipio": "BRASILIA",
         "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "00.692.418...",
+        "gasolina": 6.33,
+        "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "BRASILIA",
+        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
         "bandeira": "VIBRA",
         "cnpj_curto": "00.692.418...",
         "gasolina": 6.33,
@@ -2029,10 +2037,10 @@
       {
         "municipio": "BRASILIA",
         "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "bandeira": "RAIZEN",
+        "bandeira": "VIBRA",
         "cnpj_curto": "00.692.418...",
-        "gasolina": 6.33,
-        "data_coleta": "2026-12-15"
+        "gasolina": 6.48,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "BRASILIA",
@@ -2049,17 +2057,17 @@
         "cnpj_curto": "09.232.995...",
         "gasolina": 6.48,
         "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "00.692.418...",
-        "gasolina": 6.48,
-        "data_coleta": "2026-12-14"
       }
     ],
     "ES": [
+      {
+        "municipio": "VILA VELHA",
+        "revenda": "A.B.C. AUTO SERVICOS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "28.059.632...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-14"
+      },
       {
         "municipio": "CARIACICA",
         "revenda": "MAIS COMERCIO DE COMBUSTIVEL CARIACICA LTDA",
@@ -2069,11 +2077,11 @@
         "data_coleta": "2026-12-16"
       },
       {
-        "municipio": "VILA VELHA",
-        "revenda": "A.B.C. AUTO SERVICOS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "28.059.632...",
-        "gasolina": 6.09,
+        "municipio": "SERRA",
+        "revenda": "AUTO POSTO LUCAS - EPP.",
+        "bandeira": "ALE",
+        "cnpj_curto": "17.375.525...",
+        "gasolina": 6.12,
         "data_coleta": "2026-12-14"
       },
       {
@@ -2086,26 +2094,10 @@
       },
       {
         "municipio": "SERRA",
-        "revenda": "AUTO POSTO LUCAS - EPP.",
-        "bandeira": "ALE",
-        "cnpj_curto": "17.375.525...",
-        "gasolina": 6.12,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "SERRA",
         "revenda": "POSTO DE COMBUSTIVEIS JACARAIPE LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "33.215.293...",
         "gasolina": 6.12,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "VILA VELHA",
-        "revenda": "DERIVADOS PETROLEO SANTA INES LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "36.004.950...",
-        "gasolina": 6.13,
         "data_coleta": "2026-12-14"
       },
       {
@@ -2125,18 +2117,26 @@
         "data_coleta": "2026-12-14"
       },
       {
+        "municipio": "VILA VELHA",
+        "revenda": "DERIVADOS PETROLEO SANTA INES LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "36.004.950...",
+        "gasolina": 6.13,
+        "data_coleta": "2026-12-14"
+      },
+      {
         "municipio": "SERRA",
-        "revenda": "POSTO TUBARAO COM DE DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "28.037.679...",
+        "revenda": "POSTO METROPOLITANO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "01.823.633...",
         "gasolina": 6.15,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "SERRA",
-        "revenda": "POSTO MARLIM BRANCO LTDA - ME",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "23.305.603...",
+        "revenda": "AUTO POSTO SCHUENG LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "27.664.597...",
         "gasolina": 6.15,
         "data_coleta": "2026-12-14"
       }
@@ -2215,10 +2215,10 @@
         "data_coleta": "2026-12-14"
       },
       {
-        "municipio": "GOIANIA",
-        "revenda": "J. FERRO COMBUSTIVEIS E LUBRIFICANTES LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.089.148...",
+        "municipio": "AGUAS LINDAS DE GOIAS",
+        "revenda": "AUTO POSTO DF 180 LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "07.347.238...",
         "gasolina": 5.89,
         "data_coleta": "2026-12-14"
       }
@@ -2289,20 +2289,20 @@
         "data_coleta": "2026-12-15"
       },
       {
-        "municipio": "SAO JOSE DE RIBAMAR",
-        "revenda": "F DE A S CAMPOS COMBUSTIVEIS E LUBRIFICANTES LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "45.988.642...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-16"
-      },
-      {
         "municipio": "ACAILANDIA",
         "revenda": "CARDOSO E RIBEIRO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "23.306.170...",
         "gasolina": 5.89,
         "data_coleta": "2026-12-18"
+      },
+      {
+        "municipio": "IMPERATRIZ",
+        "revenda": "AUTO POSTO GONZAGAO LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "05.052.987...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-14"
       }
     ],
     "MG": [
@@ -2347,20 +2347,20 @@
         "data_coleta": "2026-12-17"
       },
       {
-        "municipio": "UBERABA",
-        "revenda": "CARLOS HUMBERTO ENES ANDRADE LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "06.183.358...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
-      },
-      {
         "municipio": "TEOFILO OTONI",
         "revenda": "SOCIEDADE DE PETROLEO ARFLA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "25.296.138...",
         "gasolina": 5.79,
         "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "UBERABA",
+        "revenda": "CARLOS HUMBERTO ENES ANDRADE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "06.183.358...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "JANAUBA",
@@ -2371,36 +2371,36 @@
         "data_coleta": "2026-12-14"
       },
       {
-        "municipio": "JANAUBA",
-        "revenda": "REDE HAVANA COMBUSTIVEIS JANAUBA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "46.461.742...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
-      },
-      {
         "municipio": "SETE LAGOAS",
         "revenda": "REDE SANTANA COMBUSTIVEIS E GNV SETE LAGOAS LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "04.305.250...",
         "gasolina": 5.85,
         "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "JANAUBA",
+        "revenda": "REDE HAVANA COMBUSTIVEIS JANAUBA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "46.461.742...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-14"
       }
     ],
     "MS": [
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "NOGUEIRA CASSARO COMERCIO VAREJISTA DE COMBUSTIVEIS E LUBRIFICANTES LTDA.",
-        "bandeira": "ROYAL FIC",
-        "cnpj_curto": "02.780.366...",
+        "revenda": "PETRORADIO COMERCIO DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.406.548...",
         "gasolina": 6.05,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "POSTO ACACIA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.799.368...",
+        "revenda": "NOGUEIRA CASSARO COMERCIO VAREJISTA DE COMBUSTIVEIS E LUBRIFICANTES LTDA.",
+        "bandeira": "ROYAL FIC",
+        "cnpj_curto": "02.780.366...",
         "gasolina": 6.05,
         "data_coleta": "2026-12-14"
       },
@@ -2414,9 +2414,9 @@
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "PETRORADIO COMERCIO DERIVADOS DE PETROLEO LTDA",
+        "revenda": "POSTO ACACIA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "00.406.548...",
+        "cnpj_curto": "03.799.368...",
         "gasolina": 6.05,
         "data_coleta": "2026-12-14"
       },
@@ -2430,19 +2430,19 @@
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "YONAMINE & CIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "03.228.111...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "CAMPO GRANDE",
         "revenda": "POSTO INDEPENDENCIA LTDA",
         "bandeira": "IPIRANGA",
         "cnpj_curto": "07.409.300...",
         "gasolina": 6.19,
         "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "CAMPO GRANDE",
+        "revenda": "YONAMINE & CIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "03.228.111...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "CAMPO GRANDE",
@@ -2454,17 +2454,17 @@
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "COMERCIO DE COMBUSTIVEIS CARAVAGIO LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "03.113.246...",
+        "revenda": "P.J.D. ABASTECEDORA LTDA",
+        "bandeira": "TAURUS",
+        "cnpj_curto": "06.082.009...",
         "gasolina": 6.25,
         "data_coleta": "2026-12-14"
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "P.J.D. ABASTECEDORA LTDA",
-        "bandeira": "TAURUS",
-        "cnpj_curto": "06.082.009...",
+        "revenda": "COMERCIO DE COMBUSTIVEIS CARAVAGIO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "03.113.246...",
         "gasolina": 6.25,
         "data_coleta": "2026-12-14"
       }
@@ -2479,20 +2479,20 @@
         "data_coleta": "2026-12-14"
       },
       {
-        "municipio": "RONDONOPOLIS",
-        "revenda": "AUTO POSTO TRANSAMERICA LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "15.521.660...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-16"
-      },
-      {
         "municipio": "SINOP",
         "revenda": "DOIS PINHEIROS AUTO POSTO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "21.199.882...",
         "gasolina": 6.09,
         "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "RONDONOPOLIS",
+        "revenda": "AUTO POSTO TRANSAMERICA LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "15.521.660...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-16"
       },
       {
         "municipio": "SORRISO",
@@ -2512,17 +2512,17 @@
       },
       {
         "municipio": "SINOP",
-        "revenda": "AUTO POSTO CATA-VENTO LTDA",
+        "revenda": "AUTO POSTO JATOBAS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "09.400.689...",
+        "cnpj_curto": "10.588.554...",
         "gasolina": 6.29,
         "data_coleta": "2026-12-17"
       },
       {
         "municipio": "SINOP",
-        "revenda": "AUTO POSTO JATOBAS LTDA",
+        "revenda": "AUTO POSTO CATA-VENTO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "10.588.554...",
+        "cnpj_curto": "09.400.689...",
         "gasolina": 6.29,
         "data_coleta": "2026-12-17"
       },
@@ -2544,38 +2544,14 @@
       },
       {
         "municipio": "RONDONOPOLIS",
-        "revenda": "COMERCIAL VILA OPERARIA DE COMBUSTIVEIS LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "10.859.165...",
+        "revenda": "PETROPOLIS COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LDTA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "49.110.742...",
         "gasolina": 6.45,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-17"
       }
     ],
     "PA": [
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
       {
         "municipio": "CASTANHAL",
         "revenda": "POSTO ICCAR LTDA",
@@ -2583,6 +2559,30 @@
         "cnpj_curto": "02.280.133...",
         "gasolina": 5.57,
         "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "BELEM",
@@ -2626,9 +2626,9 @@
       },
       {
         "municipio": "ANANINDEUA",
-        "revenda": "POSTO EXEMPLO COMERCIO LTDA",
+        "revenda": "RIBEIRO DERIVADOS DE PETROLEO LTDA",
         "bandeira": "IPIRANGA",
-        "cnpj_curto": "06.164.013...",
+        "cnpj_curto": "04.111.209...",
         "gasolina": 5.79,
         "data_coleta": "2026-12-15"
       }
@@ -2667,20 +2667,20 @@
         "data_coleta": "2026-12-16"
       },
       {
-        "municipio": "PATOS",
-        "revenda": "G M RANGEL COMBUSTIVEIS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "05.031.301...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-14"
-      },
-      {
         "municipio": "CAMPINA GRANDE",
         "revenda": "F SANTOS & CIA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "08.360.893...",
         "gasolina": 6.09,
         "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "PATOS",
+        "revenda": "G M RANGEL COMBUSTIVEIS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "05.031.301...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "SOUSA",
@@ -2700,35 +2700,35 @@
       },
       {
         "municipio": "JOAO PESSOA",
-        "revenda": "ESPIRITO SANTO COMERCIO DE COMBUSTIVEIS LTDA",
+        "revenda": "ATAIDE BEZERRA E CIA LTDA",
         "bandeira": "RAIZEN",
-        "cnpj_curto": "05.661.052...",
+        "cnpj_curto": "08.697.211...",
         "gasolina": 6.17,
         "data_coleta": "2026-12-15"
       },
       {
         "municipio": "JOAO PESSOA",
-        "revenda": "BEZERRA E LUCENA LTDA.",
+        "revenda": "MAXI POSTO IX LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "04.863.475...",
+        "cnpj_curto": "09.125.965...",
         "gasolina": 6.17,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-14"
       }
     ],
     "PE": [
       {
         "municipio": "SERRA TALHADA",
-        "revenda": "POSTO DE COMBUSTIVEIS AUTO SERTAO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "23.908.091...",
+        "revenda": "VALE COMERCIAL DE PETROLEO LTDA - EPP",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "18.235.775...",
         "gasolina": 5.79,
         "data_coleta": "2026-12-16"
       },
       {
         "municipio": "SERRA TALHADA",
-        "revenda": "VALE COMERCIAL DE PETROLEO LTDA - EPP",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "18.235.775...",
+        "revenda": "POSTO DE COMBUSTIVEIS AUTO SERTAO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "23.908.091...",
         "gasolina": 5.79,
         "data_coleta": "2026-12-16"
       },
@@ -2758,9 +2758,9 @@
       },
       {
         "municipio": "LAJEDO",
-        "revenda": "SANTANA & FERNANDES COMBUSTÍVEIS LTDA.",
+        "revenda": "POSTO SAO MATTHEUS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "12.186.873...",
+        "cnpj_curto": "46.758.332...",
         "gasolina": 5.99,
         "data_coleta": "2026-12-18"
       },
@@ -2774,9 +2774,9 @@
       },
       {
         "municipio": "LAJEDO",
-        "revenda": "POSTO SAO MATTHEUS LTDA",
+        "revenda": "SANTANA & FERNANDES COMBUSTÍVEIS LTDA.",
         "bandeira": "BRANCA",
-        "cnpj_curto": "46.758.332...",
+        "cnpj_curto": "12.186.873...",
         "gasolina": 5.99,
         "data_coleta": "2026-12-18"
       },
@@ -2815,14 +2815,6 @@
         "data_coleta": "2026-12-16"
       },
       {
-        "municipio": "PIRIPIRI",
-        "revenda": "QUEIROZ & CARVALHO COMERCIO DE COMBUSTIVEL LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "17.321.033...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
-      },
-      {
         "municipio": "PARNAIBA",
         "revenda": "POSTO MAIS PARNAIBA AEROPORTO LTDA",
         "bandeira": "IPIRANGA",
@@ -2832,17 +2824,9 @@
       },
       {
         "municipio": "PARNAIBA",
-        "revenda": "POSTO PHB LTDA",
+        "revenda": "MAXXI LIDER PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "43.626.353...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "PARNAIBA",
-        "revenda": "COMERCIAL DE PETROLEO SAO FRANCISCO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "49.323.319...",
+        "cnpj_curto": "49.827.106...",
         "gasolina": 5.99,
         "data_coleta": "2026-12-16"
       },
@@ -2856,9 +2840,25 @@
       },
       {
         "municipio": "PARNAIBA",
-        "revenda": "MAXXI LIDER PETROLEO LTDA",
+        "revenda": "POSTO PHB LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "49.827.106...",
+        "cnpj_curto": "43.626.353...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "PIRIPIRI",
+        "revenda": "QUEIROZ & CARVALHO COMERCIO DE COMBUSTIVEL LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "17.321.033...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "PARNAIBA",
+        "revenda": "COMERCIAL DE PETROLEO SAO FRANCISCO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "49.323.319...",
         "gasolina": 5.99,
         "data_coleta": "2026-12-16"
       },
@@ -2914,25 +2914,9 @@
       },
       {
         "municipio": "GUARAPUAVA",
-        "revenda": "FATIMA SANTA PICCINI EIRELI",
-        "bandeira": "IDAZA",
-        "cnpj_curto": "30.530.946...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "GUARAPUAVA",
         "revenda": "BEGNINI COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "09.182.266...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "LONDRINA",
-        "revenda": "AUTO POSTO TAQUARI DE LONDRINA EIRELI",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.723.397...",
         "gasolina": 5.87,
         "data_coleta": "2026-12-14"
       },
@@ -2943,6 +2927,22 @@
         "cnpj_curto": "13.616.378...",
         "gasolina": 5.87,
         "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "LONDRINA",
+        "revenda": "AUTO POSTO TAQUARI DE LONDRINA EIRELI",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "14.723.397...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "GUARAPUAVA",
+        "revenda": "FATIMA SANTA PICCINI EIRELI",
+        "bandeira": "IDAZA",
+        "cnpj_curto": "30.530.946...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "CAMPO MOURAO",
@@ -2980,6 +2980,14 @@
       },
       {
         "municipio": "RIO DE JANEIRO",
+        "revenda": "POSTO DE GASOLINA GASOAL LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.159.154...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "RIO DE JANEIRO",
         "revenda": "POSTO E SERVIOS DIMANCHES LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "03.536.543...",
@@ -2993,14 +3001,6 @@
         "cnpj_curto": "12.086.769...",
         "gasolina": 6.19,
         "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "RIO DE JANEIRO",
-        "revenda": "POSTO DE GASOLINA GASOAL LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "05.159.154...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "CAMPOS DOS GOYTACAZES",
@@ -3035,12 +3035,12 @@
         "data_coleta": "2026-12-14"
       },
       {
-        "municipio": "SAO GONCALO",
-        "revenda": "POSTO TRIBOBO LTDA",
-        "bandeira": "ALE",
-        "cnpj_curto": "31.676.885...",
+        "municipio": "RIO DE JANEIRO",
+        "revenda": "POSTO DE GASOLINA RIO LIMA LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "08.374.777...",
         "gasolina": 6.29,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-16"
       }
     ],
     "RN": [
@@ -3118,11 +3118,11 @@
       },
       {
         "municipio": "NATAL",
-        "revenda": "M. B. COM. E DERIVADOS DE PETROLEO EIRELI",
-        "bandeira": "ALE",
-        "cnpj_curto": "08.345.698...",
+        "revenda": "M M COMERCIAL DE COMBUSTIVEIS PLANALTO LTDA",
+        "bandeira": "SETTA DISTRIBUIDORA",
+        "cnpj_curto": "24.230.106...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-14"
       }
     ],
     "RO": [
@@ -3144,14 +3144,6 @@
       },
       {
         "municipio": "JI-PARANA",
-        "revenda": "POSTO LIDER COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "06.249.591...",
-        "gasolina": 7.14,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "JI-PARANA",
         "revenda": "AUTO POSTO PATRAO COMERCIO DE COMBUSTIVEIS LTDA.",
         "bandeira": "VIBRA",
         "cnpj_curto": "23.889.352...",
@@ -3163,6 +3155,14 @@
         "revenda": "PETROBRASIL LTDA",
         "bandeira": "VIBRA",
         "cnpj_curto": "03.604.591...",
+        "gasolina": 7.14,
+        "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "JI-PARANA",
+        "revenda": "POSTO LIDER COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "06.249.591...",
         "gasolina": 7.14,
         "data_coleta": "2026-12-16"
       },
@@ -3184,17 +3184,17 @@
       },
       {
         "municipio": "JI-PARANA",
-        "revenda": "KMR AUTO POSTO LTDA",
+        "revenda": "MOURAO COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "04.796.015...",
+        "cnpj_curto": "33.601.891...",
         "gasolina": 7.19,
         "data_coleta": "2026-12-16"
       },
       {
         "municipio": "JI-PARANA",
-        "revenda": "MOURAO COMERCIO DE COMBUSTIVEIS LTDA",
+        "revenda": "KMR AUTO POSTO LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "33.601.891...",
+        "cnpj_curto": "04.796.015...",
         "gasolina": 7.19,
         "data_coleta": "2026-12-16"
       },
@@ -3210,9 +3210,9 @@
     "RR": [
       {
         "municipio": "BOA VISTA",
-        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.667.416...",
+        "revenda": "ARNOGAS & CIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "05.939.533...",
         "gasolina": 7.57,
         "data_coleta": "2026-12-15"
       },
@@ -3221,6 +3221,14 @@
         "revenda": "MARTINS & CIA LTDA",
         "bandeira": "VIBRA",
         "cnpj_curto": "06.993.922...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "RORAIPETRO RORAIMA PETROLEO LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "00.581.612...",
         "gasolina": 7.57,
         "data_coleta": "2026-12-14"
       },
@@ -3234,17 +3242,17 @@
       },
       {
         "municipio": "BOA VISTA",
-        "revenda": "MARTINS & CIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "06.993.922...",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "15.369.957...",
         "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "BOA VISTA",
-        "revenda": "RORAIPETRO RORAIMA PETROLEO LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "00.581.612...",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "15.369.957...",
         "gasolina": 7.57,
         "data_coleta": "2026-12-14"
       },
@@ -3258,16 +3266,8 @@
       },
       {
         "municipio": "BOA VISTA",
-        "revenda": "RORAIPETRO RORAIMA PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.581.612...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BOA VISTA",
         "revenda": "AUTO POSTO PREMIUM LTDA",
-        "bandeira": "ATEM' S",
+        "bandeira": "VIBRA",
         "cnpj_curto": "15.369.957...",
         "gasolina": 7.57,
         "data_coleta": "2026-12-14"
@@ -3282,11 +3282,11 @@
       },
       {
         "municipio": "BOA VISTA",
-        "revenda": "AUTO POSTO PREMIUM LTDA",
-        "bandeira": "ATEM' S",
-        "cnpj_curto": "15.369.957...",
+        "revenda": "MARTINS & CIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "06.993.922...",
         "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-15"
       }
     ],
     "RS": [
@@ -3300,17 +3300,17 @@
       },
       {
         "municipio": "SANTA MARIA",
-        "revenda": "BUSS CEZAR COMERCIO DE COMBUSTIVEL LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "10.221.722...",
+        "revenda": "SIM REDE DE POSTOS LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "07.473.735...",
         "gasolina": 5.87,
         "data_coleta": "2026-12-15"
       },
       {
         "municipio": "SANTA MARIA",
-        "revenda": "SIM REDE DE POSTOS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "07.473.735...",
+        "revenda": "BUSS CEZAR COMERCIO DE COMBUSTIVEL LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "10.221.722...",
         "gasolina": 5.87,
         "data_coleta": "2026-12-15"
       },
@@ -3348,14 +3348,6 @@
       },
       {
         "municipio": "VACARIA",
-        "revenda": "TELMO CLEMENTE GUIZOLFI & FILHO LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "05.444.847...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "VACARIA",
         "revenda": "S S COMERCIO DE COMBUSTIVEIS SA",
         "bandeira": "IPIRANGA",
         "cnpj_curto": "01.991.461...",
@@ -3364,9 +3356,17 @@
       },
       {
         "municipio": "VACARIA",
-        "revenda": "SIM REDE DE POSTOS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "07.473.735...",
+        "revenda": "TELMO CLEMENTE GUIZOLFI & FILHO LTDA.",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.444.847...",
+        "gasolina": 5.92,
+        "data_coleta": "2026-12-16"
+      },
+      {
+        "municipio": "VACARIA",
+        "revenda": "PG COMERCIO E TRANSPORTES DE COMBUSTIVEIS LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "88.645.635...",
         "gasolina": 5.92,
         "data_coleta": "2026-12-16"
       }
@@ -3386,22 +3386,6 @@
         "bandeira": "POTENCIAL",
         "cnpj_curto": "05.469.821...",
         "gasolina": 5.78,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "JOINVILLE",
-        "revenda": "AUTO POSTO ESTRELA PRATEADA COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "ALE",
-        "cnpj_curto": "07.346.722...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "JOINVILLE",
-        "revenda": "AUTO POSTO WALVILLE LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.977.064...",
-        "gasolina": 5.79,
         "data_coleta": "2026-12-14"
       },
       {
@@ -3425,6 +3409,22 @@
         "revenda": "POSTO Z24 LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "04.778.380...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "JOINVILLE",
+        "revenda": "AUTO POSTO ESTRELA PRATEADA COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "ALE",
+        "cnpj_curto": "07.346.722...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-14"
+      },
+      {
+        "municipio": "JOINVILLE",
+        "revenda": "AUTO POSTO WALVILLE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.977.064...",
         "gasolina": 5.79,
         "data_coleta": "2026-12-14"
       },
@@ -3456,9 +3456,9 @@
     "SE": [
       {
         "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO SERRANO LTDA",
+        "revenda": "AUTO POSTO CHICO DA MANCINHA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "13.134.432...",
+        "cnpj_curto": "15.393.691...",
         "gasolina": 6.7,
         "data_coleta": "2026-12-15"
       },
@@ -3480,17 +3480,17 @@
       },
       {
         "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO M & M LTDA",
+        "revenda": "AUTO POSTO MATRIZ LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "15.581.809...",
+        "cnpj_curto": "39.678.942...",
         "gasolina": 6.7,
         "data_coleta": "2026-12-15"
       },
       {
         "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO MATRIZ LTDA",
+        "revenda": "AUTO POSTO SERRANO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "39.678.942...",
+        "cnpj_curto": "13.134.432...",
         "gasolina": 6.7,
         "data_coleta": "2026-12-15"
       },
@@ -3504,14 +3504,6 @@
       },
       {
         "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO CHICO DA MANCINHA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "15.393.691...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
         "revenda": "AUTO POSTO SCJ LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "27.160.629...",
@@ -3519,12 +3511,20 @@
         "data_coleta": "2026-12-15"
       },
       {
-        "municipio": "ARACAJU",
-        "revenda": "KLEBER SANTOS BATISTA LTDA",
+        "municipio": "ITABAIANA",
+        "revenda": "AUTO POSTO M & M LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "13.042.882...",
+        "cnpj_curto": "15.581.809...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "NOSSA SENHORA DO SOCORRO",
+        "revenda": "REDE DE POSTOS PRESIDENTE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "32.864.795...",
         "gasolina": 6.82,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-17"
       },
       {
         "municipio": "ARACAJU",
@@ -3545,14 +3545,6 @@
         "data_coleta": "2026-12-17"
       },
       {
-        "municipio": "PIRACICABA",
-        "revenda": "AUTO POSTO ROLADOR LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.879.335...",
-        "gasolina": 5.39,
-        "data_coleta": "2026-12-14"
-      },
-      {
         "municipio": "MARILIA",
         "revenda": "POSTO 2 IRMAOS DE MARILIA LTDA",
         "bandeira": "BRANCA",
@@ -3561,10 +3553,10 @@
         "data_coleta": "2026-12-17"
       },
       {
-        "municipio": "ARARAQUARA",
-        "revenda": "AUTO POSTO ATHENAS ARARAQUARA LTDA",
+        "municipio": "PIRACICABA",
+        "revenda": "AUTO POSTO ROLADOR LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "17.324.326...",
+        "cnpj_curto": "00.879.335...",
         "gasolina": 5.39,
         "data_coleta": "2026-12-14"
       },
@@ -3575,6 +3567,14 @@
         "cnpj_curto": "28.973.159...",
         "gasolina": 5.39,
         "data_coleta": "2026-12-17"
+      },
+      {
+        "municipio": "ARARAQUARA",
+        "revenda": "AUTO POSTO ATHENAS ARARAQUARA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "17.324.326...",
+        "gasolina": 5.39,
+        "data_coleta": "2026-12-14"
       },
       {
         "municipio": "ASSIS",
@@ -3601,20 +3601,20 @@
         "data_coleta": "2026-12-15"
       },
       {
-        "municipio": "SAO PAULO",
-        "revenda": "CENTRO AUTOMOTIVO CANTAREIRA LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "02.862.678...",
-        "gasolina": 5.49,
-        "data_coleta": "2026-12-15"
-      },
-      {
         "municipio": "ITAPETININGA",
         "revenda": "AUTO POSTO JARDIM ITALIA LTDA.",
         "bandeira": "BRANCA",
         "cnpj_curto": "04.079.097...",
         "gasolina": 5.49,
         "data_coleta": "2026-12-15"
+      },
+      {
+        "municipio": "ITAPETININGA",
+        "revenda": "POSTO DE SERVICOS SAO JOSE EM ITAPETININGA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "07.455.096...",
+        "gasolina": 5.49,
+        "data_coleta": "2026-12-14"
       }
     ],
     "TO": [
@@ -3628,17 +3628,17 @@
       },
       {
         "municipio": "ARAGUAINA",
-        "revenda": "POSTO IPANEMA VIII LTDA",
+        "revenda": "ROD OIL COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "07.195.726...",
+        "cnpj_curto": "09.223.452...",
         "gasolina": 5.92,
         "data_coleta": "2026-12-17"
       },
       {
         "municipio": "ARAGUAINA",
-        "revenda": "ROD OIL COMERCIO DE COMBUSTIVEIS LTDA",
+        "revenda": "POSTO IPANEMA VIII LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "09.223.452...",
+        "cnpj_curto": "07.195.726...",
         "gasolina": 5.92,
         "data_coleta": "2026-12-17"
       },
