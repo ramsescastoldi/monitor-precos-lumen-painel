@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T13:30:05.179Z",
+ "atualizado_em": "2026-12-30T22:30:05.709Z",
  "abicom": {
   "data": "2026-12-30",
   "fonte": "https://abicom.com.br/ppi/ppi-30-12-2026/",
@@ -487,29 +487,29 @@
  },
  "etanol": {
   "hidratado_paulinia_diario": {
-   "periodo": "29/12/2026",
-   "rs_l": 3.2745,
-   "anterior": 3.249
+   "periodo": "30/12/2026",
+   "rs_l": 3.2885,
+   "anterior": 3.2745
   },
   "hidratado_sp": {
-   "periodo": "21 - 23/12/2026",
-   "rs_l": 3.1175,
-   "anterior": 3.0622
+   "periodo": "28 - 30/12/2026",
+   "rs_l": 3.1393,
+   "anterior": 3.1175
   },
   "anidro_sp": {
-   "periodo": "21 - 23/12/2026",
-   "rs_l": 3.5685,
-   "anterior": 3.5904
+   "periodo": "28 - 30/12/2026",
+   "rs_l": 3.6801,
+   "anterior": 3.5685
   },
   "hidratado_mt": {
-   "periodo": "21 - 23/12/2026",
-   "rs_l": 3.3946,
-   "anterior": 3.3834
+   "periodo": "28 - 30/12/2026",
+   "rs_l": 3.4665,
+   "anterior": 3.3946
   },
   "anidro_mt": {
-   "periodo": "26 - 30/10/2026",
-   "rs_l": 3.2251,
-   "anterior": 3.0589
+   "periodo": "28 - 30/12/2026",
+   "rs_l": 3.7977,
+   "anterior": 3.2251
   },
   "fonte": "https://www.cepea.org.br/br/indicador/etanol.aspx"
  }
