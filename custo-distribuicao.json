@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/12/2026, 17:11:20",
+  "atualizado_em": "30/12/2026, 16:44:56",
   "periodo": {
     "de": "2026-12-20",
     "ate": "2026-12-26"
@@ -172,6 +172,64 @@
         "parcela_petrobras": {
           "rs": 2.83,
           "pct": 40.4
+        },
+        "periodo": {
+          "de": "2026-12-20",
+          "ate": "2026-12-26"
+        }
+      }
+    },
+    "DF": {
+      "gasolina": {
+        "preco_medio": 6.46,
+        "custo_antes_dist": 4.93,
+        "dist_revenda": {
+          "rs": 1.53,
+          "pct": 23.7
+        },
+        "etanol_anidro": {
+          "rs": 1.14,
+          "pct": 17.7
+        },
+        "imposto_estadual": {
+          "rs": 1.57,
+          "pct": 24.3
+        },
+        "impostos_federais": {
+          "rs": 0.06,
+          "pct": 1
+        },
+        "parcela_petrobras": {
+          "rs": 2.15,
+          "pct": 33.3
+        },
+        "periodo": {
+          "de": "2026-12-20",
+          "ate": "2026-12-26"
+        }
+      },
+      "diesel": {
+        "preco_medio": 7.19,
+        "custo_antes_dist": 5.27,
+        "dist_revenda": {
+          "rs": 1.92,
+          "pct": 26.7
+        },
+        "biodiesel": {
+          "rs": 0.87,
+          "pct": 12.1
+        },
+        "imposto_estadual": {
+          "rs": 1.17,
+          "pct": 16.3
+        },
+        "impostos_federais": {
+          "rs": 0.32,
+          "pct": 4.5
+        },
+        "parcela_petrobras": {
+          "rs": 2.91,
+          "pct": 40.5
         },
         "periodo": {
           "de": "2026-12-20",
@@ -812,36 +870,6 @@
         "parcela_petrobras": {
           "rs": 2.72,
           "pct": 38.5
-        },
-        "periodo": {
-          "de": "2026-12-20",
-          "ate": "2026-12-26"
-        }
-      }
-    },
-    "DF": {
-      "diesel": {
-        "preco_medio": 7.19,
-        "custo_antes_dist": 5.27,
-        "dist_revenda": {
-          "rs": 1.92,
-          "pct": 26.7
-        },
-        "biodiesel": {
-          "rs": 0.87,
-          "pct": 12.1
-        },
-        "imposto_estadual": {
-          "rs": 1.17,
-          "pct": 16.3
-        },
-        "impostos_federais": {
-          "rs": 0.32,
-          "pct": 4.5
-        },
-        "parcela_petrobras": {
-          "rs": 2.91,
-          "pct": 40.5
         },
         "periodo": {
           "de": "2026-12-20",
