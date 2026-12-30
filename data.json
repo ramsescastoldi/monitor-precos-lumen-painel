@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "29/12/2026, 18:17:39",
-  "semana_referencia": "2026-12-18",
+  "atualizado_em": "30/12/2026, 07:11:41",
+  "semana_referencia": "2026-12-26",
   "distribuicao_ultima_data": "2026-12-18",
   "volumes": {
     "mes_referencia": "out/2026",
@@ -221,36 +221,36 @@
     }
   },
   "kpis": {
-    "n_postos": 4340,
-    "n_cidades": 380,
+    "n_postos": 4246,
+    "n_cidades": 375,
     "n_estados": 27,
-    "n_coletas": 12626
+    "n_coletas": 12311
   },
   "agregados_estado": {
     "AC": {
       "total_postos": 15,
       "gasolina": {
         "n": 15,
-        "media": 7.402,
-        "min": 6.99,
+        "media": 7.421,
+        "min": 6.76,
         "max": 8.26
       },
       "etanol": {
         "n": 12,
-        "media": 5.088,
+        "media": 5.143,
         "min": 4.58,
         "max": 6.6
       },
       "s10": {
-        "n": 7,
-        "media": 8.004,
+        "n": 8,
+        "media": 8.078,
         "min": 7.79,
-        "max": 8.19
+        "max": 8.39
       },
       "s500": {
-        "n": 10,
-        "media": 7.947,
-        "min": 7.54,
+        "n": 11,
+        "media": 8.015,
+        "min": 7.49,
         "max": 8.75
       }
     },
@@ -258,26 +258,26 @@
       "total_postos": 59,
       "gasolina": {
         "n": 59,
-        "media": 6.614,
-        "min": 6.22,
+        "media": 6.571,
+        "min": 5.79,
         "max": 7.67
       },
       "etanol": {
-        "n": 49,
-        "media": 4.974,
+        "n": 48,
+        "media": 5.033,
         "min": 4.69,
         "max": 5.98
       },
       "s10": {
-        "n": 28,
-        "media": 7.453,
-        "min": 6.98,
+        "n": 26,
+        "media": 7.265,
+        "min": 6.79,
         "max": 8.09
       },
       "s500": {
-        "n": 8,
-        "media": 7.773,
-        "min": 7.19,
+        "n": 5,
+        "media": 7.572,
+        "min": 6.9,
         "max": 7.99
       }
     },
@@ -285,97 +285,102 @@
       "total_postos": 55,
       "gasolina": {
         "n": 54,
-        "media": 6.713,
-        "min": 5.97,
+        "media": 6.591,
+        "min": 5.67,
         "max": 8.99
       },
       "etanol": {
-        "n": 31,
-        "media": 4.657,
-        "min": 4.39,
+        "n": 36,
+        "media": 4.608,
+        "min": 4.35,
         "max": 5.1
       },
       "s10": {
-        "n": 35,
-        "media": 7.331,
+        "n": 38,
+        "media": 7.286,
         "min": 6.59,
         "max": 8.99
       },
       "s500": {
-        "n": 9,
-        "media": 7.001,
-        "min": 6.59,
+        "n": 13,
+        "media": 7.044,
+        "min": 6.79,
         "max": 7.89
       }
     },
     "AP": {
-      "total_postos": 6,
+      "total_postos": 18,
       "gasolina": {
-        "n": 6,
-        "media": 6.448,
-        "min": 6.15,
-        "max": 6.6
+        "n": 18,
+        "media": 6.279,
+        "min": 6.04,
+        "max": 6.54
       },
-      "etanol": null,
+      "etanol": {
+        "n": 1,
+        "media": 5.76,
+        "min": 5.76,
+        "max": 5.76
+      },
       "s10": {
-        "n": 6,
-        "media": 7.4,
-        "min": 7.05,
+        "n": 10,
+        "media": 7.415,
+        "min": 7.15,
         "max": 7.69
       },
       "s500": null
     },
     "BA": {
-      "total_postos": 215,
+      "total_postos": 243,
       "gasolina": {
-        "n": 212,
-        "media": 6.535,
-        "min": 5.88,
+        "n": 239,
+        "media": 6.507,
+        "min": 5.78,
         "max": 7.39
       },
       "etanol": {
-        "n": 185,
-        "media": 4.655,
-        "min": 4.15,
+        "n": 214,
+        "media": 4.692,
+        "min": 4.17,
         "max": 5.59
       },
       "s10": {
-        "n": 153,
-        "media": 6.968,
+        "n": 179,
+        "media": 6.965,
         "min": 5.99,
         "max": 8.99
       },
       "s500": {
-        "n": 127,
-        "media": 6.918,
+        "n": 144,
+        "media": 6.882,
         "min": 5.89,
         "max": 8.89
       }
     },
     "CE": {
-      "total_postos": 137,
+      "total_postos": 138,
       "gasolina": {
-        "n": 133,
-        "media": 6.708,
-        "min": 5.62,
-        "max": 7.2
+        "n": 134,
+        "media": 6.655,
+        "min": 5.72,
+        "max": 6.99
       },
       "etanol": {
-        "n": 119,
-        "media": 5.072,
+        "n": 118,
+        "media": 5.099,
         "min": 4.64,
         "max": 6.19
       },
       "s10": {
-        "n": 109,
-        "media": 7.264,
-        "min": 6.39,
+        "n": 110,
+        "media": 7.203,
+        "min": 6.24,
         "max": 8.4
       },
       "s500": {
-        "n": 16,
-        "media": 7.249,
-        "min": 6.34,
+        "n": 23,
+        "media": 7.301,
+        "min": 6.19,
         "max": 7.99
       }
     },
@@ -383,241 +388,241 @@
       "total_postos": 50,
       "gasolina": {
         "n": 50,
-        "media": 6.506,
-        "min": 6.18,
+        "media": 6.462,
+        "min": 6.15,
         "max": 6.69
       },
       "etanol": {
-        "n": 30,
-        "media": 4.467,
-        "min": 4.25,
+        "n": 31,
+        "media": 4.479,
+        "min": 4.27,
         "max": 4.79
       },
       "s10": {
-        "n": 22,
-        "media": 7.2,
-        "min": 6.84,
+        "n": 21,
+        "media": 7.196,
+        "min": 6.69,
         "max": 7.59
       },
       "s500": {
-        "n": 16,
-        "media": 7.068,
+        "n": 17,
+        "media": 7.063,
         "min": 6.59,
         "max": 7.48
       }
     },
     "ES": {
-      "total_postos": 86,
+      "total_postos": 76,
       "gasolina": {
-        "n": 86,
-        "media": 6.479,
-        "min": 6.09,
-        "max": 7.19
+        "n": 76,
+        "media": 6.482,
+        "min": 6.12,
+        "max": 7.29
       },
       "etanol": {
-        "n": 65,
-        "media": 4.984,
+        "n": 56,
+        "media": 4.962,
         "min": 4.49,
-        "max": 5.99
+        "max": 5.69
       },
       "s10": {
-        "n": 44,
-        "media": 6.922,
+        "n": 38,
+        "media": 6.852,
         "min": 6.59,
         "max": 7.49
       },
       "s500": {
-        "n": 27,
-        "media": 6.766,
+        "n": 26,
+        "media": 6.679,
         "min": 6.49,
-        "max": 7.39
+        "max": 6.99
       }
     },
     "GO": {
-      "total_postos": 179,
+      "total_postos": 158,
       "gasolina": {
-        "n": 177,
-        "media": 6.423,
+        "n": 157,
+        "media": 6.232,
         "min": 5.19,
-        "max": 6.87
+        "max": 6.84
       },
       "etanol": {
-        "n": 174,
-        "media": 4.39,
+        "n": 153,
+        "media": 4.173,
         "min": 3.59,
-        "max": 4.97
+        "max": 4.94
       },
       "s10": {
-        "n": 136,
-        "media": 6.731,
-        "min": 5.79,
+        "n": 118,
+        "media": 6.573,
+        "min": 5.69,
         "max": 7.99
       },
       "s500": {
-        "n": 93,
-        "media": 6.566,
-        "min": 5.75,
+        "n": 88,
+        "media": 6.423,
+        "min": 5.64,
         "max": 7.95
       }
     },
     "MA": {
-      "total_postos": 109,
+      "total_postos": 110,
       "gasolina": {
-        "n": 108,
-        "media": 6.335,
-        "min": 5.59,
+        "n": 110,
+        "media": 6.308,
+        "min": 5.73,
         "max": 7.54
       },
       "etanol": {
-        "n": 58,
-        "media": 5.114,
-        "min": 4.55,
+        "n": 66,
+        "media": 5.069,
+        "min": 4.48,
         "max": 5.89
       },
       "s10": {
-        "n": 99,
-        "media": 7.037,
-        "min": 6.29,
+        "n": 101,
+        "media": 6.938,
+        "min": 5.99,
         "max": 8.39
       },
       "s500": {
-        "n": 68,
-        "media": 6.957,
-        "min": 6.25,
+        "n": 58,
+        "media": 6.867,
+        "min": 6.16,
         "max": 8.39
       }
     },
     "MG": {
-      "total_postos": 441,
+      "total_postos": 424,
       "gasolina": {
-        "n": 436,
-        "media": 6.331,
+        "n": 418,
+        "media": 6.322,
         "min": 5.67,
-        "max": 6.99
+        "max": 7.19
       },
       "etanol": {
-        "n": 410,
-        "media": 4.41,
+        "n": 394,
+        "media": 4.423,
         "min": 3.89,
-        "max": 5.12
+        "max": 5.29
       },
       "s10": {
-        "n": 287,
-        "media": 6.953,
-        "min": 6.26,
-        "max": 7.99
+        "n": 275,
+        "media": 6.88,
+        "min": 6.2,
+        "max": 7.69
       },
       "s500": {
-        "n": 200,
-        "media": 6.654,
-        "min": 5.97,
+        "n": 179,
+        "media": 6.608,
+        "min": 6.09,
         "max": 7.59
       }
     },
     "MS": {
-      "total_postos": 60,
+      "total_postos": 62,
       "gasolina": {
-        "n": 58,
-        "media": 6.511,
+        "n": 61,
+        "media": 6.531,
         "min": 6.05,
         "max": 7.29
       },
       "etanol": {
-        "n": 42,
-        "media": 4.216,
+        "n": 40,
+        "media": 4.266,
         "min": 3.94,
         "max": 4.97
       },
       "s10": {
         "n": 35,
-        "media": 7.308,
+        "media": 7.332,
         "min": 6.5,
-        "max": 7.79
+        "max": 7.99
       },
       "s500": {
-        "n": 34,
-        "media": 6.965,
+        "n": 37,
+        "media": 6.983,
         "min": 6.48,
         "max": 7.58
       }
     },
     "MT": {
-      "total_postos": 84,
+      "total_postos": 88,
       "gasolina": {
-        "n": 83,
-        "media": 6.711,
+        "n": 86,
+        "media": 6.688,
         "min": 5.73,
         "max": 7.07
       },
       "etanol": {
-        "n": 82,
-        "media": 4.266,
-        "min": 3.72,
-        "max": 4.39
+        "n": 85,
+        "media": 4.269,
+        "min": 3.79,
+        "max": 4.45
       },
       "s10": {
-        "n": 54,
-        "media": 7.205,
-        "min": 6.29,
+        "n": 50,
+        "media": 7.06,
+        "min": 6.19,
         "max": 7.99
       },
       "s500": {
-        "n": 51,
-        "media": 7.047,
-        "min": 6.29,
-        "max": 7.69
+        "n": 48,
+        "media": 6.923,
+        "min": 6.14,
+        "max": 7.59
       }
     },
     "PA": {
-      "total_postos": 93,
+      "total_postos": 77,
       "gasolina": {
-        "n": 90,
-        "media": 6.513,
+        "n": 77,
+        "media": 6.399,
         "min": 5.57,
-        "max": 7.42
+        "max": 7.49
       },
       "etanol": {
-        "n": 50,
-        "media": 4.864,
-        "min": 4.13,
+        "n": 36,
+        "media": 4.756,
+        "min": 4.19,
         "max": 5.82
       },
       "s10": {
-        "n": 59,
-        "media": 7.322,
-        "min": 6.33,
+        "n": 47,
+        "media": 7.096,
+        "min": 6.09,
         "max": 8.53
       },
       "s500": {
-        "n": 32,
-        "media": 7.364,
-        "min": 6.55,
+        "n": 28,
+        "media": 7.181,
+        "min": 6.08,
         "max": 8.33
       }
     },
     "PB": {
-      "total_postos": 67,
+      "total_postos": 66,
       "gasolina": {
-        "n": 67,
-        "media": 6.242,
-        "min": 5.99,
-        "max": 6.55
+        "n": 66,
+        "media": 6.228,
+        "min": 5.95,
+        "max": 6.49
       },
       "etanol": {
         "n": 57,
-        "media": 4.587,
+        "media": 4.62,
         "min": 4.24,
         "max": 5.59
       },
       "s10": {
-        "n": 52,
-        "media": 7.156,
-        "min": 6.79,
-        "max": 7.79
+        "n": 50,
+        "media": 7.095,
+        "min": 6.75,
+        "max": 7.5
       },
       "s500": {
-        "n": 30,
-        "media": 7.012,
+        "n": 28,
+        "media": 6.977,
         "min": 6.59,
         "max": 7.39
       }
@@ -626,323 +631,323 @@
       "total_postos": 175,
       "gasolina": {
         "n": 175,
-        "media": 6.637,
-        "min": 5.79,
+        "media": 6.563,
+        "min": 5.75,
         "max": 7.29
       },
       "etanol": {
-        "n": 151,
-        "media": 4.951,
-        "min": 4.39,
-        "max": 6.49
+        "n": 149,
+        "media": 4.917,
+        "min": 4.48,
+        "max": 6.09
       },
       "s10": {
-        "n": 144,
-        "media": 6.76,
-        "min": 6.19,
+        "n": 140,
+        "media": 6.669,
+        "min": 5.99,
         "max": 7.69
       },
       "s500": {
-        "n": 10,
-        "media": 7.008,
-        "min": 6.59,
-        "max": 7.29
+        "n": 6,
+        "media": 6.988,
+        "min": 6.79,
+        "max": 7.68
       }
     },
     "PI": {
-      "total_postos": 54,
+      "total_postos": 55,
       "gasolina": {
-        "n": 54,
-        "media": 6.361,
+        "n": 55,
+        "media": 6.348,
         "min": 5.85,
         "max": 6.89
       },
       "etanol": {
-        "n": 37,
-        "media": 4.735,
-        "min": 4.38,
+        "n": 39,
+        "media": 4.749,
+        "min": 4.37,
         "max": 5.4
       },
       "s10": {
-        "n": 32,
-        "media": 7.405,
+        "n": 36,
+        "media": 7.349,
         "min": 6.79,
         "max": 7.99
       },
       "s500": {
-        "n": 19,
-        "media": 7.24,
+        "n": 18,
+        "media": 7.252,
         "min": 6.79,
         "max": 7.95
       }
     },
     "PR": {
-      "total_postos": 266,
+      "total_postos": 268,
       "gasolina": {
-        "n": 257,
-        "media": 6.58,
-        "min": 5.57,
+        "n": 261,
+        "media": 6.592,
+        "min": 5.54,
         "max": 7.38
       },
       "etanol": {
-        "n": 254,
-        "media": 4.489,
-        "min": 3.75,
+        "n": 261,
+        "media": 4.537,
+        "min": 3.79,
         "max": 4.99
       },
       "s10": {
-        "n": 167,
-        "media": 7.204,
-        "min": 6.39,
-        "max": 8.68
+        "n": 180,
+        "media": 7.115,
+        "min": 6.27,
+        "max": 7.99
       },
       "s500": {
-        "n": 114,
-        "media": 6.734,
-        "min": 6.09,
+        "n": 117,
+        "media": 6.641,
+        "min": 5.87,
         "max": 7.49
       }
     },
     "RJ": {
-      "total_postos": 287,
+      "total_postos": 284,
       "gasolina": {
-        "n": 285,
-        "media": 6.636,
+        "n": 283,
+        "media": 6.683,
         "min": 6.08,
         "max": 7.59
       },
       "etanol": {
-        "n": 246,
-        "media": 4.998,
+        "n": 243,
+        "media": 5.029,
         "min": 4.09,
         "max": 5.79
       },
       "s10": {
-        "n": 183,
-        "media": 7.191,
-        "min": 6.49,
-        "max": 7.99
+        "n": 193,
+        "media": 7.214,
+        "min": 6.44,
+        "max": 8.19
       },
       "s500": {
-        "n": 93,
-        "media": 7.078,
+        "n": 103,
+        "media": 7.085,
         "min": 6.19,
         "max": 7.89
       }
     },
     "RN": {
-      "total_postos": 29,
+      "total_postos": 23,
       "gasolina": {
-        "n": 28,
-        "media": 6.146,
+        "n": 22,
+        "media": 6.114,
         "min": 5.78,
-        "max": 6.79
+        "max": 6.49
       },
       "etanol": {
-        "n": 26,
-        "media": 4.938,
-        "min": 4.37,
-        "max": 6.25
+        "n": 23,
+        "media": 4.748,
+        "min": 4.36,
+        "max": 5.95
       },
       "s10": {
-        "n": 26,
-        "media": 7.267,
+        "n": 18,
+        "media": 6.999,
         "min": 6.69,
-        "max": 7.99
+        "max": 7.49
       },
       "s500": {
-        "n": 15,
-        "media": 7.263,
-        "min": 6.79,
-        "max": 7.79
+        "n": 14,
+        "media": 6.989,
+        "min": 6.69,
+        "max": 7.49
       }
     },
     "RO": {
       "total_postos": 64,
       "gasolina": {
         "n": 63,
-        "media": 7.384,
-        "min": 6.99,
+        "media": 7.366,
+        "min": 7.11,
         "max": 8.29
       },
       "etanol": {
-        "n": 39,
-        "media": 5.181,
+        "n": 40,
+        "media": 5.156,
         "min": 4.87,
         "max": 5.99
       },
       "s10": {
-        "n": 52,
-        "media": 7.487,
-        "min": 6.79,
+        "n": 53,
+        "media": 7.46,
+        "min": 6.89,
         "max": 8.29
       },
       "s500": {
-        "n": 43,
-        "media": 7.317,
+        "n": 45,
+        "media": 7.253,
         "min": 6.71,
         "max": 8.24
       }
     },
     "RR": {
-      "total_postos": 15,
+      "total_postos": 14,
       "gasolina": {
-        "n": 15,
+        "n": 14,
         "media": 7.57,
         "min": 7.57,
         "max": 7.57
       },
       "etanol": {
-        "n": 8,
-        "media": 5.378,
+        "n": 7,
+        "media": 5.374,
         "min": 5.37,
         "max": 5.4
       },
       "s10": {
-        "n": 11,
-        "media": 7.542,
-        "min": 7.38,
+        "n": 10,
+        "media": 7.495,
+        "min": 7.4,
         "max": 7.65
       },
       "s500": {
-        "n": 13,
-        "media": 7.385,
-        "min": 7.26,
+        "n": 12,
+        "media": 7.348,
+        "min": 7.28,
         "max": 7.55
       }
     },
     "RS": {
-      "total_postos": 335,
+      "total_postos": 333,
       "gasolina": {
-        "n": 333,
-        "media": 6.361,
-        "min": 5.85,
-        "max": 7.43
+        "n": 331,
+        "media": 6.396,
+        "min": 5.78,
+        "max": 7.44
       },
       "etanol": {
-        "n": 170,
-        "media": 4.931,
-        "min": 4.29,
-        "max": 6.16
+        "n": 157,
+        "media": 4.974,
+        "min": 4.45,
+        "max": 6.36
       },
       "s10": {
-        "n": 220,
-        "media": 7.011,
-        "min": 6.39,
-        "max": 7.96
+        "n": 225,
+        "media": 7.015,
+        "min": 6.34,
+        "max": 8.39
       },
       "s500": {
-        "n": 190,
-        "media": 6.85,
-        "min": 6.17,
-        "max": 7.69
+        "n": 184,
+        "media": 6.831,
+        "min": 5.99,
+        "max": 8.25
       }
     },
     "SC": {
-      "total_postos": 168,
+      "total_postos": 167,
       "gasolina": {
-        "n": 167,
-        "media": 6.363,
-        "min": 5.75,
+        "n": 165,
+        "media": 6.35,
+        "min": 5.67,
         "max": 6.99
       },
       "etanol": {
-        "n": 115,
-        "media": 4.727,
-        "min": 4.17,
+        "n": 114,
+        "media": 4.743,
+        "min": 4.27,
         "max": 5.37
       },
       "s10": {
-        "n": 113,
-        "media": 7.132,
-        "min": 6.49,
+        "n": 112,
+        "media": 7.111,
+        "min": 6.39,
         "max": 7.99
       },
       "s500": {
-        "n": 57,
-        "media": 6.859,
+        "n": 54,
+        "media": 6.816,
         "min": 6.29,
         "max": 7.85
       }
     },
     "SE": {
-      "total_postos": 32,
+      "total_postos": 37,
       "gasolina": {
-        "n": 32,
-        "media": 6.817,
+        "n": 37,
+        "media": 6.798,
         "min": 6.7,
-        "max": 6.92
+        "max": 6.89
       },
       "etanol": {
-        "n": 18,
-        "media": 5.148,
-        "min": 5.1,
-        "max": 5.29
+        "n": 21,
+        "media": 5.249,
+        "min": 4.88,
+        "max": 5.45
       },
       "s10": {
-        "n": 16,
-        "media": 6.953,
+        "n": 21,
+        "media": 6.804,
         "min": 6.77,
-        "max": 7.49
+        "max": 6.99
       },
       "s500": {
-        "n": 8,
-        "media": 6.795,
-        "min": 6.69,
+        "n": 13,
+        "media": 6.734,
+        "min": 6.68,
         "max": 7.27
       }
     },
     "SP": {
-      "total_postos": 1214,
+      "total_postos": 1148,
       "gasolina": {
-        "n": 1201,
-        "media": 6.379,
-        "min": 5.29,
+        "n": 1140,
+        "media": 6.376,
+        "min": 5.39,
         "max": 8.97
       },
       "etanol": {
-        "n": 1196,
-        "media": 4.257,
-        "min": 3.59,
-        "max": 5.99
+        "n": 1123,
+        "media": 4.29,
+        "min": 3.24,
+        "max": 6.19
       },
       "s10": {
-        "n": 822,
-        "media": 7.121,
-        "min": 5.99,
+        "n": 749,
+        "media": 7.037,
+        "min": 5.69,
         "max": 9.19
       },
       "s500": {
-        "n": 414,
-        "media": 6.848,
-        "min": 5.89,
+        "n": 377,
+        "media": 6.779,
+        "min": 5.79,
         "max": 8.69
       }
     },
     "TO": {
-      "total_postos": 45,
+      "total_postos": 39,
       "gasolina": {
-        "n": 45,
-        "media": 6.73,
-        "min": 5.85,
+        "n": 39,
+        "media": 6.89,
+        "min": 6.38,
         "max": 7.29
       },
       "etanol": {
-        "n": 37,
-        "media": 4.939,
+        "n": 31,
+        "media": 5.029,
         "min": 4.4,
-        "max": 5.49
+        "max": 5.83
       },
       "s10": {
-        "n": 38,
-        "media": 7.063,
-        "min": 6.29,
-        "max": 7.99
+        "n": 33,
+        "media": 7.105,
+        "min": 6.1,
+        "max": 8.02
       },
       "s500": {
-        "n": 29,
-        "media": 6.954,
-        "min": 6.29,
+        "n": 27,
+        "media": 6.899,
+        "min": 5.99,
         "max": 7.79
       }
     }
@@ -958,23 +963,23 @@
       "s500": 5.6,
       "margem": {
         "gasolina": {
-          "revenda": 6.535,
+          "revenda": 6.507,
           "distribuicao": 5.3,
-          "margem_rs": 1.235,
-          "margem_pct": 23.3
+          "margem_rs": 1.207,
+          "margem_pct": 22.77
         },
         "etanol": null,
         "s10": {
-          "revenda": 6.968,
+          "revenda": 6.965,
           "distribuicao": 5.7,
-          "margem_rs": 1.268,
-          "margem_pct": 22.25
+          "margem_rs": 1.265,
+          "margem_pct": 22.19
         },
         "s500": {
-          "revenda": 6.918,
+          "revenda": 6.882,
           "distribuicao": 5.6,
-          "margem_rs": 1.318,
-          "margem_pct": 23.54
+          "margem_rs": 1.282,
+          "margem_pct": 22.89
         }
       }
     },
@@ -988,28 +993,28 @@
       "s500": 5.368,
       "margem": {
         "gasolina": {
-          "revenda": 6.423,
+          "revenda": 6.232,
           "distribuicao": 4.958,
-          "margem_rs": 1.465,
-          "margem_pct": 29.55
+          "margem_rs": 1.274,
+          "margem_pct": 25.7
         },
         "etanol": {
-          "revenda": 4.39,
+          "revenda": 4.173,
           "distribuicao": 2.79,
-          "margem_rs": 1.6,
-          "margem_pct": 57.35
+          "margem_rs": 1.383,
+          "margem_pct": 49.57
         },
         "s10": {
-          "revenda": 6.731,
+          "revenda": 6.573,
           "distribuicao": 5.428,
-          "margem_rs": 1.303,
-          "margem_pct": 24.01
+          "margem_rs": 1.145,
+          "margem_pct": 21.09
         },
         "s500": {
-          "revenda": 6.566,
+          "revenda": 6.423,
           "distribuicao": 5.368,
-          "margem_rs": 1.198,
-          "margem_pct": 22.32
+          "margem_rs": 1.055,
+          "margem_pct": 19.65
         }
       }
     },
@@ -1023,28 +1028,28 @@
       "s500": 5.497,
       "margem": {
         "gasolina": {
-          "revenda": 6.331,
+          "revenda": 6.322,
           "distribuicao": 5.093,
-          "margem_rs": 1.238,
-          "margem_pct": 24.31
+          "margem_rs": 1.229,
+          "margem_pct": 24.13
         },
         "etanol": {
-          "revenda": 4.41,
+          "revenda": 4.423,
           "distribuicao": 3.745,
-          "margem_rs": 0.665,
-          "margem_pct": 17.76
+          "margem_rs": 0.678,
+          "margem_pct": 18.1
         },
         "s10": {
-          "revenda": 6.953,
+          "revenda": 6.88,
           "distribuicao": 5.62,
-          "margem_rs": 1.333,
-          "margem_pct": 23.72
+          "margem_rs": 1.26,
+          "margem_pct": 22.42
         },
         "s500": {
-          "revenda": 6.654,
+          "revenda": 6.608,
           "distribuicao": 5.497,
-          "margem_rs": 1.157,
-          "margem_pct": 21.05
+          "margem_rs": 1.111,
+          "margem_pct": 20.21
         }
       }
     },
@@ -1058,28 +1063,28 @@
       "s500": 5.581,
       "margem": {
         "gasolina": {
-          "revenda": 6.711,
+          "revenda": 6.688,
           "distribuicao": 5.086,
-          "margem_rs": 1.625,
-          "margem_pct": 31.95
+          "margem_rs": 1.602,
+          "margem_pct": 31.5
         },
         "etanol": {
-          "revenda": 4.266,
+          "revenda": 4.269,
           "distribuicao": 3.53,
-          "margem_rs": 0.736,
-          "margem_pct": 20.85
+          "margem_rs": 0.739,
+          "margem_pct": 20.93
         },
         "s10": {
-          "revenda": 7.205,
+          "revenda": 7.06,
           "distribuicao": 5.675,
-          "margem_rs": 1.53,
-          "margem_pct": 26.96
+          "margem_rs": 1.385,
+          "margem_pct": 24.41
         },
         "s500": {
-          "revenda": 7.047,
+          "revenda": 6.923,
           "distribuicao": 5.581,
-          "margem_rs": 1.466,
-          "margem_pct": 26.27
+          "margem_rs": 1.342,
+          "margem_pct": 24.05
         }
       }
     },
@@ -1093,28 +1098,28 @@
       "s500": 5.258,
       "margem": {
         "gasolina": {
-          "revenda": 6.58,
+          "revenda": 6.592,
           "distribuicao": 5.15,
-          "margem_rs": 1.43,
-          "margem_pct": 27.77
+          "margem_rs": 1.442,
+          "margem_pct": 28
         },
         "etanol": {
-          "revenda": 4.489,
+          "revenda": 4.537,
           "distribuicao": 3.875,
-          "margem_rs": 0.614,
-          "margem_pct": 15.85
+          "margem_rs": 0.662,
+          "margem_pct": 17.08
         },
         "s10": {
-          "revenda": 7.204,
+          "revenda": 7.115,
           "distribuicao": 5.708,
-          "margem_rs": 1.496,
-          "margem_pct": 26.21
+          "margem_rs": 1.407,
+          "margem_pct": 24.65
         },
         "s500": {
-          "revenda": 6.734,
+          "revenda": 6.641,
           "distribuicao": 5.258,
-          "margem_rs": 1.476,
-          "margem_pct": 28.07
+          "margem_rs": 1.383,
+          "margem_pct": 26.3
         }
       }
     },
@@ -1128,28 +1133,28 @@
       "s500": 5.37,
       "margem": {
         "gasolina": {
-          "revenda": 6.379,
+          "revenda": 6.376,
           "distribuicao": 5.09,
-          "margem_rs": 1.289,
-          "margem_pct": 25.32
+          "margem_rs": 1.286,
+          "margem_pct": 25.27
         },
         "etanol": {
-          "revenda": 4.257,
+          "revenda": 4.29,
           "distribuicao": 3.83,
-          "margem_rs": 0.427,
-          "margem_pct": 11.15
+          "margem_rs": 0.46,
+          "margem_pct": 12.01
         },
         "s10": {
-          "revenda": 7.121,
+          "revenda": 7.037,
           "distribuicao": 5.578,
-          "margem_rs": 1.543,
-          "margem_pct": 27.66
+          "margem_rs": 1.459,
+          "margem_pct": 26.16
         },
         "s500": {
-          "revenda": 6.848,
+          "revenda": 6.779,
           "distribuicao": 5.37,
-          "margem_rs": 1.478,
-          "margem_pct": 27.52
+          "margem_rs": 1.409,
+          "margem_pct": 26.24
         }
       }
     }
@@ -1520,19 +1525,19 @@
     "AC": [
       {
         "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO ACAUAN LTDA",
+        "revenda": "AUTO POSTO CIDADE LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "00.524.999...",
-        "gasolina": 6.99,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "06.321.359...",
+        "gasolina": 6.76,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO DISTRITO LTDA.",
+        "revenda": "AUTO POSTO GURGEL COMERCIO E DERIVADOS DE PETROLEO LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "04.087.649...",
-        "gasolina": 6.99,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "14.756.385...",
+        "gasolina": 6.79,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "RIO BRANCO",
@@ -1540,55 +1545,15 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "33.746.960...",
         "gasolina": 6.99,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO CIDADE LTDA",
+        "revenda": "AUTO POSTO DISTRITO LTDA.",
         "bandeira": "VIBRA",
-        "cnpj_curto": "06.321.359...",
-        "gasolina": 7.08,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO GURGEL COMERCIO E DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "14.756.385...",
-        "gasolina": 7.14,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RIO BRANCO",
-        "revenda": "CODEPE COMBUSTIVEIS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "08.220.930...",
+        "cnpj_curto": "04.087.649...",
         "gasolina": 7.19,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO SANTO ANTONIO LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "14.412.076...",
-        "gasolina": 7.28,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RIO BRANCO",
-        "revenda": "AJS DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "34.213.732...",
-        "gasolina": 7.29,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RIO BRANCO",
-        "revenda": "AUTO POSTO CASTANHEIRA LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "06.003.183...",
-        "gasolina": 7.29,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "RIO BRANCO",
@@ -1596,7 +1561,47 @@
         "bandeira": "IPIRANGA",
         "cnpj_curto": "07.466.381...",
         "gasolina": 7.29,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "RIO BRANCO",
+        "revenda": "AJS DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "34.213.732...",
+        "gasolina": 7.29,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "RIO BRANCO",
+        "revenda": "AUTO POSTO CASTANHEIRA LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "06.003.183...",
+        "gasolina": 7.34,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "RIO BRANCO",
+        "revenda": "AUTO POSTO ACAUAN LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "00.524.999...",
+        "gasolina": 7.39,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "RIO BRANCO",
+        "revenda": "CODEPE COMBUSTIVEIS LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "08.220.930...",
+        "gasolina": 7.39,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "RIO BRANCO",
+        "revenda": "AUTO POSTO AMAPA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "00.529.581...",
+        "gasolina": 7.39,
+        "data_coleta": "2026-12-23"
       }
     ],
     "AL": [
@@ -1605,8 +1610,56 @@
         "revenda": "AUTO POSTO M M GARROTE LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "08.738.994...",
-        "gasolina": 6.22,
-        "data_coleta": "2026-12-15"
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "ARAPIRACA",
+        "revenda": "MJ COMBUSTIVEIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "15.080.185...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "ARAPIRACA",
+        "revenda": "AUTO POSTO BAIXA GRANDE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "29.736.718...",
+        "gasolina": 5.95,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "ARAPIRACA",
+        "revenda": "AUTO POSTO MASSARANDUBA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "07.248.398...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "ARAPIRACA",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "13.460.056...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "ARAPIRACA",
+        "revenda": "PETRO POSTO LTDA",
+        "bandeira": "LARCO",
+        "cnpj_curto": "37.120.587...",
+        "gasolina": 6.12,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "PALMEIRA DOS INDIOS",
+        "revenda": "SEVERINO S. LOPES & CIA. LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.331.412...",
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
@@ -1614,7 +1667,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "05.562.589...",
         "gasolina": 6.25,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
@@ -1622,63 +1675,15 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "05.331.412...",
         "gasolina": 6.25,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "PALMEIRA DOS INDIOS",
         "revenda": "POSTO CAMINHONEIRO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "10.616.401...",
-        "gasolina": 6.25,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "SEVERINO S. LOPES & CIA. LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "05.331.412...",
-        "gasolina": 6.25,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "ARAPIRACA",
-        "revenda": "POSTO ATLANTIC CONFIANCA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "08.461.170...",
-        "gasolina": 6.27,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "AMORIM & CORREIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "08.413.304...",
-        "gasolina": 6.28,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "ARAPIRACA",
-        "revenda": "AUTO POSTO BAIXA GRANDE LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "29.736.718...",
-        "gasolina": 6.28,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ARAPIRACA",
-        "revenda": "PETRO POSTO LTDA",
-        "bandeira": "LARCO",
-        "cnpj_curto": "37.120.587...",
-        "gasolina": 6.28,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "PALMEIRA DOS INDIOS",
-        "revenda": "POSTO SOARES & BAZILIO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "11.994.584...",
-        "gasolina": 6.28,
-        "data_coleta": "2026-12-16"
+        "gasolina": 6.26,
+        "data_coleta": "2026-12-23"
       }
     ],
     "AM": [
@@ -1687,80 +1692,80 @@
         "revenda": "TRI-ZYME REPRESENTACOES COMERCIAIS LTDA",
         "bandeira": "IPIRANGA",
         "cnpj_curto": "02.182.534...",
-        "gasolina": 5.97,
-        "data_coleta": "2026-12-16"
+        "gasolina": 5.67,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "MANACAPURU",
+        "revenda": "AUTO POSTO MARCIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "34.475.061...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "MANAUS",
-        "revenda": "NAVERIO NAVEGACAO DO RIO AMAZONAS LTDA",
-        "bandeira": "SABBÁ",
-        "cnpj_curto": "84.477.215...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
+        "revenda": "M. D. N. COMBUSTIVEIS LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "03.718.127...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "MANAUS",
-        "revenda": "NAVERIO NAVEGACAO DO RIO AMAZONAS LTDA",
-        "bandeira": "SABBÁ",
-        "cnpj_curto": "84.477.215...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "AUTO POSTO RAQUEL LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "30.190.358...",
-        "gasolina": 6.03,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "AUTO POSTO UNIAO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "23.029.382...",
-        "gasolina": 6.03,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "GDA PETROLEO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "04.564.225...",
-        "gasolina": 6.04,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "POSTO SAO JOSE COMERCIO DE DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "27.698.977...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "AUTO POSTO ALEIXO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "30.190.091...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "MANAUS",
-        "revenda": "AUTO POSTO PONTA NEGRA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "35.008.891...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
+        "revenda": "SOUZA COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "13.483.899...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "MANAUS",
         "revenda": "RCA VILLA COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "SABBÁ",
         "cnpj_curto": "10.907.424...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "AMAZON COMBUSTIVEIS PARA VEICULOS E CONSTRUCOES LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "10.988.014...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "AUTO POSTO OZIVAL LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "04.643.904...",
+        "gasolina": 5.83,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "AUTO POSTO UNIAO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "23.029.382...",
+        "gasolina": 5.83,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "GDA PETROLEO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "04.564.225...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "MANAUS",
+        "revenda": "AUTOPOSTO SANTOS DUMONT LTDA",
+        "bandeira": "EQUADOR",
+        "cnpj_curto": "10.292.914...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-22"
       }
     ],
     "AP": [
@@ -1769,48 +1774,80 @@
         "revenda": "AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "03.659.452...",
-        "gasolina": 6.15,
-        "data_coleta": "2026-12-16"
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "SANTANA",
-        "revenda": "AUTO POSTO AMAZONAS STN LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "32.607.936...",
-        "gasolina": 6.45,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "SANTANA",
-        "revenda": "POSTO AVENIDA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "37.959.776...",
-        "gasolina": 6.49,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "SANTANA",
-        "revenda": "REAL PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.405.430...",
-        "gasolina": 6.49,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "SANTANA",
-        "revenda": "MONTE & FILHOS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.572.838...",
-        "gasolina": 6.51,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "SANTANA",
-        "revenda": "AEROPOSTO COMBUSTIVEIS AUTOMOTIVOS LTDA",
+        "municipio": "MACAPA",
+        "revenda": "AUTOMOTO COMBUSTIVEIS DO AMAPA LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "08.580.311...",
-        "gasolina": 6.6,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "05.983.192...",
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "AUTOMOTO COMBUSTIVEIS DO AMAPA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.983.192...",
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.659.452...",
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.659.452...",
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.659.452...",
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "J C DA S FARIAS EIRELI",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "03.281.737...",
+        "gasolina": 6.18,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "AUTO POSTO TERCEIRO MILÊNIO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "03.199.834...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "POSTO DE COMBUSTIVEIS JARDINS LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "10.522.077...",
+        "gasolina": 6.34,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "MACAPA",
+        "revenda": "POSTO DE COMBUSTIVEIS JARDINS LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "10.522.077...",
+        "gasolina": 6.34,
+        "data_coleta": "2026-12-23"
       }
     ],
     "BA": [
@@ -1819,80 +1856,80 @@
         "revenda": "POSTO ORION LTDA",
         "bandeira": "VIBRA",
         "cnpj_curto": "23.079.512...",
-        "gasolina": 5.88,
-        "data_coleta": "2026-12-17"
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO KALILANDIA LTDA",
+        "municipio": "IPIRA",
+        "revenda": "POSTO PAGUE MENOS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "16.964.365...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "SALVADOR",
+        "revenda": "AUTO POSTO BUDIÃO LTDA.",
         "bandeira": "RAIZEN",
-        "cnpj_curto": "15.151.046...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
+        "cnpj_curto": "13.635.461...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "AUTO POSTO GASAUTO LTDA",
+        "municipio": "SALVADOR",
+        "revenda": "POSTO TRANSICAO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "07.234.840...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.486.153...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO DE LUBRIFICANTES PIRAI LTDA",
-        "bandeira": "ALE",
-        "cnpj_curto": "14.072.664...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.486.153...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "FEIRA DE SANTANA",
-        "revenda": "POSTO DE COMBUSTÍVEIS VILA OLIMPICA LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "04.673.080...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
+        "cnpj_curto": "12.149.827...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "FEIRA DE SANTANA",
         "revenda": "DK COMERCIO DE DERIVADOS DE PETROLEO LTDA",
         "bandeira": "ALE",
         "cnpj_curto": "30.407.550...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "FEIRA DE SANTANA",
-        "revenda": "TREVO DERIVADOS DE PETROLEO LTDA",
+        "revenda": "POSTO DE LUBRIFICANTES PIRAI LTDA",
+        "bandeira": "ALE",
+        "cnpj_curto": "14.072.664...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
+        "revenda": "POSTO GASAUTO MARECHAL LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "14.486.153...",
-        "gasolina": 5.93,
-        "data_coleta": "2026-12-17"
+        "cnpj_curto": "17.036.521...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "SALVADOR",
+        "revenda": "POSTO BOA VIAGEM COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "15.107.984...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "FEIRA DE SANTANA",
-        "revenda": "J M C DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "04.681.824...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-17"
+        "revenda": "AUTO POSTO ITATIAIA LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "02.038.025...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "FEIRA DE SANTANA",
+        "revenda": "POSTO DE COMBUSTÍVEIS VILA OLIMPICA LTDA.",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.673.080...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-24"
       }
     ],
     "CE": [
@@ -1901,16 +1938,16 @@
         "revenda": "POSTO DE COMBUSTIVEL SAO CRISTOVAO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "69.714.822...",
-        "gasolina": 5.62,
-        "data_coleta": "2026-12-18"
+        "gasolina": 5.72,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "CRATEUS",
         "revenda": "WQFRANCISCA JANAINA RODRIGUES",
         "bandeira": "BRANCA",
         "cnpj_curto": "20.212.972...",
-        "gasolina": 5.62,
-        "data_coleta": "2026-12-18"
+        "gasolina": 5.72,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "CRATEUS",
@@ -1918,7 +1955,7 @@
         "bandeira": "SP",
         "cnpj_curto": "09.443.646...",
         "gasolina": 6.24,
-        "data_coleta": "2026-12-18"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "CAUCAIA",
@@ -1926,31 +1963,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "09.411.539...",
         "gasolina": 6.29,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "CAUCAIA",
-        "revenda": "P&E COMERCIO DE DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "54.028.463...",
-        "gasolina": 6.29,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "M. T. D. F. PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.312.532...",
-        "gasolina": 6.3,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "WR PETROLEO E DERIVADOS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.293.343...",
-        "gasolina": 6.3,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
@@ -1958,7 +1971,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "05.775.567...",
         "gasolina": 6.3,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
@@ -1966,49 +1979,89 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "00.089.746...",
         "gasolina": 6.3,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "LIMOEIRO DO NORTE",
+        "revenda": "VERA LUCIA OLIVEIRA SILVA SANTIAGO EIRELI",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "30.656.266...",
+        "gasolina": 6.3,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JUAZEIRO DO NORTE",
-        "revenda": "M T PETROLEO LTDA",
+        "revenda": "M. T. D. F. PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "00.236.128...",
-        "gasolina": 6.33,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "03.312.532...",
+        "gasolina": 6.3,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "JUAZEIRO DO NORTE",
+        "revenda": "MARCIANO COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "07.053.903...",
+        "gasolina": 6.3,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "JUAZEIRO DO NORTE",
+        "revenda": "SJ -PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.462.989...",
+        "gasolina": 6.3,
+        "data_coleta": "2026-12-22"
       }
     ],
     "DF": [
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO CHAVES LTDA",
+        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "00.746.278...",
-        "gasolina": 6.18,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "00.692.418...",
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO ESQUINA LIMITADA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "02.551.867...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO SOF NORTE LTDA",
+        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
         "bandeira": "RAIZEN",
-        "cnpj_curto": "03.951.672...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "00.692.418...",
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
+        "revenda": "SMAFF COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "00.306.597...",
-        "gasolina": 6.26,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "05.662.975...",
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BRASILIA",
+        "revenda": "ROCHA COMERCIO VAREJISTA DE DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.056.374...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BRASILIA",
+        "revenda": "BRASAL COMBUSTIVEIS LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "00.097.626...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BRASILIA",
+        "revenda": "BRASAL COMBUSTIVEIS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "00.097.626...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
@@ -2016,155 +2069,139 @@
         "bandeira": "NEXTA",
         "cnpj_curto": "00.005.892...",
         "gasolina": 6.27,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
+        "revenda": "TAGUACENTRO COMERCIO DE DERIVADOS DE PETROLEO LTDA",
         "bandeira": "RAIZEN",
-        "cnpj_curto": "00.692.418...",
-        "gasolina": 6.33,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "12.093.145...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "00.692.418...",
-        "gasolina": 6.33,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BRASILIA",
-        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "00.692.418...",
-        "gasolina": 6.48,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BRASILIA",
-        "revenda": "CASCOL COMBUSTIVEIS PARA VEICULOS LTDA",
+        "revenda": "AUTO POSTO JPC DERIVADOS DE PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "00.306.597...",
-        "gasolina": 6.48,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "07.129.219...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "BRASILIA",
-        "revenda": "METRO COMERCIAL DE COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.232.995...",
-        "gasolina": 6.48,
-        "data_coleta": "2026-12-15"
+        "revenda": "AUTO POSTO ESQUINA LIMITADA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "02.551.867...",
+        "gasolina": 6.34,
+        "data_coleta": "2026-12-22"
       }
     ],
     "ES": [
-      {
-        "municipio": "VILA VELHA",
-        "revenda": "A.B.C. AUTO SERVICOS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "28.059.632...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "CARIACICA",
-        "revenda": "MAIS COMERCIO DE COMBUSTIVEL CARIACICA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "15.226.314...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "SERRA",
-        "revenda": "AUTO POSTO LUCAS - EPP.",
-        "bandeira": "ALE",
-        "cnpj_curto": "17.375.525...",
-        "gasolina": 6.12,
-        "data_coleta": "2026-12-14"
-      },
       {
         "municipio": "CARIACICA",
         "revenda": "POSTO CAMPO GRANDE LTDA",
         "bandeira": "ATLÂNTICA",
         "cnpj_curto": "02.582.857...",
         "gasolina": 6.12,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "SERRA",
-        "revenda": "POSTO DE COMBUSTIVEIS JACARAIPE LTDA",
+        "municipio": "CARIACICA",
+        "revenda": "POSTO CAMPO BELO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "33.215.293...",
-        "gasolina": 6.12,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "39.364.316...",
+        "gasolina": 6.17,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "CARIACICA",
+        "revenda": "POSTO BR 31 AUTO SERVICOS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "13.814.642...",
+        "gasolina": 6.17,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "CARIACICA",
+        "revenda": "VINICIUS C BRAUN",
+        "bandeira": "ATLÂNTICA",
+        "cnpj_curto": "32.546.684...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "CARIACICA",
+        "revenda": "MAIS COMERCIO DE COMBUSTIVEL CARIACICA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "15.226.314...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "CARIACICA",
+        "revenda": "COMERCIO VAREJISTA DE COMBUSTIVEIS PETROL'S LTDA",
+        "bandeira": "ALE",
+        "cnpj_curto": "38.023.401...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "VILA VELHA",
-        "revenda": "AUTOPOSTO DE COMBUSTIVEIS MASP SANTA INES LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "42.176.421...",
-        "gasolina": 6.13,
-        "data_coleta": "2026-12-14"
+        "revenda": "AUTO POSTO SUCESSO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "06.073.382...",
+        "gasolina": 6.25,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "VILA VELHA",
-        "revenda": "POSTO TRES COQUEIROS LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "36.336.386...",
-        "gasolina": 6.13,
-        "data_coleta": "2026-12-14"
+        "revenda": "POSTO RIO MARINHO COMERCIO DE DERIVADOS DE PETROLEO EIRELI - EPP",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "18.366.697...",
+        "gasolina": 6.27,
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "VILA VELHA",
-        "revenda": "DERIVADOS PETROLEO SANTA INES LTDA",
+        "municipio": "CARIACICA",
+        "revenda": "PETROVERA - POSTO DE PRODUTOS DE PETROLEO E TRANSPORTES LTDA",
         "bandeira": "IPIRANGA",
-        "cnpj_curto": "36.004.950...",
-        "gasolina": 6.13,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "27.926.384...",
+        "gasolina": 6.28,
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "SERRA",
-        "revenda": "POSTO METROPOLITANO LTDA",
+        "municipio": "VITORIA",
+        "revenda": "POSTO DE COMBUSTIVEL IDEAL LTDA",
         "bandeira": "IPIRANGA",
-        "cnpj_curto": "01.823.633...",
-        "gasolina": 6.15,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "SERRA",
-        "revenda": "AUTO POSTO SCHUENG LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "27.664.597...",
-        "gasolina": 6.15,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "02.567.214...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-22"
       }
     ],
     "GO": [
-      {
-        "municipio": "GOIATUBA",
-        "revenda": "POSTO NOVO HORIZONTE GOIATUBA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "33.503.987...",
-        "gasolina": 5.19,
-        "data_coleta": "2026-12-15"
-      },
       {
         "municipio": "GOIATUBA",
         "revenda": "AUTO POSTO VIP LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "11.824.545...",
         "gasolina": 5.19,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "ITUMBIARA",
-        "revenda": "AUTO POSTO CABORNA LTDA",
+        "municipio": "GOIATUBA",
+        "revenda": "POSTO NOVO HORIZONTE GOIATUBA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "25.101.213...",
-        "gasolina": 5.65,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "33.503.987...",
+        "gasolina": 5.19,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "GOIATUBA",
+        "revenda": "A1 COMBUSTIVEIS GOIATUBA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "18.590.664...",
+        "gasolina": 5.59,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "ITUMBIARA",
@@ -2172,31 +2209,31 @@
         "bandeira": "NEXTA",
         "cnpj_curto": "25.629.809...",
         "gasolina": 5.69,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "AGUAS LINDAS DE GOIAS",
-        "revenda": "AUTO POSTO JURACI JUNIOR LTDA - ME",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.373.967...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "GOIATUBA",
-        "revenda": "AUTO POSTO SCAPIM LTDA. - ME",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "10.482.745...",
-        "gasolina": 5.84,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-25"
       },
       {
         "municipio": "GOIANIA",
         "revenda": "AUTO POSTO CIDADE JARDIM LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "01.770.067...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
+        "gasolina": 5.74,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "APARECIDA DE GOIANIA",
+        "revenda": "CENTRO AUTOMOTIVO BANDEIRANTE LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "05.658.776...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "TRINDADE",
+        "revenda": "AUTO POSTO TERRA SANTA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "18.326.361...",
+        "gasolina": 5.83,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "GOIANIA",
@@ -2204,33 +2241,33 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "00.230.250...",
         "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "AGUAS LINDAS DE GOIAS",
-        "revenda": "AUTO POSTO J.J JUNIOR LTDA",
+        "municipio": "APARECIDA DE GOIANIA",
+        "revenda": "COMERCIAL CLAMALU LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "10.515.562...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "05.102.467...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "AGUAS LINDAS DE GOIAS",
-        "revenda": "AUTO POSTO DF 180 LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "07.347.238...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-14"
+        "municipio": "GOIANIA",
+        "revenda": "POSTO PIO XII LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "02.773.620...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-21"
       }
     ],
     "MA": [
       {
         "municipio": "SAO LUIS",
-        "revenda": "S M F DE SOUSA GOMES",
+        "revenda": "C N M COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "09.059.516...",
-        "gasolina": 5.59,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "08.211.052...",
+        "gasolina": 5.73,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "SAO LUIS",
@@ -2238,31 +2275,47 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "03.778.534...",
         "gasolina": 5.74,
-        "data_coleta": "2026-12-18"
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "IMPERATRIZ",
-        "revenda": "POSTO ICCAR LTDA",
+        "municipio": "SAO LUIS",
+        "revenda": "GARCIA COMERCIO DE PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.81,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "41.713.020...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "IMPERATRIZ",
-        "revenda": "POSTO ICCAR LTDA",
+        "municipio": "SAO LUIS",
+        "revenda": "AUTO POSTO FM LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.81,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "38.236.669...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "SAO JOSE DE RIBAMAR",
-        "revenda": "K DERIVADOS DE PETROLEO LTDA",
+        "revenda": "K DE J C RIOS COSTA EIRELI",
         "bandeira": "BRANCA",
-        "cnpj_curto": "42.113.500...",
-        "gasolina": 5.83,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "26.461.920...",
+        "gasolina": 5.8,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "IMPERATRIZ",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.81,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "IMPERATRIZ",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.81,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "SAO LUIS",
@@ -2270,39 +2323,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "07.060.336...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-18"
-      },
-      {
-        "municipio": "SAO LUIS",
-        "revenda": "UBIRATAN COSTA COMERCIO E SERVICOS EIRELI",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "63.577.241...",
-        "gasolina": 5.88,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "SAO JOSE DE RIBAMAR",
-        "revenda": "M D DERIVADOS DE PETROLEO LTDA",
+        "revenda": "J. A. COMBUSTIVEIS LTDA",
         "bandeira": "ALE",
-        "cnpj_curto": "05.222.135...",
+        "cnpj_curto": "30.293.995...",
         "gasolina": 5.88,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "ACAILANDIA",
-        "revenda": "CARDOSO E RIBEIRO LTDA",
+        "municipio": "SAO JOSE DE RIBAMAR",
+        "revenda": "NICOLAU DERIVADOS DE PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "23.306.170...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-18"
-      },
-      {
-        "municipio": "IMPERATRIZ",
-        "revenda": "AUTO POSTO GONZAGAO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "05.052.987...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "35.196.823...",
+        "gasolina": 5.88,
+        "data_coleta": "2026-12-23"
       }
     ],
     "MG": [
@@ -2312,15 +2349,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "38.166.817...",
         "gasolina": 5.67,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "UBERABA",
-        "revenda": "AUTO POSTO EXPRESSO MEDALHA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "57.189.670...",
+        "municipio": "LAVRAS",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.725.402...",
         "gasolina": 5.69,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "VARGINHA",
+        "revenda": "AUTO POSTO PGM 500 LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "27.556.215...",
+        "gasolina": 5.69,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "ARAGUARI",
@@ -2328,97 +2373,65 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "36.203.543...",
         "gasolina": 5.75,
-        "data_coleta": "2026-12-18"
+        "data_coleta": "2026-12-25"
       },
       {
-        "municipio": "LAVRAS",
-        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "municipio": "VARGINHA",
+        "revenda": "POSTO ET LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "05.725.402...",
+        "cnpj_curto": "03.960.180...",
         "gasolina": 5.78,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "UBERABA",
-        "revenda": "RADAR AUTO POSTO LTDA",
+        "municipio": "VARGINHA",
+        "revenda": "FORESTI & SANT ANNA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "40.077.753...",
+        "cnpj_curto": "05.794.845...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "DIVINOPOLIS",
+        "revenda": "PLAZA AUTO POSTO LTDA.",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "26.823.549...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "TEOFILO OTONI",
-        "revenda": "SOCIEDADE DE PETROLEO ARFLA LTDA",
+        "municipio": "PASSOS",
+        "revenda": "POSTO DA MODA COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "25.296.138...",
+        "cnpj_curto": "07.553.011...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "UBERABA",
-        "revenda": "CARLOS HUMBERTO ENES ANDRADE LTDA",
+        "municipio": "PASSOS",
+        "revenda": "AUTO POSTO PIANTINO LTDA.",
         "bandeira": "BRANCA",
-        "cnpj_curto": "06.183.358...",
+        "cnpj_curto": "07.516.884...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
       },
       {
-        "municipio": "JANAUBA",
-        "revenda": "AUTO POSTO JANAUBA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "26.445.859...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "SETE LAGOAS",
-        "revenda": "REDE SANTANA COMBUSTIVEIS E GNV SETE LAGOAS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "04.305.250...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "JANAUBA",
-        "revenda": "REDE HAVANA COMBUSTIVEIS JANAUBA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "46.461.742...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
+        "municipio": "CONTAGEM",
+        "revenda": "METRO COMERCIO DE DERIVADOS DE PETROLEO LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "86.614.765...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-21"
       }
     ],
     "MS": [
-      {
-        "municipio": "CAMPO GRANDE",
-        "revenda": "PETRORADIO COMERCIO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.406.548...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "CAMPO GRANDE",
-        "revenda": "NOGUEIRA CASSARO COMERCIO VAREJISTA DE COMBUSTIVEIS E LUBRIFICANTES LTDA.",
-        "bandeira": "ROYAL FIC",
-        "cnpj_curto": "02.780.366...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "CAMPO GRANDE",
-        "revenda": "ALBATROZ COMERCIAL DE PETROLEO LTDA",
-        "bandeira": "TAURUS",
-        "cnpj_curto": "05.383.103...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-14"
-      },
       {
         "municipio": "CAMPO GRANDE",
         "revenda": "POSTO ACACIA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "03.799.368...",
         "gasolina": 6.05,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "CAMPO GRANDE",
@@ -2426,15 +2439,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "00.923.607...",
         "gasolina": 6.09,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "POSTO INDEPENDENCIA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "07.409.300...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-16"
+        "revenda": "AUTO POSTO SAO JOSE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "01.227.430...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "CAMPO GRANDE",
+        "revenda": "ALBATROZ COMERCIAL DE PETROLEO LTDA",
+        "bandeira": "TAURUS",
+        "cnpj_curto": "05.383.103...",
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "CAMPO GRANDE",
@@ -2442,15 +2463,15 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "03.228.111...",
         "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "POSTO SAITO UNIAO LTDA",
+        "revenda": "AUTO POSTO AERO RANCHO LTDA",
         "bandeira": "IPIRANGA",
-        "cnpj_curto": "06.876.929...",
+        "cnpj_curto": "03.866.429...",
         "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "CAMPO GRANDE",
@@ -2458,15 +2479,31 @@
         "bandeira": "TAURUS",
         "cnpj_curto": "06.082.009...",
         "gasolina": 6.25,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "CAMPO GRANDE",
-        "revenda": "COMERCIO DE COMBUSTIVEIS CARAVAGIO LTDA",
+        "revenda": "COMERCIO DE COMBUSTIVEIS SERVANTES LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "03.113.246...",
-        "gasolina": 6.25,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "01.386.815...",
+        "gasolina": 6.28,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PONTA PORA",
+        "revenda": "AUTO POSTO NIPPON COMERCIO DE COMBUSTIVEL LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "17.900.565...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "CAMPO GRANDE",
+        "revenda": "AUTO POSTO MILENIO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "01.332.532...",
+        "gasolina": 6.29,
+        "data_coleta": "2026-12-21"
       }
     ],
     "MT": [
@@ -2476,7 +2513,15 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "14.309.077...",
         "gasolina": 5.73,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "SINOP",
+        "revenda": "J.D.COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "06.980.032...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "SINOP",
@@ -2484,7 +2529,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "21.199.882...",
         "gasolina": 6.09,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "RONDONOPOLIS",
@@ -2492,7 +2537,23 @@
         "bandeira": "RAIZEN",
         "cnpj_curto": "15.521.660...",
         "gasolina": 6.09,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "RONDONOPOLIS",
+        "revenda": "URSAO AUTO POSTO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "24.671.085...",
+        "gasolina": 6.1,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "SINOP",
+        "revenda": "COMERCIO DE COMBUSTIVEIS SAO CRISTOVAO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.568.072...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "SORRISO",
@@ -2500,15 +2561,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "06.047.857...",
         "gasolina": 6.25,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "RONDONOPOLIS",
-        "revenda": "RODEP COMERCIO DE COMBUSTIVEL E TRANSPORTE LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "08.490.193...",
-        "gasolina": 6.29,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "SINOP",
@@ -2516,7 +2569,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "10.588.554...",
         "gasolina": 6.29,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "SINOP",
@@ -2524,15 +2577,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "09.400.689...",
         "gasolina": 6.29,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "RONDONOPOLIS",
-        "revenda": "COMERCIAL ARAPONGAS DE COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "10.280.800...",
-        "gasolina": 6.39,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "ALTA FLORESTA",
@@ -2540,73 +2585,73 @@
         "bandeira": "IDAZA",
         "cnpj_curto": "42.427.764...",
         "gasolina": 6.43,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "RONDONOPOLIS",
-        "revenda": "PETROPOLIS COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LDTA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "49.110.742...",
-        "gasolina": 6.45,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-22"
       }
     ],
     "PA": [
+      {
+        "municipio": "ANANINDEUA",
+        "revenda": "LORENA COMERCIO DE PRODUTOS DE PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "06.266.344...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-22"
+      },
       {
         "municipio": "CASTANHAL",
         "revenda": "POSTO ICCAR LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "02.280.133...",
         "gasolina": 5.57,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BELEM",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "J.R DISTRIBUIDORA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ANANINDEUA",
         "revenda": "LORENA COMERCIO DE PRODUTOS DE PETROLEO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "06.266.344...",
-        "gasolina": 5.59,
-        "data_coleta": "2026-12-15"
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "BELEM",
+        "revenda": "POSTO ICCAR LTDA",
+        "bandeira": "J.R DISTRIBUIDORA",
+        "cnpj_curto": "02.280.133...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ANANINDEUA",
-        "revenda": "LORENA COMERCIO DE PRODUTOS DE PETROLEO LTDA",
+        "revenda": "POSTO UBN LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "06.266.344...",
-        "gasolina": 5.66,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "03.577.000...",
+        "gasolina": 5.64,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "ANANINDEUA",
@@ -2614,73 +2659,89 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "03.577.000...",
         "gasolina": 5.69,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "ANANINDEUA",
-        "revenda": "POSTO UBN LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.577.000...",
-        "gasolina": 5.78,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ANANINDEUA",
-        "revenda": "RIBEIRO DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "04.111.209...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-15"
+        "revenda": "LIDER COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "SABBÁ",
+        "cnpj_curto": "17.403.053...",
+        "gasolina": 5.75,
+        "data_coleta": "2026-12-22"
       }
     ],
     "PB": [
+      {
+        "municipio": "PATOS",
+        "revenda": "MOTOGAS INDUSTRIA DE COMPRESSAO E COMERCIO DE GAS NATURAL LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "01.420.327...",
+        "gasolina": 5.95,
+        "data_coleta": "2026-12-21"
+      },
       {
         "municipio": "PATOS",
         "revenda": "ALMEIDA E LEITE COMERCIO DE PETROLEO LTDA - ME",
         "bandeira": "DISLUB",
         "cnpj_curto": "21.025.693...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "CAMPINA GRANDE",
-        "revenda": "PEREIRA & BRITO LTDA",
+        "municipio": "SOUSA",
+        "revenda": "ABRANTES COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "07.381.867...",
-        "gasolina": 6.04,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "07.615.037...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "CAMPINA GRANDE",
-        "revenda": "POSTO DE COMBUSTIVEIS ANEL DO BREJO LTDA",
-        "bandeira": "FEDERAL ENERGIA",
-        "cnpj_curto": "08.587.065...",
-        "gasolina": 6.05,
-        "data_coleta": "2026-12-16"
+        "revenda": "POSTO MONUMENTO COMERCIO VAREJISTA DE COMBUSTIVEIS LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "08.735.891...",
+        "gasolina": 6.03,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "CAMPINA GRANDE",
         "revenda": "MOTOGAS INDUSTRIA DE COMPRESSAO E COMERCIO DE GAS NATURAL LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "01.420.327...",
-        "gasolina": 6.08,
-        "data_coleta": "2026-12-16"
+        "gasolina": 6.04,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "CABEDELO",
+        "revenda": "CARREFOUR COMERCIO E INDUSTRIA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "45.543.915...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "PATOS",
+        "revenda": "MARTINS COMERCIO DE COMBUSTIVEIS LIMITADA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "04.442.186...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PATOS",
+        "revenda": "JOSE NILTON DA SILVA COMBUSTIVEIS",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "02.362.843...",
+        "gasolina": 6.14,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "CAMPINA GRANDE",
         "revenda": "F SANTOS & CIA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "08.360.893...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "PATOS",
-        "revenda": "G M RANGEL COMBUSTIVEIS LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "05.031.301...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-14"
+        "gasolina": 6.15,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "SOUSA",
@@ -2688,49 +2749,41 @@
         "bandeira": "TEMAPE",
         "cnpj_curto": "10.254.592...",
         "gasolina": 6.15,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "JOAO PESSOA",
-        "revenda": "POSTO ALTERNATIVA DE COMBUSTIVEL E SERVICO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "11.372.084...",
-        "gasolina": 6.16,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "JOAO PESSOA",
-        "revenda": "ATAIDE BEZERRA E CIA LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "08.697.211...",
-        "gasolina": 6.17,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "JOAO PESSOA",
-        "revenda": "MAXI POSTO IX LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "09.125.965...",
-        "gasolina": 6.17,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
       }
     ],
     "PE": [
+      {
+        "municipio": "SERRA TALHADA",
+        "revenda": "POSTO DO VALE III LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "25.381.384...",
+        "gasolina": 5.75,
+        "data_coleta": "2026-12-24"
+      },
       {
         "municipio": "SERRA TALHADA",
         "revenda": "VALE COMERCIAL DE PETROLEO LTDA - EPP",
         "bandeira": "VIBRA",
         "cnpj_curto": "18.235.775...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "SERRA TALHADA",
-        "revenda": "POSTO DE COMBUSTIVEIS AUTO SERTAO LTDA",
+        "revenda": "AUTO POSTO 411 LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "23.908.091...",
+        "cnpj_curto": "10.282.754...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "SERRA TALHADA",
+        "revenda": "RODRIGUES E SILVA COMERCIO DERIVADOS DE PETROLEO LTDA - EPP",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "24.979.332...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "LAJEDO",
@@ -2738,23 +2791,39 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "45.802.260...",
         "gasolina": 5.85,
-        "data_coleta": "2026-12-18"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "LAJEDO",
-        "revenda": "JACYARA PEREIRA DE MELO COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "31.781.323...",
+        "revenda": "JAILSON LOPES LEITE - EPP",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "20.168.260...",
         "gasolina": 5.85,
-        "data_coleta": "2026-12-18"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "LAJEDO",
+        "revenda": "COSME & COSME COMBUSTIVEIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "23.213.164...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "LAJEDO",
         "revenda": "JOSE FERREIRA ROSA & CIA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "11.265.188...",
-        "gasolina": 5.95,
-        "data_coleta": "2026-12-18"
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "LAJEDO",
+        "revenda": "JACYARA PEREIRA DE MELO COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "31.781.323...",
+        "gasolina": 5.96,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "LAJEDO",
@@ -2762,65 +2831,33 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "46.758.332...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-18"
-      },
-      {
-        "municipio": "LAJEDO",
-        "revenda": "OASIS COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "17.322.859...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-18"
-      },
-      {
-        "municipio": "LAJEDO",
-        "revenda": "SANTANA & FERNANDES COMBUSTÍVEIS LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "12.186.873...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-18"
-      },
-      {
-        "municipio": "GARANHUNS",
-        "revenda": "VERA LÚCIA RODRIGUES CABRAL",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.547.383...",
-        "gasolina": 6.03,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "GARANHUNS",
-        "revenda": "POLO COMBUSTIVEIS E LUBRIFICANTES LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "05.369.811...",
-        "gasolina": 6.04,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       }
     ],
     "PI": [
+      {
+        "municipio": "PARNAIBA",
+        "revenda": "EVANDRO COMERCIO DE COMBUSTIVEIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "15.513.029...",
+        "gasolina": 5.85,
+        "data_coleta": "2026-12-22"
+      },
       {
         "municipio": "PARNAIBA",
         "revenda": "POSTO PIAUI LTDA",
         "bandeira": "SP",
         "cnpj_curto": "08.140.538...",
         "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "PARNAIBA",
-        "revenda": "EVANDRO COMERCIO DE COMBUSTIVEIS LTDA",
+        "revenda": "MAXXI PHB PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "15.513.029...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "PARNAIBA",
-        "revenda": "POSTO MAIS PARNAIBA AEROPORTO LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "12.504.332...",
+        "cnpj_curto": "47.221.542...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "PARNAIBA",
@@ -2828,15 +2865,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "49.827.106...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "PARNAIBA",
-        "revenda": "POSTAO 8 PARNAIBA PETROLEO LTDA",
+        "revenda": "MAXXI DELTA PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "51.632.194...",
+        "cnpj_curto": "47.221.821...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "PARNAIBA",
+        "revenda": "POSTO MAIS PARNAIBA AEROPORTO LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "12.504.332...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "PARNAIBA",
@@ -2844,7 +2889,15 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "43.626.353...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "PARNAIBA",
+        "revenda": "COMERCIO DE PETROLEO SAO FRANCISCO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "41.374.876...",
+        "gasolina": 5.99,
+        "data_coleta": "2026-12-24"
       },
       {
         "municipio": "PIRIPIRI",
@@ -2852,23 +2905,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "17.321.033...",
         "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "PARNAIBA",
-        "revenda": "COMERCIAL DE PETROLEO SAO FRANCISCO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "49.323.319...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "PARNAIBA",
-        "revenda": "MAXXI DELTA PETROLEO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "47.221.821...",
-        "gasolina": 6.09,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "PARNAIBA",
@@ -2876,65 +2913,49 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "04.217.613...",
         "gasolina": 6.09,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       }
     ],
     "PR": [
+      {
+        "municipio": "PONTA GROSSA",
+        "revenda": "REDE GUAPO DE POSTOS DE COMBUSTIVEL LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "17.569.551...",
+        "gasolina": 5.54,
+        "data_coleta": "2026-12-22"
+      },
       {
         "municipio": "GUARAPUAVA",
         "revenda": "POSTO BOA VISTA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "77.488.005...",
         "gasolina": 5.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "GUARAPUAVA",
-        "revenda": "POSTO CALED LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "02.520.592...",
-        "gasolina": 5.59,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "GUARAPUAVA",
         "revenda": "IDEAL GUAPO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "03.626.094...",
-        "gasolina": 5.59,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "LONDRINA",
-        "revenda": "SANTA ANA ENERGIA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "15.604.238...",
-        "gasolina": 5.77,
-        "data_coleta": "2026-12-14"
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "GUARAPUAVA",
-        "revenda": "BEGNINI COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.182.266...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "CAMPO MOURAO",
-        "revenda": "AUTO POSTO MUFFATO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "13.616.378...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-17"
+        "revenda": "O.S. KANEMATSU & CIA LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "03.157.919...",
+        "gasolina": 5.59,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "LONDRINA",
-        "revenda": "AUTO POSTO TAQUARI DE LONDRINA EIRELI",
+        "revenda": "D.H. PETROLEO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "14.723.397...",
+        "cnpj_curto": "07.150.517...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "GUARAPUAVA",
@@ -2942,23 +2963,39 @@
         "bandeira": "IDAZA",
         "cnpj_curto": "30.530.946...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "LONDRINA",
+        "revenda": "SANTA ANA ENERGIA LESTE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "43.652.557...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "CAMPO MOURAO",
-        "revenda": "AUTO POSTO GARRA LTDA",
-        "bandeira": "STANG",
-        "cnpj_curto": "09.476.803...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-16"
+        "revenda": "AUTO POSTO MUFFATO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "13.616.378...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "PARANAVAI",
-        "revenda": "POSTO SAO JOSE DE PARANAVAI LTDA",
+        "municipio": "LONDRINA",
+        "revenda": "R & S COMERCIO DE COMBUSTIVEIS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "07.191.552...",
+        "cnpj_curto": "06.938.433...",
         "gasolina": 5.89,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "CIANORTE",
+        "revenda": "I L N CARMINATI LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "24.932.589...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-21"
       }
     ],
     "RJ": [
@@ -2968,7 +3005,15 @@
         "bandeira": "ALE",
         "cnpj_curto": "11.054.754...",
         "gasolina": 6.08,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "RIO DE JANEIRO",
+        "revenda": "AUTO CENTER TURBINADO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "09.494.778...",
+        "gasolina": 6.09,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "RESENDE",
@@ -2976,7 +3021,7 @@
         "bandeira": "RAIZEN",
         "cnpj_curto": "29.178.001...",
         "gasolina": 6.09,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "RIO DE JANEIRO",
@@ -2984,7 +3029,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "05.159.154...",
         "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "RIO DE JANEIRO",
@@ -2992,31 +3037,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "03.536.543...",
         "gasolina": 6.19,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "RIO DE JANEIRO",
-        "revenda": "POSTO DE GASOLINA QUERUBIM DE REALENGO LTDA",
+        "revenda": "POSTO PORTELAO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "12.086.769...",
+        "cnpj_curto": "05.250.615...",
         "gasolina": 6.19,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "CAMPOS DOS GOYTACAZES",
-        "revenda": "OASIS COMBUSTIVEIS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "17.305.026...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "RESENDE",
-        "revenda": "POSTO SOL DA DUTRA LTDA.",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "06.012.414...",
-        "gasolina": 6.19,
-        "data_coleta": "2026-12-15"
+        "municipio": "NOVA IGUACU",
+        "revenda": "CARREFOUR COMERCIO E INDUSTRIA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "45.543.915...",
+        "gasolina": 6.24,
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "SANTO ANTONIO DE PADUA",
@@ -3024,23 +3061,23 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "15.252.610...",
         "gasolina": 6.26,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "RIO DE JANEIRO",
-        "revenda": "CENTRO AUTOMOTIVO ANCORA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "01.868.383...",
+        "revenda": "POSTO DE SERVICOS GEREMARIO DANTAS DE JACAREPAGUA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.407.997...",
         "gasolina": 6.28,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "RIO DE JANEIRO",
-        "revenda": "POSTO DE GASOLINA RIO LIMA LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "08.374.777...",
+        "municipio": "NOVA IGUACU",
+        "revenda": "POSTO DE GASOLINA VIA LIGHT D IGUACU LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "02.754.990...",
         "gasolina": 6.29,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       }
     ],
     "RN": [
@@ -3050,7 +3087,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "35.649.219...",
         "gasolina": 5.78,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-25"
       },
       {
         "municipio": "PARNAMIRIM",
@@ -3058,97 +3095,89 @@
         "bandeira": "ALE",
         "cnpj_curto": "53.930.207...",
         "gasolina": 5.78,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-25"
       },
       {
-        "municipio": "NATAL",
-        "revenda": "POSTOS CANAA LTDA",
+        "municipio": "PARNAMIRIM",
+        "revenda": "REAL REVENDEDORA DE PETROLEO LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "04.800.604...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "17.322.062...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-25"
+      },
+      {
+        "municipio": "PARNAMIRIM",
+        "revenda": "POSTO COHABINAL LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "01.829.334...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-25"
       },
       {
         "municipio": "NATAL",
         "revenda": "PINHEIRO E FILHO COMERCIO DE COMBUSTIVEIS E DERIVADOS DE PETROLEO LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "10.776.048...",
-        "gasolina": 5.88,
-        "data_coleta": "2026-12-15"
+        "gasolina": 5.86,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "NATAL",
-        "revenda": "MENDES PETROLEO LTDA",
+        "revenda": "POSTO CAMPO BELO LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "09.142.543...",
+        "cnpj_curto": "02.316.952...",
         "gasolina": 5.89,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "NATAL",
-        "revenda": "F P COMBUSTIVEIS LTDA",
+        "municipio": "MOSSORO",
+        "revenda": "POSTO DE COMBUSTIVEL LAGO AZUL LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "14.878.644...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "08.271.013...",
+        "gasolina": 6.06,
+        "data_coleta": "2026-12-24"
       },
       {
-        "municipio": "NATAL",
-        "revenda": "JOAO HENRIQUE GODEIRO",
+        "municipio": "MOSSORO",
+        "revenda": "POSTO SAO FRANCISCO I LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.841.152...",
+        "gasolina": 6.18,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "MOSSORO",
+        "revenda": "BR 304 COMERCIAL DE COMBUSTIVEIS DOMINGOS LTDA",
+        "bandeira": "SP",
+        "cnpj_curto": "55.311.209...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "MOSSORO",
+        "revenda": "POSTO  SUMARE LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "08.195.919...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "NATAL",
-        "revenda": "PINHEIRO E FILHO COMERCIO DE COMBUSTIVEIS E DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "ALE",
-        "cnpj_curto": "10.776.048...",
-        "gasolina": 5.94,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "NATAL",
-        "revenda": "CAIS COMERCIO VAREJISTA DE COMBUSTIVEL LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "11.786.705...",
-        "gasolina": 5.97,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "NATAL",
-        "revenda": "M M COMERCIAL DE COMBUSTIVEIS PLANALTO LTDA",
-        "bandeira": "SETTA DISTRIBUIDORA",
-        "cnpj_curto": "24.230.106...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-14"
+        "cnpj_curto": "15.742.278...",
+        "gasolina": 6.19,
+        "data_coleta": "2026-12-24"
       }
     ],
     "RO": [
-      {
-        "municipio": "PORTO VELHO",
-        "revenda": "NEYJHON COMÉRCIO DE DERIVADOS DE PETRÓLEO LTDA. - ME.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.590.065...",
-        "gasolina": 6.99,
-        "data_coleta": "2026-12-14"
-      },
       {
         "municipio": "CACOAL",
         "revenda": "A. DA SILVA SOUZA",
         "bandeira": "VIBRA",
         "cnpj_curto": "07.042.246...",
         "gasolina": 7.11,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "JI-PARANA",
-        "revenda": "AUTO POSTO PATRAO COMERCIO DE COMBUSTIVEIS LTDA.",
+        "revenda": "SOJA - COMERCIO DE DERIVADOS DE PETROLEO LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "23.889.352...",
+        "cnpj_curto": "04.707.821...",
         "gasolina": 7.14,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "JI-PARANA",
@@ -3156,7 +3185,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "03.604.591...",
         "gasolina": 7.14,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "JI-PARANA",
@@ -3164,7 +3193,15 @@
         "bandeira": "RAIZEN",
         "cnpj_curto": "06.249.591...",
         "gasolina": 7.14,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "JI-PARANA",
+        "revenda": "AUTO POSTO PATRAO COMERCIO DE COMBUSTIVEIS LTDA.",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "23.889.352...",
+        "gasolina": 7.14,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "JI-PARANA",
@@ -3172,7 +3209,15 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "35.506.012...",
         "gasolina": 7.14,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "JI-PARANA",
+        "revenda": "BRASIL PETROLEO COMERCIO DE COMBUSTIVEL LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "14.100.717...",
+        "gasolina": 7.14,
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "ARIQUEMES",
@@ -3180,97 +3225,33 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "01.788.375...",
         "gasolina": 7.15,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "JI-PARANA",
-        "revenda": "MOURAO COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "33.601.891...",
+        "revenda": "AUTO POSTO MOURAO COMERCIO DE COMBUSTIVEIS LTDA.",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "11.662.549...",
         "gasolina": 7.19,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-22"
       },
       {
-        "municipio": "JI-PARANA",
-        "revenda": "KMR AUTO POSTO LTDA",
+        "municipio": "PORTO VELHO",
+        "revenda": "IRMAOS RUSSI LTDA",
         "bandeira": "VIBRA",
-        "cnpj_curto": "04.796.015...",
+        "cnpj_curto": "34.770.685...",
         "gasolina": 7.19,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "JI-PARANA",
-        "revenda": "PETRO RONDONIA DISTRIBUIDORA DE COM. E TRANSPORTE LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "07.228.583...",
-        "gasolina": 7.2,
-        "data_coleta": "2026-12-16"
+        "data_coleta": "2026-12-23"
       }
     ],
     "RR": [
       {
         "municipio": "BOA VISTA",
-        "revenda": "ARNOGAS & CIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "05.939.533...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "MARTINS & CIA LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "06.993.922...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "RORAIPETRO RORAIMA PETROLEO LTDA",
-        "bandeira": "EQUADOR",
-        "cnpj_curto": "00.581.612...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "AUTO POSTO ABEL GALINHA LIMITADA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.376.437...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "AUTO POSTO PREMIUM LTDA",
-        "bandeira": "ATEM' S",
-        "cnpj_curto": "15.369.957...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "AUTO POSTO PREMIUM LTDA",
-        "bandeira": "ATEM' S",
-        "cnpj_curto": "15.369.957...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "BOA VISTA",
-        "revenda": "SEMALO COMBUSTIVEIS LTDA",
-        "bandeira": "VIBRA",
-        "cnpj_curto": "22.887.764...",
-        "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "BOA VISTA",
         "revenda": "AUTO POSTO PREMIUM LTDA",
         "bandeira": "VIBRA",
         "cnpj_curto": "15.369.957...",
         "gasolina": 7.57,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "BOA VISTA",
@@ -3278,7 +3259,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "03.611.874...",
         "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-23"
       },
       {
         "municipio": "BOA VISTA",
@@ -3286,17 +3267,81 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "06.993.922...",
         "gasolina": 7.57,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "AUTO POSTO CINCO ESTRELAS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.667.416...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "AUTO POSTO ABEL GALINHA LIMITADA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.376.437...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "MARTINS & CIA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "06.993.922...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-23"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "15.369.957...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "AUTO POSTO ABEL GALINHA LIMITADA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.376.437...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "AUTO POSTO PREMIUM LTDA",
+        "bandeira": "ATEM' S",
+        "cnpj_curto": "15.369.957...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "BOA VISTA",
+        "revenda": "RORAIPETRO RORAIMA PETROLEO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "00.581.612...",
+        "gasolina": 7.57,
+        "data_coleta": "2026-12-23"
       }
     ],
     "RS": [
       {
-        "municipio": "CACHOEIRA DO SUL",
-        "revenda": "MP COMERCIO DE COMBUSTIVEIS E DERIVADOS LTDA",
-        "bandeira": "RODOIL",
-        "cnpj_curto": "14.626.217...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-16"
+        "municipio": "CRUZ ALTA",
+        "revenda": "COMERCIO DE COMBUSTIVEIS PARATI MINUANO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "07.520.267...",
+        "gasolina": 5.78,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "SANTA MARIA",
+        "revenda": "H. D. PORTELLA & CIA LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "07.663.077...",
+        "gasolina": 5.84,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "SANTA MARIA",
@@ -3304,15 +3349,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "07.473.735...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "SANTA MARIA",
-        "revenda": "BUSS CEZAR COMERCIO DE COMBUSTIVEL LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "10.221.722...",
-        "gasolina": 5.87,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "SANTA MARIA",
@@ -3320,7 +3357,23 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "04.340.316...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "SANTA MARIA",
+        "revenda": "BUSS CEZAR COMERCIO DE COMBUSTIVEL LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "10.221.722...",
+        "gasolina": 5.87,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "SANTA MARIA",
+        "revenda": "AUTO POSTO BITTENCOURT LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "00.162.288...",
+        "gasolina": 5.89,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "SANTA MARIA",
@@ -3328,65 +3381,57 @@
         "bandeira": "IPIRANGA",
         "cnpj_curto": "07.663.077...",
         "gasolina": 5.89,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "OSORIO",
-        "revenda": "DP COMERCIO DE COMBUSTIVEIS E LUBRIFICANTES LTDA",
+        "municipio": "CACHOEIRA DO SUL",
+        "revenda": "SIM REDE DE POSTOS LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "07.857.128...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-15"
+        "cnpj_curto": "07.473.735...",
+        "gasolina": 5.95,
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "OSORIO",
-        "revenda": "AUTO POSTO DE SERVICOS EPEMEK LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "18.198.912...",
-        "gasolina": 5.89,
-        "data_coleta": "2026-12-16"
+        "municipio": "CACHOEIRA DO SUL",
+        "revenda": "COMERCIAL DE COMBUSTIVEIS MINEIRO LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "01.958.174...",
+        "gasolina": 5.95,
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "VACARIA",
-        "revenda": "S S COMERCIO DE COMBUSTIVEIS SA",
+        "municipio": "VIAMAO",
+        "revenda": "DALPETRO ABASTECEDORA DE COMBUSTIVEIS LTDA",
         "bandeira": "IPIRANGA",
-        "cnpj_curto": "01.991.461...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "VACARIA",
-        "revenda": "TELMO CLEMENTE GUIZOLFI & FILHO LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "05.444.847...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-16"
-      },
-      {
-        "municipio": "VACARIA",
-        "revenda": "PG COMERCIO E TRANSPORTES DE COMBUSTIVEIS LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "88.645.635...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "10.955.271...",
+        "gasolina": 5.96,
+        "data_coleta": "2026-12-22"
       }
     ],
     "SC": [
+      {
+        "municipio": "FLORIANOPOLIS",
+        "revenda": "JOIA POSTO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "83.890.814...",
+        "gasolina": 5.67,
+        "data_coleta": "2026-12-22"
+      },
       {
         "municipio": "JOINVILLE",
         "revenda": "VERANEA CRISTINA DIRKSEN",
         "bandeira": "RODOIL",
         "cnpj_curto": "07.354.934...",
         "gasolina": 5.75,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
-        "revenda": "AUTO POSTO ISRAEL LTDA",
-        "bandeira": "POTENCIAL",
-        "cnpj_curto": "05.469.821...",
-        "gasolina": 5.78,
-        "data_coleta": "2026-12-14"
+        "revenda": "AUTO POSTO WALVILLE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "03.977.064...",
+        "gasolina": 5.75,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "BLUMENAU",
@@ -3394,23 +3439,7 @@
         "bandeira": "RODOIL",
         "cnpj_curto": "22.872.153...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "JOINVILLE",
-        "revenda": "AUTO POSTO MOLINARI LTDA",
-        "bandeira": "DIBRAPE",
-        "cnpj_curto": "09.390.734...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "JOINVILLE",
-        "revenda": "POSTO Z24 LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "04.778.380...",
-        "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
@@ -3418,15 +3447,23 @@
         "bandeira": "ALE",
         "cnpj_curto": "07.346.722...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
-        "revenda": "AUTO POSTO WALVILLE LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.977.064...",
+        "revenda": "AUTO POSTO MOLINARI LTDA",
+        "bandeira": "DIBRAPE",
+        "cnpj_curto": "09.390.734...",
         "gasolina": 5.79,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "JOINVILLE",
+        "revenda": "POSTO Z24 LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.778.380...",
+        "gasolina": 5.79,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
@@ -3434,7 +3471,7 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "03.341.764...",
         "gasolina": 5.83,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
@@ -3442,73 +3479,25 @@
         "bandeira": "VIBRA",
         "cnpj_curto": "04.123.127...",
         "gasolina": 5.85,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "JOINVILLE",
-        "revenda": "POSTO BAVARIA LTDA",
-        "bandeira": "RAIZEN MIME",
-        "cnpj_curto": "09.536.901...",
+        "revenda": "AUTO POSTO ISRAEL LTDA",
+        "bandeira": "POTENCIAL",
+        "cnpj_curto": "05.469.821...",
         "gasolina": 5.87,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       }
     ],
     "SE": [
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO CHICO DA MANCINHA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "15.393.691...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO LIMA EIRELI",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "15.778.787...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO NOVA TRADICAO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "04.836.754...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
       {
         "municipio": "ITABAIANA",
         "revenda": "AUTO POSTO MATRIZ LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "39.678.942...",
         "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO SERRANO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "13.134.432...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO NASCIMENTO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "07.662.790...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITABAIANA",
-        "revenda": "AUTO POSTO SCJ LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "27.160.629...",
-        "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ITABAIANA",
@@ -3516,65 +3505,89 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "15.581.809...",
         "gasolina": 6.7,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "NOSSA SENHORA DO SOCORRO",
-        "revenda": "REDE DE POSTOS PRESIDENTE LTDA",
+        "municipio": "ITABAIANA",
+        "revenda": "AUTO POSTO CHICO DA MANCINHA LTDA",
         "bandeira": "BRANCA",
-        "cnpj_curto": "32.864.795...",
-        "gasolina": 6.82,
-        "data_coleta": "2026-12-17"
+        "cnpj_curto": "15.393.691...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-21"
       },
       {
-        "municipio": "ARACAJU",
-        "revenda": "COMERCIAL MARIVAN LTDA",
+        "municipio": "ITABAIANA",
+        "revenda": "AUTO POSTO NASCIMENTO LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "07.662.790...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "ITABAIANA",
+        "revenda": "AUTO POSTO SERRANO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "13.134.432...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "ITABAIANA",
+        "revenda": "AUTO POSTO NOVA TRADICAO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.836.754...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "LAGARTO",
+        "revenda": "TYRESOLES DE SERGIPE INDUSTRIA COMERCIO E SERVICOS LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "13.007.828...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "LAGARTO",
+        "revenda": "AUTO POSTO SAO JOAO LTDA.",
         "bandeira": "VIBRA",
-        "cnpj_curto": "13.179.247...",
-        "gasolina": 6.82,
-        "data_coleta": "2026-12-16"
+        "cnpj_curto": "06.173.106...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "LAGARTO",
+        "revenda": "AUTO POSTO A & R LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "24.350.772...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-24"
+      },
+      {
+        "municipio": "LAGARTO",
+        "revenda": "POSTO J MACARIO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "01.243.118...",
+        "gasolina": 6.7,
+        "data_coleta": "2026-12-24"
       }
     ],
     "SP": [
-      {
-        "municipio": "MARILIA",
-        "revenda": "AUTO POSTO BENEDETTI DE MARILIA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "56.135.731...",
-        "gasolina": 5.29,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "MARILIA",
-        "revenda": "POSTO 2 IRMAOS DE MARILIA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "35.539.508...",
-        "gasolina": 5.39,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "PIRACICABA",
-        "revenda": "AUTO POSTO ROLADOR LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "00.879.335...",
-        "gasolina": 5.39,
-        "data_coleta": "2026-12-14"
-      },
-      {
-        "municipio": "MARILIA",
-        "revenda": "AUTO POSTO KAWAKAMI LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "28.973.159...",
-        "gasolina": 5.39,
-        "data_coleta": "2026-12-17"
-      },
       {
         "municipio": "ARARAQUARA",
         "revenda": "AUTO POSTO ATHENAS ARARAQUARA LTDA",
         "bandeira": "BRANCA",
         "cnpj_curto": "17.324.326...",
         "gasolina": 5.39,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "ASSIS",
+        "revenda": "AUTO POSTO ESTRELA DE ASSIS LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.190.696...",
+        "gasolina": 5.44,
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ASSIS",
@@ -3582,15 +3595,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "05.317.515...",
         "gasolina": 5.44,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "AVARE",
-        "revenda": "FELIX FAGUNDES POSTO AUTOMOTIVO LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "14.929.417...",
-        "gasolina": 5.49,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ITAPETININGA",
@@ -3598,15 +3603,7 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "08.982.262...",
         "gasolina": 5.49,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ITAPETININGA",
-        "revenda": "AUTO POSTO JARDIM ITALIA LTDA.",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "04.079.097...",
-        "gasolina": 5.49,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-21"
       },
       {
         "municipio": "ITAPETININGA",
@@ -3614,81 +3611,57 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "07.455.096...",
         "gasolina": 5.49,
-        "data_coleta": "2026-12-14"
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "AVARE",
+        "revenda": "FELIX FAGUNDES POSTO AUTOMOTIVO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "14.929.417...",
+        "gasolina": 5.49,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "SOROCABA",
+        "revenda": "AUTO POSTO WANEL VILLE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.771.286...",
+        "gasolina": 5.57,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PRESIDENTE PRUDENTE",
+        "revenda": "AUTO POSTO LADOME LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "04.925.454...",
+        "gasolina": 5.59,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "SAO PAULO",
+        "revenda": "AUTO POSTO JARDIM CAMBARA LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.052.844...",
+        "gasolina": 5.59,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "TAUBATE",
+        "revenda": "AUTO POSTO LINCE DO VALE LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "27.017.843...",
+        "gasolina": 5.59,
+        "data_coleta": "2026-12-21"
       }
     ],
     "TO": [
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "POSTO ICCAR LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "02.280.133...",
-        "gasolina": 5.85,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "ROD OIL COMERCIO DE COMBUSTIVEIS LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "09.223.452...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "POSTO IPANEMA VIII LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "07.195.726...",
-        "gasolina": 5.92,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "POSTO JATOBA COMERCIO DE DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "23.803.597...",
-        "gasolina": 5.98,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "GARCIA & PINHEIRO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "21.703.908...",
-        "gasolina": 5.99,
-        "data_coleta": "2026-12-17"
-      },
       {
         "municipio": "PORTO NACIONAL",
         "revenda": "AUTO POSTO GUARARAPES LTDA.",
         "bandeira": "BRANCA",
         "cnpj_curto": "07.594.892...",
         "gasolina": 6.38,
-        "data_coleta": "2026-12-15"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "PREMIUM COMERCIO DE DERIVADOS DE PETROLEO LTDA",
-        "bandeira": "RAIZEN",
-        "cnpj_curto": "09.217.206...",
-        "gasolina": 6.39,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "AUTO POSTO IPANEMA LTDA",
-        "bandeira": "IPIRANGA",
-        "cnpj_curto": "33.567.231...",
-        "gasolina": 6.39,
-        "data_coleta": "2026-12-17"
-      },
-      {
-        "municipio": "ARAGUAINA",
-        "revenda": "REDE DE POSTOS TOCA DA ONCA - ARAGUAINA NEBLINA LTDA",
-        "bandeira": "BRANCA",
-        "cnpj_curto": "03.438.380...",
-        "gasolina": 6.39,
-        "data_coleta": "2026-12-17"
+        "data_coleta": "2026-12-22"
       },
       {
         "municipio": "PORTO NACIONAL",
@@ -3696,7 +3669,71 @@
         "bandeira": "BRANCA",
         "cnpj_curto": "14.177.767...",
         "gasolina": 6.4,
-        "data_coleta": "2026-12-15"
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "LEOBAS & CIA LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "02.463.588...",
+        "gasolina": 6.48,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "M COELHO PINTO  LTDA",
+        "bandeira": "IPIRANGA",
+        "cnpj_curto": "44.061.529...",
+        "gasolina": 6.48,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "POSTO CATARINENSE COMERCIO DE DERIVADOS DE PETROLEO EIRELI",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "00.585.239...",
+        "gasolina": 6.58,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "LEOBAS E BARREIRA LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "37.422.391...",
+        "gasolina": 6.58,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "BATISTA PEREIRA & RODRIGUES LTDA",
+        "bandeira": "RAIZEN",
+        "cnpj_curto": "33.210.337...",
+        "gasolina": 6.75,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "GURUPI",
+        "revenda": "MUTUQUINHA AUTO POSTO LTDA",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.199.434...",
+        "gasolina": 6.79,
+        "data_coleta": "2026-12-21"
+      },
+      {
+        "municipio": "PORTO NACIONAL",
+        "revenda": "AUTO POSTO NOSSA SENHORA DE FATIMA LTDA",
+        "bandeira": "VIBRA",
+        "cnpj_curto": "01.735.356...",
+        "gasolina": 6.79,
+        "data_coleta": "2026-12-22"
+      },
+      {
+        "municipio": "GURUPI",
+        "revenda": "M. J. LIMA DE ASSIS - ME",
+        "bandeira": "BRANCA",
+        "cnpj_curto": "05.087.673...",
+        "gasolina": 6.84,
+        "data_coleta": "2026-12-21"
       }
     ]
   },
@@ -3705,75 +3742,75 @@
       {
         "bandeira": "VIBRA",
         "n": 9,
-        "media": 7.301,
-        "min": 6.99,
+        "media": 7.328,
+        "min": 6.76,
         "max": 8.26
       }
     ],
     "AL": [
       {
-        "bandeira": "RAIZEN",
-        "n": 3,
-        "media": 6.43,
-        "min": 6.37,
-        "max": 6.48
-      },
-      {
         "bandeira": "IPIRANGA",
         "n": 9,
-        "media": 6.441,
-        "min": 6.27,
+        "media": 6.397,
+        "min": 5.99,
         "max": 6.99
       },
       {
-        "bandeira": "VIBRA",
-        "n": 27,
-        "media": 6.618,
-        "min": 6.25,
-        "max": 7.66
+        "bandeira": "RAIZEN",
+        "n": 3,
+        "media": 6.417,
+        "min": 6.37,
+        "max": 6.44
       },
       {
         "bandeira": "BRANCA",
-        "n": 16,
-        "media": 6.808,
-        "min": 6.22,
+        "n": 15,
+        "media": 6.557,
+        "min": 5.79,
         "max": 7.67
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 28,
+        "media": 6.694,
+        "min": 6.25,
+        "max": 7.66
       }
     ],
     "AM": [
       {
+        "bandeira": "VIBRA",
+        "n": 5,
+        "media": 6.068,
+        "min": 5.78,
+        "max": 6.47
+      },
+      {
         "bandeira": "SABBÁ",
-        "n": 11,
-        "media": 6.225,
-        "min": 5.99,
+        "n": 8,
+        "media": 6.358,
+        "min": 5.79,
         "max": 6.59
       },
       {
-        "bandeira": "VIBRA",
-        "n": 6,
-        "media": 6.483,
-        "min": 6.25,
-        "max": 6.75
+        "bandeira": "ATEM' S",
+        "n": 13,
+        "media": 6.463,
+        "min": 5.78,
+        "max": 8.99
       },
       {
         "bandeira": "EQUADOR",
-        "n": 10,
-        "media": 6.736,
-        "min": 6.05,
+        "n": 8,
+        "media": 6.656,
+        "min": 5.78,
         "max": 8.99
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 15,
-        "media": 6.807,
-        "min": 5.97,
-        "max": 8.99
-      },
-      {
-        "bandeira": "ATEM' S",
-        "n": 7,
-        "media": 6.861,
-        "min": 6.19,
+        "n": 14,
+        "media": 6.701,
+        "min": 5.67,
         "max": 8.99
       },
       {
@@ -3787,19 +3824,40 @@
     "AP": [
       {
         "bandeira": "BRANCA",
-        "n": 4,
-        "media": 6.41,
-        "min": 6.15,
+        "n": 10,
+        "media": 6.257,
+        "min": 6.04,
         "max": 6.51
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 4,
+        "media": 6.303,
+        "min": 6.18,
+        "max": 6.35
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 4,
+        "media": 6.31,
+        "min": 6.04,
+        "max": 6.54
       }
     ],
     "BA": [
       {
         "bandeira": "ALE",
-        "n": 5,
-        "media": 6.326,
-        "min": 5.93,
+        "n": 6,
+        "media": 6.3,
+        "min": 5.89,
         "max": 6.79
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 41,
+        "media": 6.414,
+        "min": 5.78,
+        "max": 6.99
       },
       {
         "bandeira": "PETROBAHIA",
@@ -3807,13 +3865,6 @@
         "media": 6.43,
         "min": 6.11,
         "max": 6.59
-      },
-      {
-        "bandeira": "VIBRA",
-        "n": 42,
-        "media": 6.449,
-        "min": 5.88,
-        "max": 6.99
       },
       {
         "bandeira": "LARCO",
@@ -3824,178 +3875,178 @@
       },
       {
         "bandeira": "BRANCA",
-        "n": 97,
-        "media": 6.511,
-        "min": 5.93,
+        "n": 115,
+        "media": 6.49,
+        "min": 5.87,
         "max": 7.08
       },
       {
         "bandeira": "RAIZEN",
-        "n": 34,
-        "media": 6.598,
-        "min": 5.93,
+        "n": 39,
+        "media": 6.579,
+        "min": 5.89,
         "max": 7.39
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 25,
-        "media": 6.744,
-        "min": 6.11,
+        "n": 29,
+        "media": 6.653,
+        "min": 5.89,
         "max": 6.99
       }
     ],
     "CE": [
       {
         "bandeira": "BRANCA",
-        "n": 36,
-        "media": 6.648,
-        "min": 5.62,
-        "max": 7.19
+        "n": 39,
+        "media": 6.605,
+        "min": 5.72,
+        "max": 6.99
       },
       {
         "bandeira": "VIBRA",
         "n": 34,
-        "media": 6.667,
+        "media": 6.638,
         "min": 6.29,
-        "max": 7.09
+        "max": 6.99
       },
       {
         "bandeira": "RAIZEN",
-        "n": 31,
-        "media": 6.716,
-        "min": 6.34,
-        "max": 7.18
+        "n": 30,
+        "media": 6.659,
+        "min": 6.39,
+        "max": 6.98
       },
       {
         "bandeira": "SP",
         "n": 10,
-        "media": 6.774,
+        "media": 6.712,
         "min": 6.24,
-        "max": 7.2
+        "max": 6.99
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 20,
-        "media": 6.834,
-        "min": 6.29,
-        "max": 7.19
+        "n": 19,
+        "media": 6.749,
+        "min": 6.47,
+        "max": 6.99
       }
     ],
     "DF": [
       {
-        "bandeira": "IPIRANGA",
-        "n": 3,
-        "media": 6.457,
-        "min": 6.19,
-        "max": 6.59
-      },
-      {
         "bandeira": "RAIZEN",
-        "n": 8,
-        "media": 6.486,
-        "min": 6.19,
-        "max": 6.69
+        "n": 9,
+        "media": 6.389,
+        "min": 6.15,
+        "max": 6.56
       },
       {
         "bandeira": "BRANCA",
         "n": 16,
-        "media": 6.504,
-        "min": 6.26,
+        "media": 6.466,
+        "min": 6.15,
+        "max": 6.55
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 4,
+        "media": 6.49,
+        "min": 6.34,
         "max": 6.59
       },
       {
         "bandeira": "VIBRA",
-        "n": 22,
-        "media": 6.531,
-        "min": 6.18,
+        "n": 20,
+        "media": 6.497,
+        "min": 6.15,
         "max": 6.69
       }
     ],
     "ES": [
       {
-        "bandeira": "BRANCA",
-        "n": 17,
-        "media": 6.381,
-        "min": 6.09,
+        "bandeira": "ATLÂNTICA",
+        "n": 6,
+        "media": 6.395,
+        "min": 6.12,
         "max": 6.69
+      },
+      {
+        "bandeira": "BRANCA",
+        "n": 16,
+        "media": 6.416,
+        "min": 6.17,
+        "max": 6.69
+      },
+      {
+        "bandeira": "RAIZEN",
+        "n": 9,
+        "media": 6.447,
+        "min": 6.17,
+        "max": 6.74
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 22,
+        "media": 6.494,
+        "min": 6.27,
+        "max": 6.89
       },
       {
         "bandeira": "ALE",
         "n": 8,
-        "media": 6.464,
-        "min": 6.12,
-        "max": 6.79
+        "media": 6.496,
+        "min": 6.19,
+        "max": 6.69
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 17,
-        "media": 6.466,
-        "min": 6.13,
-        "max": 7.09
-      },
-      {
-        "bandeira": "RAIZEN",
-        "n": 12,
-        "media": 6.474,
-        "min": 6.09,
-        "max": 7.19
-      },
-      {
-        "bandeira": "ATLÂNTICA",
-        "n": 7,
-        "media": 6.501,
-        "min": 6.12,
-        "max": 6.75
-      },
-      {
-        "bandeira": "VIBRA",
-        "n": 25,
-        "media": 6.556,
-        "min": 6.15,
-        "max": 7.19
+        "n": 15,
+        "media": 6.582,
+        "min": 6.28,
+        "max": 7.29
       }
     ],
     "GO": [
       {
+        "bandeira": "ALE",
+        "n": 7,
+        "media": 6.173,
+        "min": 5.98,
+        "max": 6.47
+      },
+      {
         "bandeira": "NEXTA",
-        "n": 3,
-        "media": 6.1,
+        "n": 4,
+        "media": 6.173,
         "min": 5.69,
         "max": 6.39
       },
       {
         "bandeira": "BRANCA",
-        "n": 75,
-        "media": 6.297,
+        "n": 73,
+        "media": 6.2,
         "min": 5.19,
         "max": 6.84
       },
       {
-        "bandeira": "ALE",
-        "n": 8,
-        "media": 6.399,
-        "min": 6.07,
-        "max": 6.84
-      },
-      {
-        "bandeira": "VIBRA",
-        "n": 28,
-        "media": 6.509,
-        "min": 5.89,
+        "bandeira": "IPIRANGA",
+        "n": 24,
+        "media": 6.206,
+        "min": 5.79,
         "max": 6.84
       },
       {
         "bandeira": "RAIZEN",
-        "n": 24,
-        "media": 6.56,
-        "min": 5.99,
-        "max": 6.87
+        "n": 23,
+        "media": 6.289,
+        "min": 5.95,
+        "max": 6.84
       },
       {
-        "bandeira": "IPIRANGA",
-        "n": 38,
-        "media": 6.562,
-        "min": 5.89,
+        "bandeira": "VIBRA",
+        "n": 24,
+        "media": 6.329,
+        "min": 5.97,
         "max": 6.84
       }
     ],
@@ -4003,147 +4054,147 @@
       {
         "bandeira": "RAIZEN",
         "n": 4,
-        "media": 6.1,
+        "media": 6.055,
         "min": 5.89,
         "max": 6.39
       },
       {
         "bandeira": "IPIRANGA",
         "n": 5,
-        "media": 6.102,
-        "min": 5.94,
-        "max": 6.39
+        "media": 6.248,
+        "min": 5.98,
+        "max": 6.89
       },
       {
         "bandeira": "ALE",
         "n": 8,
-        "media": 6.303,
+        "media": 6.264,
         "min": 5.88,
         "max": 7.54
       },
       {
         "bandeira": "BRANCA",
-        "n": 65,
-        "media": 6.333,
-        "min": 5.59,
-        "max": 7.09
+        "n": 64,
+        "media": 6.311,
+        "min": 5.73,
+        "max": 7.08
+      },
+      {
+        "bandeira": "SABBÁ",
+        "n": 9,
+        "media": 6.312,
+        "min": 5.88,
+        "max": 6.9
       },
       {
         "bandeira": "VIBRA",
         "n": 16,
-        "media": 6.355,
+        "media": 6.331,
         "min": 5.89,
         "max": 7.05
-      },
-      {
-        "bandeira": "SABBÁ",
-        "n": 6,
-        "media": 6.54,
-        "min": 5.99,
-        "max": 6.97
       }
     ],
     "MG": [
       {
         "bandeira": "NEXTA",
-        "n": 7,
-        "media": 6.154,
+        "n": 4,
+        "media": 6.13,
         "min": 5.99,
-        "max": 6.35
+        "max": 6.29
       },
       {
         "bandeira": "BRANCA",
-        "n": 128,
-        "media": 6.178,
+        "n": 125,
+        "media": 6.155,
         "min": 5.67,
         "max": 6.99
       },
       {
         "bandeira": "ALE",
-        "n": 33,
-        "media": 6.323,
-        "min": 5.95,
+        "n": 25,
+        "media": 6.274,
+        "min": 5.89,
+        "max": 6.89
+      },
+      {
+        "bandeira": "RAIZEN",
+        "n": 68,
+        "media": 6.378,
+        "min": 5.69,
         "max": 6.89
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 79,
-        "media": 6.392,
-        "min": 5.69,
+        "n": 73,
+        "media": 6.398,
+        "min": 5.79,
         "max": 6.99
-      },
-      {
-        "bandeira": "RAIZEN",
-        "n": 63,
-        "media": 6.408,
-        "min": 5.89,
-        "max": 6.89
       },
       {
         "bandeira": "VIBRA",
-        "n": 123,
-        "media": 6.429,
+        "n": 119,
+        "media": 6.439,
         "min": 5.89,
-        "max": 6.99
+        "max": 7.19
       }
     ],
     "MS": [
       {
         "bandeira": "BRANCA",
-        "n": 6,
-        "media": 6.205,
+        "n": 4,
+        "media": 6.143,
         "min": 6.05,
-        "max": 6.35
+        "max": 6.34
       },
       {
         "bandeira": "TAURUS",
-        "n": 14,
-        "media": 6.486,
-        "min": 6.05,
-        "max": 6.79
-      },
-      {
-        "bandeira": "IPIRANGA",
-        "n": 14,
-        "media": 6.551,
-        "min": 6.19,
-        "max": 7.29
+        "n": 18,
+        "media": 6.521,
+        "min": 6.15,
+        "max": 6.9
       },
       {
         "bandeira": "VIBRA",
-        "n": 21,
-        "media": 6.629,
+        "n": 26,
+        "media": 6.579,
         "min": 6.19,
         "max": 7.06
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 11,
+        "media": 6.614,
+        "min": 6.19,
+        "max": 7.29
       }
     ],
     "MT": [
       {
         "bandeira": "BRANCA",
         "n": 28,
-        "media": 6.598,
+        "media": 6.563,
         "min": 5.73,
         "max": 6.97
       },
       {
+        "bandeira": "IPIRANGA",
+        "n": 15,
+        "media": 6.641,
+        "min": 6.1,
+        "max": 7.07
+      },
+      {
         "bandeira": "RAIZEN",
         "n": 13,
-        "media": 6.69,
+        "media": 6.652,
         "min": 6.09,
         "max": 6.99
       },
       {
-        "bandeira": "IPIRANGA",
-        "n": 12,
-        "media": 6.735,
-        "min": 6.45,
-        "max": 7.07
-      },
-      {
         "bandeira": "VIBRA",
         "n": 24,
-        "media": 6.814,
-        "min": 6.29,
+        "media": 6.849,
+        "min": 6.62,
         "max": 7.06
       },
       {
@@ -4163,32 +4214,39 @@
         "max": 5.57
       },
       {
+        "bandeira": "RAIZEN",
+        "n": 3,
+        "media": 6.273,
+        "min": 6.14,
+        "max": 6.49
+      },
+      {
         "bandeira": "SABBÁ",
-        "n": 10,
-        "media": 6.382,
-        "min": 5.79,
+        "n": 11,
+        "media": 6.305,
+        "min": 5.75,
         "max": 7.22
       },
       {
         "bandeira": "IPIRANGA",
         "n": 18,
-        "media": 6.483,
-        "min": 5.79,
+        "media": 6.334,
+        "min": 5.77,
         "max": 7.37
       },
       {
         "bandeira": "BRANCA",
-        "n": 34,
-        "media": 6.529,
+        "n": 24,
+        "media": 6.373,
         "min": 5.57,
         "max": 7.34
       },
       {
         "bandeira": "VIBRA",
-        "n": 20,
-        "media": 6.758,
-        "min": 6.19,
-        "max": 7.42
+        "n": 15,
+        "media": 6.8,
+        "min": 6.15,
+        "max": 7.49
       }
     ],
     "PB": [
@@ -4200,18 +4258,25 @@
         "max": 6.19
       },
       {
-        "bandeira": "RAIZEN",
+        "bandeira": "BRANCA",
         "n": 14,
-        "media": 6.208,
-        "min": 6.09,
-        "max": 6.35
+        "media": 6.167,
+        "min": 5.95,
+        "max": 6.39
+      },
+      {
+        "bandeira": "RAIZEN",
+        "n": 13,
+        "media": 6.201,
+        "min": 6.17,
+        "max": 6.29
       },
       {
         "bandeira": "VIBRA",
-        "n": 10,
-        "media": 6.209,
-        "min": 6.17,
-        "max": 6.29
+        "n": 11,
+        "media": 6.215,
+        "min": 6.09,
+        "max": 6.39
       },
       {
         "bandeira": "ALE",
@@ -4221,17 +4286,10 @@
         "max": 6.39
       },
       {
-        "bandeira": "BRANCA",
-        "n": 14,
-        "media": 6.246,
-        "min": 6.04,
-        "max": 6.55
-      },
-      {
         "bandeira": "IPIRANGA",
         "n": 17,
-        "media": 6.329,
-        "min": 6.16,
+        "media": 6.333,
+        "min": 6.03,
         "max": 6.49
       }
     ],
@@ -4239,229 +4297,229 @@
       {
         "bandeira": "ALE",
         "n": 3,
-        "media": 6.423,
+        "media": 6.377,
         "min": 6.27,
-        "max": 6.55
+        "max": 6.49
       },
       {
         "bandeira": "BRANCA",
-        "n": 70,
-        "media": 6.595,
-        "min": 5.79,
-        "max": 6.99
-      },
-      {
-        "bandeira": "IPIRANGA",
-        "n": 10,
-        "media": 6.618,
-        "min": 6.05,
-        "max": 6.84
-      },
-      {
-        "bandeira": "DISLUB",
-        "n": 4,
-        "media": 6.628,
-        "min": 6.29,
+        "n": 75,
+        "media": 6.505,
+        "min": 5.75,
         "max": 6.99
       },
       {
         "bandeira": "RAIZEN",
         "n": 17,
-        "media": 6.633,
-        "min": 6.06,
+        "media": 6.529,
+        "min": 5.85,
+        "max": 6.89
+      },
+      {
+        "bandeira": "DISLUB",
+        "n": 4,
+        "media": 6.53,
+        "min": 6.19,
+        "max": 6.99
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 10,
+        "media": 6.555,
+        "min": 6.05,
+        "max": 6.84
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 59,
+        "media": 6.645,
+        "min": 5.79,
         "max": 6.99
       },
       {
         "bandeira": "TEMAPE",
         "n": 4,
-        "media": 6.68,
+        "media": 6.66,
         "min": 6.29,
         "max": 7.29
-      },
-      {
-        "bandeira": "VIBRA",
-        "n": 63,
-        "media": 6.698,
-        "min": 5.79,
-        "max": 6.99
       }
     ],
     "PI": [
       {
         "bandeira": "BRANCA",
         "n": 26,
-        "media": 6.236,
-        "min": 5.89,
+        "media": 6.245,
+        "min": 5.85,
         "max": 6.89
       },
       {
         "bandeira": "IPIRANGA",
         "n": 7,
-        "media": 6.433,
+        "media": 6.399,
         "min": 5.99,
-        "max": 6.69
+        "max": 6.59
       },
       {
         "bandeira": "SABBÁ",
         "n": 7,
-        "media": 6.504,
+        "media": 6.459,
         "min": 6.2,
         "max": 6.89
       },
       {
         "bandeira": "VIBRA",
-        "n": 12,
-        "media": 6.539,
+        "n": 13,
+        "media": 6.496,
         "min": 6.17,
-        "max": 6.79
+        "max": 6.69
       }
     ],
     "PR": [
       {
         "bandeira": "CIAPETRO",
         "n": 5,
-        "media": 6.05,
+        "media": 6.082,
         "min": 5.99,
         "max": 6.29
       },
       {
         "bandeira": "IDAZA",
         "n": 3,
-        "media": 6.15,
+        "media": 6.117,
         "min": 5.87,
         "max": 6.29
       },
       {
-        "bandeira": "STANG",
-        "n": 4,
-        "media": 6.19,
-        "min": 5.89,
-        "max": 6.39
-      },
-      {
         "bandeira": "RODOIL",
-        "n": 5,
-        "media": 6.376,
+        "n": 4,
+        "media": 6.398,
         "min": 5.94,
         "max": 6.89
       },
       {
         "bandeira": "BRANCA",
-        "n": 62,
-        "media": 6.395,
-        "min": 5.57,
+        "n": 73,
+        "media": 6.406,
+        "min": 5.54,
         "max": 6.97
       },
       {
-        "bandeira": "RAIZEN",
-        "n": 55,
-        "media": 6.574,
-        "min": 5.99,
-        "max": 6.99
+        "bandeira": "STANG",
+        "n": 4,
+        "media": 6.415,
+        "min": 6.39,
+        "max": 6.49
       },
       {
-        "bandeira": "NEXTA",
-        "n": 3,
-        "media": 6.627,
-        "min": 6,
+        "bandeira": "RAIZEN",
+        "n": 54,
+        "media": 6.653,
+        "min": 5.99,
         "max": 6.99
       },
       {
         "bandeira": "IPIRANGA",
         "n": 63,
-        "media": 6.673,
-        "min": 5.89,
+        "media": 6.683,
+        "min": 5.59,
         "max": 7.38
-      },
-      {
-        "bandeira": "VIBRA",
-        "n": 49,
-        "media": 6.803,
-        "min": 5.99,
-        "max": 7.25
       },
       {
         "bandeira": "POTENCIAL",
         "n": 3,
-        "media": 6.857,
-        "min": 6.69,
+        "media": 6.75,
+        "min": 6.57,
         "max": 6.99
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 43,
+        "media": 6.784,
+        "min": 5.99,
+        "max": 7.15
       }
     ],
     "RJ": [
       {
+        "bandeira": "NEXTA",
+        "n": 3,
+        "media": 6.557,
+        "min": 6.29,
+        "max": 6.89
+      },
+      {
         "bandeira": "BRANCA",
-        "n": 99,
-        "media": 6.583,
-        "min": 6.19,
+        "n": 96,
+        "media": 6.629,
+        "min": 6.09,
         "max": 7.39
       },
       {
         "bandeira": "ALE",
-        "n": 12,
-        "media": 6.608,
+        "n": 15,
+        "media": 6.645,
         "min": 6.08,
         "max": 7.09
       },
       {
         "bandeira": "RAIZEN",
-        "n": 60,
-        "media": 6.627,
+        "n": 56,
+        "media": 6.677,
         "min": 6.09,
         "max": 7.25
       },
       {
         "bandeira": "IPIRANGA",
         "n": 43,
-        "media": 6.653,
-        "min": 6.19,
+        "media": 6.718,
+        "min": 6.29,
         "max": 7.39
       },
       {
         "bandeira": "VIBRA",
         "n": 70,
-        "media": 6.716,
-        "min": 6.19,
+        "media": 6.752,
+        "min": 6.29,
         "max": 7.59
       }
     ],
     "RN": [
       {
         "bandeira": "VIBRA",
-        "n": 6,
-        "media": 6.057,
+        "n": 7,
+        "media": 6.029,
         "min": 5.78,
-        "max": 6.69
-      },
-      {
-        "bandeira": "ALE",
-        "n": 9,
-        "media": 6.111,
-        "min": 5.78,
-        "max": 6.49
+        "max": 6.28
       },
       {
         "bandeira": "BRANCA",
-        "n": 10,
-        "media": 6.197,
-        "min": 5.88,
-        "max": 6.79
+        "n": 6,
+        "media": 6.112,
+        "min": 5.86,
+        "max": 6.49
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 3,
+        "media": 6.207,
+        "min": 6.19,
+        "max": 6.24
       }
     ],
     "RO": [
       {
-        "bandeira": "VIBRA",
-        "n": 24,
-        "media": 7.323,
-        "min": 7.11,
-        "max": 7.47
-      },
-      {
         "bandeira": "BRANCA",
         "n": 7,
-        "media": 7.326,
-        "min": 6.99,
-        "max": 7.96
+        "media": 7.257,
+        "min": 7.14,
+        "max": 7.36
+      },
+      {
+        "bandeira": "VIBRA",
+        "n": 23,
+        "media": 7.299,
+        "min": 7.11,
+        "max": 7.41
       },
       {
         "bandeira": "ATEM' S",
@@ -4472,37 +4530,37 @@
       },
       {
         "bandeira": "EQUADOR",
-        "n": 4,
-        "media": 7.43,
+        "n": 5,
+        "media": 7.424,
         "min": 7.38,
         "max": 7.45
       },
       {
         "bandeira": "SABBÁ",
-        "n": 4,
-        "media": 7.465,
+        "n": 3,
+        "media": 7.457,
         "min": 7.39,
         "max": 7.49
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 18,
-        "media": 7.471,
+        "n": 19,
+        "media": 7.461,
         "min": 7.2,
         "max": 8.29
       }
     ],
     "RR": [
       {
-        "bandeira": "VIBRA",
-        "n": 7,
+        "bandeira": "BRANCA",
+        "n": 4,
         "media": 7.57,
         "min": 7.57,
         "max": 7.57
       },
       {
-        "bandeira": "BRANCA",
-        "n": 5,
+        "bandeira": "VIBRA",
+        "n": 6,
         "media": 7.57,
         "min": 7.57,
         "max": 7.57
@@ -4511,55 +4569,62 @@
     "RS": [
       {
         "bandeira": "CHARRUA",
-        "n": 19,
-        "media": 6.283,
+        "n": 18,
+        "media": 6.288,
         "min": 5.99,
-        "max": 6.59
-      },
-      {
-        "bandeira": "RODOIL",
-        "n": 15,
-        "media": 6.324,
-        "min": 5.85,
-        "max": 6.79
+        "max": 6.58
       },
       {
         "bandeira": "BRANCA",
-        "n": 84,
-        "media": 6.338,
-        "min": 5.89,
+        "n": 80,
+        "media": 6.354,
+        "min": 5.78,
         "max": 6.99
       },
       {
+        "bandeira": "RODOIL",
+        "n": 13,
+        "media": 6.385,
+        "min": 5.99,
+        "max": 6.84
+      },
+      {
         "bandeira": "RAIZEN",
-        "n": 47,
-        "media": 6.372,
+        "n": 50,
+        "media": 6.387,
         "min": 5.87,
         "max": 7.43
       },
       {
         "bandeira": "VIBRA",
-        "n": 63,
-        "media": 6.382,
+        "n": 66,
+        "media": 6.416,
         "min": 5.87,
-        "max": 6.99
+        "max": 7.39
       },
       {
         "bandeira": "IPIRANGA",
         "n": 97,
-        "media": 6.384,
-        "min": 5.89,
-        "max": 7.18
+        "media": 6.439,
+        "min": 5.84,
+        "max": 7.44
       },
       {
         "bandeira": "SANTA LUCIA",
         "n": 3,
-        "media": 6.457,
-        "min": 6.39,
+        "media": 6.49,
+        "min": 6.49,
         "max": 6.49
       }
     ],
     "SC": [
+      {
+        "bandeira": "DIBRAPE",
+        "n": 3,
+        "media": 6.077,
+        "min": 5.79,
+        "max": 6.25
+      },
       {
         "bandeira": "RODOIL",
         "n": 7,
@@ -4569,24 +4634,24 @@
       },
       {
         "bandeira": "MAXSUL",
-        "n": 4,
-        "media": 6.275,
+        "n": 5,
+        "media": 6.254,
         "min": 5.95,
         "max": 6.59
       },
       {
         "bandeira": "RAIZEN MIME",
         "n": 14,
-        "media": 6.28,
-        "min": 5.87,
-        "max": 6.54
+        "media": 6.289,
+        "min": 5.89,
+        "max": 6.59
       },
       {
-        "bandeira": "VIBRA",
-        "n": 31,
-        "media": 6.347,
-        "min": 5.83,
-        "max": 6.79
+        "bandeira": "BRANCA",
+        "n": 38,
+        "media": 6.314,
+        "min": 5.67,
+        "max": 6.99
       },
       {
         "bandeira": "ALE",
@@ -4596,54 +4661,47 @@
         "max": 6.58
       },
       {
-        "bandeira": "BRANCA",
-        "n": 43,
-        "media": 6.376,
-        "min": 5.79,
-        "max": 6.99
-      },
-      {
-        "bandeira": "IPIRANGA",
-        "n": 43,
-        "media": 6.428,
-        "min": 5.99,
-        "max": 6.99
+        "bandeira": "VIBRA",
+        "n": 32,
+        "media": 6.372,
+        "min": 5.83,
+        "max": 6.79
       },
       {
         "bandeira": "STANG",
-        "n": 5,
-        "media": 6.452,
-        "min": 6.25,
+        "n": 4,
+        "media": 6.393,
+        "min": 6.15,
         "max": 6.67
       },
       {
-        "bandeira": "RAIZEN",
-        "n": 3,
-        "media": 6.59,
-        "min": 6.49,
-        "max": 6.69
+        "bandeira": "IPIRANGA",
+        "n": 46,
+        "media": 6.425,
+        "min": 5.98,
+        "max": 6.99
       }
     ],
     "SE": [
       {
         "bandeira": "BRANCA",
-        "n": 12,
-        "media": 6.75,
+        "n": 15,
+        "media": 6.74,
         "min": 6.7,
         "max": 6.82
       },
       {
         "bandeira": "RAIZEN",
-        "n": 4,
-        "media": 6.843,
+        "n": 5,
+        "media": 6.794,
         "min": 6.7,
-        "max": 6.92
+        "max": 6.89
       },
       {
         "bandeira": "VIBRA",
-        "n": 13,
-        "media": 6.853,
-        "min": 6.82,
+        "n": 14,
+        "media": 6.842,
+        "min": 6.7,
         "max": 6.89
       },
       {
@@ -4656,83 +4714,76 @@
     ],
     "SP": [
       {
-        "bandeira": "D`MAIS",
-        "n": 3,
-        "media": 5.877,
-        "min": 5.85,
-        "max": 5.89
-      },
-      {
         "bandeira": "BRANCA",
-        "n": 458,
+        "n": 436,
         "media": 6.113,
-        "min": 5.29,
+        "min": 5.39,
         "max": 6.99
       },
       {
         "bandeira": "ALE",
-        "n": 15,
-        "media": 6.411,
-        "min": 5.87,
-        "max": 7.19
+        "n": 12,
+        "media": 6.377,
+        "min": 5.93,
+        "max": 6.89
       },
       {
         "bandeira": "NEXTA",
-        "n": 11,
-        "media": 6.425,
-        "min": 5.79,
+        "n": 9,
+        "media": 6.444,
+        "min": 6.09,
         "max": 6.79
       },
       {
         "bandeira": "VIBRA",
-        "n": 211,
-        "media": 6.544,
-        "min": 5.69,
+        "n": 215,
+        "media": 6.518,
+        "min": 5.77,
         "max": 7.99
       },
       {
         "bandeira": "RAIZEN",
-        "n": 227,
-        "media": 6.553,
-        "min": 5.87,
+        "n": 217,
+        "media": 6.546,
+        "min": 5.79,
         "max": 8.97
       },
       {
         "bandeira": "IPIRANGA",
-        "n": 272,
-        "media": 6.556,
-        "min": 5.59,
+        "n": 246,
+        "media": 6.568,
+        "min": 5.62,
         "max": 8.49
       }
     ],
     "TO": [
       {
         "bandeira": "RAIZEN",
-        "n": 8,
-        "media": 6.49,
-        "min": 5.98,
-        "max": 6.89
-      },
-      {
-        "bandeira": "BRANCA",
-        "n": 23,
-        "media": 6.741,
-        "min": 5.85,
-        "max": 7.29
-      },
-      {
-        "bandeira": "IPIRANGA",
-        "n": 5,
-        "media": 6.764,
-        "min": 6.39,
+        "n": 7,
+        "media": 6.751,
+        "min": 6.48,
         "max": 6.99
       },
       {
+        "bandeira": "BRANCA",
+        "n": 16,
+        "media": 6.856,
+        "min": 6.38,
+        "max": 7.29
+      },
+      {
         "bandeira": "VIBRA",
-        "n": 9,
-        "media": 6.898,
-        "min": 6.59,
+        "n": 7,
+        "media": 6.947,
+        "min": 6.79,
         "max": 7.19
+      },
+      {
+        "bandeira": "IPIRANGA",
+        "n": 9,
+        "media": 7.013,
+        "min": 6.48,
+        "max": 7.29
       }
     ]
   },
@@ -4741,92 +4792,92 @@
       {
         "estado": "GO",
         "municipio": "GOIATUBA",
-        "media": 5.407,
+        "media": 5.323,
         "n": 3
-      },
-      {
-        "estado": "SP",
-        "municipio": "MARILIA",
-        "media": 5.764,
-        "n": 5
       },
       {
         "estado": "PA",
         "municipio": "ANANINDEUA",
-        "media": 5.787,
+        "media": 5.752,
         "n": 11
+      },
+      {
+        "estado": "PE",
+        "municipio": "SERRA TALHADA",
+        "media": 5.78,
+        "n": 4
+      },
+      {
+        "estado": "RN",
+        "municipio": "PARNAMIRIM",
+        "media": 5.783,
+        "n": 4
       },
       {
         "estado": "SC",
         "municipio": "JOINVILLE",
-        "media": 5.926,
+        "media": 5.909,
         "n": 19
-      },
-      {
-        "estado": "SP",
-        "municipio": "MATAO",
-        "media": 5.934,
-        "n": 8
-      },
-      {
-        "estado": "PE",
-        "municipio": "LAJEDO",
-        "media": 5.937,
-        "n": 6
-      },
-      {
-        "estado": "MG",
-        "municipio": "SETE LAGOAS",
-        "media": 5.94,
-        "n": 14
       },
       {
         "estado": "MA",
         "municipio": "SAO JOSE DE RIBAMAR",
-        "media": 5.946,
+        "media": 5.92,
         "n": 10
+      },
+      {
+        "estado": "MA",
+        "municipio": "SAO LUIS",
+        "media": 5.934,
+        "n": 22
+      },
+      {
+        "estado": "BA",
+        "municipio": "FEIRA DE SANTANA",
+        "media": 5.959,
+        "n": 18
+      },
+      {
+        "estado": "MG",
+        "municipio": "SETE LAGOAS",
+        "media": 5.962,
+        "n": 14
+      },
+      {
+        "estado": "GO",
+        "municipio": "TRINDADE",
+        "media": 5.964,
+        "n": 8
+      },
+      {
+        "estado": "MG",
+        "municipio": "TEOFILO OTONI",
+        "media": 5.964,
+        "n": 8
       },
       {
         "estado": "SP",
         "municipio": "TAUBATE",
-        "media": 5.949,
+        "media": 5.977,
         "n": 15
       },
       {
         "estado": "RS",
         "municipio": "CACHOEIRA DO SUL",
-        "media": 5.953,
+        "media": 5.993,
         "n": 8
       },
       {
-        "estado": "BA",
-        "municipio": "FEIRA DE SANTANA",
-        "media": 5.968,
-        "n": 18
-      },
-      {
-        "estado": "GO",
-        "municipio": "AGUAS LINDAS DE GOIAS",
-        "media": 5.978,
-        "n": 8
-      },
-      {
-        "estado": "SP",
-        "municipio": "PARAGUACU PAULISTA",
-        "media": 5.979,
-        "n": 7
+        "estado": "MG",
+        "municipio": "PASSOS",
+        "media": 6,
+        "n": 10
       },
       {
         "estado": "RS",
         "municipio": "LAJEADO",
         "media": 6.004,
         "n": 10
-      },
-      {
-        "estado": "MA",
-        "municipio": "SAO LUIS",
-        "media": 6.004,
-        "n": 21
       }
     ],
     "caras": [
@@ -4852,12 +4903,12 @@
         "estado": "RR",
         "municipio": "BOA VISTA",
         "media": 7.57,
-        "n": 15
+        "n": 14
       },
       {
         "estado": "RO",
         "municipio": "PORTO VELHO",
-        "media": 7.466,
+        "media": 7.46,
         "n": 19
       },
       {
@@ -4869,13 +4920,13 @@
       {
         "estado": "RO",
         "municipio": "PIMENTA BUENO",
-        "media": 7.41,
+        "media": 7.385,
         "n": 8
       },
       {
         "estado": "RO",
         "municipio": "CACOAL",
-        "media": 7.349,
+        "media": 7.35,
         "n": 8
       },
       {
@@ -4885,40 +4936,40 @@
         "n": 9
       },
       {
-        "estado": "RO",
-        "municipio": "JI-PARANA",
-        "media": 7.266,
+        "estado": "RS",
+        "municipio": "BAGE",
+        "media": 7.303,
+        "n": 9
+      },
+      {
+        "estado": "AC",
+        "municipio": "RIO BRANCO",
+        "media": 7.217,
         "n": 12
       },
       {
         "estado": "PA",
         "municipio": "ALTAMIRA",
-        "media": 7.261,
+        "media": 7.212,
         "n": 10
-      },
-      {
-        "estado": "AC",
-        "municipio": "RIO BRANCO",
-        "media": 7.193,
-        "n": 12
-      },
-      {
-        "estado": "CE",
-        "municipio": "ITAPIPOCA",
-        "media": 7.188,
-        "n": 8
       },
       {
         "estado": "RJ",
         "municipio": "ANGRA DOS REIS",
-        "media": 7.179,
+        "media": 7.204,
         "n": 8
+      },
+      {
+        "estado": "RO",
+        "municipio": "JI-PARANA",
+        "media": 7.195,
+        "n": 12
       },
       {
         "estado": "RJ",
         "municipio": "PETROPOLIS",
-        "media": 7.073,
-        "n": 3
+        "media": 7.136,
+        "n": 14
       }
     ]
   }
